@@ -1,0 +1,1862 @@
+{
+  "total_produtos": 464,
+  "data_coleta": "2025-07-13 17:57:54",
+  "urls": [
+    {
+      "nome": "Empanado Round Chicken Netflix Seara 280g",
+      "url": "https://www.seara.com.br/produto/empanado-round-chicken-netflix-seara-280g/"
+    },
+    {
+      "nome": "Frango de Padaria Alho na Manteiga",
+      "url": "https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/"
+    },
+    {
+      "nome": "Lasanha Bolonhesa Air Fryer Seara 300g",
+      "url": "https://www.seara.com.br/produto/lasanha-bolonhesa-air-fryer-seara-300g/"
+    },
+    {
+      "nome": "Lasanha de Frango Air Fryer Seara 300g",
+      "url": "https://www.seara.com.br/produto/lasanha-de-frango-air-fryer-seara-300g/"
+    },
+    {
+      "nome": "Lasanha 4 Queijos Air Fryer Seara 300g",
+      "url": "https://www.seara.com.br/produto/lasanha-4-queijos-air-fryer-seara-300g/"
+    },
+    {
+      "nome": "Pizza de Calabresa Air Fryer Seara 250g",
+      "url": "https://www.seara.com.br/produto/pizza-de-calabresa-air-fryer-seara-250g/"
+    },
+    {
+      "nome": "Pizza de Bacon e Milho Air Fryer Seara 250g",
+      "url": "https://www.seara.com.br/produto/pizza-de-bacon-e-milho-air-fryer-seara-250g/"
+    },
+    {
+      "nome": "Pizza de Mussarela Air Fryer Seara 220g",
+      "url": "https://www.seara.com.br/produto/pizza-de-mussarela-air-fryer-seara-220g/"
+    },
+    {
+      "nome": "Levíssimo Fatiado Seara 150g",
+      "url": "https://www.seara.com.br/produto/levissimo-fatiado-seara-150g/"
+    },
+    {
+      "nome": "Presunto Fatiado Seara 150g",
+      "url": "https://www.seara.com.br/produto/presunto-fatiado-seara-150g/"
+    },
+    {
+      "nome": "Filezinho Empanado Air Fryer 400g",
+      "url": "https://www.seara.com.br/produto/filezinho-empanado-air-fryer/"
+    },
+    {
+      "nome": "Milanesa de Frango Air Fryer 100g",
+      "url": "https://www.seara.com.br/produto/milanesa-de-frango-air-fryer/"
+    },
+    {
+      "nome": "Coxinha da Asa Crocante Air Fryer 400g",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-crocante-air-fryer/"
+    },
+    {
+      "nome": "Iscas de Frango Levemente Apimentada Air Fryer 300g",
+      "url": "https://www.seara.com.br/produto/iscas-de-frango-levemente-apimentada-air-fryer-400g/"
+    },
+    {
+      "nome": "Filé a Milanesa Air Fryer 400g",
+      "url": "https://www.seara.com.br/produto/file-a-milanesa-air-fryer-400g/"
+    },
+    {
+      "nome": "Iscas de Frango Air Fryer 300g",
+      "url": "https://www.seara.com.br/produto/filezinho-empanado-air-fryer-400g/"
+    },
+    {
+      "nome": "Texas Burger Misto Tradicional 112g",
+      "url": "https://www.seara.com.br/produto/texas-burger-misto-tradicional-112g/"
+    },
+    {
+      "nome": "Texas Burger Misto Cheddar 112g",
+      "url": "https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/"
+    },
+    {
+      "nome": "Chicken Supreme Seara Netflix",
+      "url": "https://www.seara.com.br/produto/chicken-supreme-netflix-2-molhos/"
+    },
+    {
+      "nome": "Pipoquinha de Frango Seara Netflix",
+      "url": "https://www.seara.com.br/produto/pipoquinha-de-frango-netflix/"
+    },
+    {
+      "nome": "Coxinha da Asa Apimentada Air Fryer Seara 400g",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-apimentada-air-fryer/"
+    },
+    {
+      "nome": "Bolinho de Carne Barbecue Seara Netflix",
+      "url": "https://www.seara.com.br/produto/bolinho-de-carne-barbecue-netflix/"
+    },
+    {
+      "nome": "Mini Hot Dog Coreano Seara Netflix",
+      "url": "https://www.seara.com.br/produto/hot-dog-coreano-netflix/"
+    },
+    {
+      "nome": "Salsicha Air Fryer Seara",
+      "url": "https://www.seara.com.br/produto/salsicha-air-fryer-seara/"
+    },
+    {
+      "nome": "Hambúrguer Air Fryer Seara",
+      "url": "https://www.seara.com.br/produto/hamburguer-airfryer-seara/"
+    },
+    {
+      "nome": "Presunto Cozido Magro Oval Seara",
+      "url": "https://www.seara.com.br/produto/presunto-cozido-magro-oval-seara/"
+    },
+    {
+      "nome": "Presunto Fatiado Seara 350g",
+      "url": "https://www.seara.com.br/produto/presunto-fatiado-seara-350g/"
+    },
+    {
+      "nome": "Levíssimo Seara",
+      "url": "https://www.seara.com.br/produto/levissimo-seara/"
+    },
+    {
+      "nome": "Levíssimo Fatiado Seara 180g",
+      "url": "https://www.seara.com.br/produto/levissimo-fatiado-seara-180g/"
+    },
+    {
+      "nome": "Linguiça Calabresa Seara",
+      "url": "https://www.seara.com.br/produto/linguica-calabresa-seara-400g/"
+    },
+    {
+      "nome": "Linguiça tipo Calabresa Seara",
+      "url": "https://www.seara.com.br/produto/linguica-tipo-calabresa-seara/"
+    },
+    {
+      "nome": "Salsicha Hot Dog Seara 500g",
+      "url": "https://www.seara.com.br/produto/salsicha-hot-dog-seara-10-unidades-seara/"
+    },
+    {
+      "nome": "Pizza Calabresa Seara",
+      "url": "https://www.seara.com.br/produto/pizza-de-calabresa-seara-460g/"
+    },
+    {
+      "nome": "Lasanha à Bolonhesa Seara 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-a-bolonhesa-seara-600g/"
+    },
+    {
+      "nome": "Supreme Seara 300g",
+      "url": "https://www.seara.com.br/produto/chicken-supreme-seara-300g/"
+    },
+    {
+      "nome": "Chicken Crispy Tradicional Seara 300g",
+      "url": "https://www.seara.com.br/produto/chicken-crispy-tradicional-seara-300g/"
+    },
+    {
+      "nome": "Big Tekitos Tradicional 900g",
+      "url": "https://www.seara.com.br/produto/big-tekitos-tradicional-900g/"
+    },
+    {
+      "nome": "Texas Burger 672g",
+      "url": "https://www.seara.com.br/produto/texas-burguer-12-unidades/"
+    },
+    {
+      "nome": "Hambúrguer Bovino Seara 672g",
+      "url": "https://www.seara.com.br/produto/hamburguer-bovino/"
+    },
+    {
+      "nome": "Linguiça Toscana Seara 700g",
+      "url": "https://www.seara.com.br/produto/linguica-toscana-seara-700g/"
+    },
+    {
+      "nome": "Salsicha Seara 3kg",
+      "url": "https://www.seara.com.br/produto/salsicha-resfriada-seara/"
+    },
+    {
+      "nome": "Salsicha Seara 5kg",
+      "url": "https://www.seara.com.br/produto/salsicha-congelada-seara/"
+    },
+    {
+      "nome": "Salsicha de Frango Seara 500g",
+      "url": "https://www.seara.com.br/produto/salsicha-de-frango-seara-500g/"
+    },
+    {
+      "nome": "Salsicha Defumada Seara",
+      "url": "https://www.seara.com.br/produto/salsicha-defumada-seara-500g/"
+    },
+    {
+      "nome": "Salsicha Defumada Seara 3kg",
+      "url": "https://www.seara.com.br/produto/salsicha-defumada-seara-3kg/"
+    },
+    {
+      "nome": "Salsicha Longuette Seara 500g",
+      "url": "https://www.seara.com.br/produto/salsicha-longuette-seara-500g/"
+    },
+    {
+      "nome": "Supreme Seara com 2 Molhos 220g",
+      "url": "https://www.seara.com.br/produto/supreme-seara-com-2-molhos-220g/"
+    },
+    {
+      "nome": "Supreme Seara 900g",
+      "url": "https://www.seara.com.br/produto/supreme-seara-900g/"
+    },
+    {
+      "nome": "Chicken Crispy Provolone Seara 300g",
+      "url": "https://www.seara.com.br/produto/chicken-crispy-provolone-seara-300g/"
+    },
+    {
+      "nome": "Iscas de Frango Tradicional Seara 300g",
+      "url": "https://www.seara.com.br/produto/iscas-tradicional-seara-300g/"
+    },
+    {
+      "nome": "Iscas de Frango Levemente Apimentada Seara 300g",
+      "url": "https://www.seara.com.br/produto/iscas-apimentadas-seara-300g/"
+    },
+    {
+      "nome": "Iscas de Frango Air Fryer Seara 900g",
+      "url": "https://www.seara.com.br/produto/iscas-de-frango-tradicional-seara-900g/"
+    },
+    {
+      "nome": "Coxinha da Asa Tradicional Seara 400g",
+      "url": "https://www.seara.com.br/produto/coxinha-de-frango-empanada-tradicional-seara-400g/"
+    },
+    {
+      "nome": "Coxinha da Asa Air Fryer Seara 900g",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-tradicional-seara-900g/"
+    },
+    {
+      "nome": "Coxinha da Asa Apimentada Seara 400g",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-apimentada-seara-400g/"
+    },
+    {
+      "nome": "Filezinho Empanado Seara 400g",
+      "url": "https://www.seara.com.br/produto/filezinho-seara-400g/"
+    },
+    {
+      "nome": "Filé à Milanesa Individual Seara 100g",
+      "url": "https://www.seara.com.br/produto/milanesa-individual-100g/"
+    },
+    {
+      "nome": "Filé de Frango à Milanesa Seara 400g",
+      "url": "https://www.seara.com.br/produto/file-de-frango-a-milanesa-seara-400g/"
+    },
+    {
+      "nome": "Empanado Levíssimo Seara 110g",
+      "url": "https://www.seara.com.br/produto/frango-crocante-levissimo-seara/"
+    },
+    {
+      "nome": "Empanado Presunto e Queijo Seara 110g",
+      "url": "https://www.seara.com.br/produto/empanado-presunto-e-queijo-seara-110g/"
+    },
+    {
+      "nome": "Empanado Cheddar e Bacon Seara 110g",
+      "url": "https://www.seara.com.br/produto/empanado-cheddar-e-bacon-seara-110g/"
+    },
+    {
+      "nome": "Steak Tradicional Seara 100g",
+      "url": "https://www.seara.com.br/produto/steak-tradicional-seara/"
+    },
+    {
+      "nome": "Steak de Queijo Seara 100g",
+      "url": "https://www.seara.com.br/produto/steak-de-queijo-seara/"
+    },
+    {
+      "nome": "Empanados com Queijo Seara Turma da Mônica 300g",
+      "url": "https://www.seara.com.br/produto/empanados-com-queijo-seara-turma-da-monica-300g/"
+    },
+    {
+      "nome": "Empanados Tradicional Seara Turma da Mônica 300g",
+      "url": "https://www.seara.com.br/produto/empanados-tradicional-seara-turma-da-monica-300g/"
+    },
+    {
+      "nome": "Tekitos Queijo 300g",
+      "url": "https://www.seara.com.br/produto/tekitos-queijo-e-oregano/"
+    },
+    {
+      "nome": "Big Tekitos com Queijo 900g",
+      "url": "https://www.seara.com.br/produto/big-tekitos-queijo-e-oregano-900g/"
+    },
+    {
+      "nome": "Tekitos Tradicional 300g",
+      "url": "https://www.seara.com.br/produto/tekitos-tradicional-300g/"
+    },
+    {
+      "nome": "Tekitos Tradicional 1kg",
+      "url": "https://www.seara.com.br/produto/tekitos-tradicional-1kg/"
+    },
+    {
+      "nome": "Tekitos Queijo 1kg",
+      "url": "https://www.seara.com.br/produto/tekitos-queijo-e-oregano-1kg/"
+    },
+    {
+      "nome": "Tekitos Tradicional 2,5kg",
+      "url": "https://www.seara.com.br/produto/tekitos-tradicional-25kg/"
+    },
+    {
+      "nome": "Pão de Queijo Seara Turma da Mônica 400g",
+      "url": "https://www.seara.com.br/produto/pao-de-queijo-seara-turma-da-monica-400g/"
+    },
+    {
+      "nome": "Mortadela de Frango Seara Turma da Mônica 400g",
+      "url": "https://www.seara.com.br/produto/mortadela-de-frango-seara-turma-da-monica/"
+    },
+    {
+      "nome": "Mortadela de Frango Fatiada Seara Turma da Mônica 180g",
+      "url": "https://www.seara.com.br/produto/mortadela-de-frango-fatiada-seara-turma-da-monica-180g/"
+    },
+    {
+      "nome": "Camarão Empanado Seara 300g",
+      "url": "https://www.seara.com.br/produto/camarao-empanado-300g/"
+    },
+    {
+      "nome": "Batata Formatos Seara Turma da Mônica 400g",
+      "url": "https://www.seara.com.br/produto/batatas-divertidas-turma-da-monica-400g/"
+    },
+    {
+      "nome": "Batata Palito Seara 400g",
+      "url": "https://www.seara.com.br/produto/batata-palito-seara-400g/"
+    },
+    {
+      "nome": "Frango de Padaria com Farofa Seara",
+      "url": "https://www.seara.com.br/produto/frango-de-padaria-com-farofa-seara/"
+    },
+    {
+      "nome": "Tirinha de Peixe Empanada Seara 300g",
+      "url": "https://www.seara.com.br/produto/tirinha-peixe-empanada/"
+    },
+    {
+      "nome": "Filé de Tilápia Empanada Seara 400g",
+      "url": "https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/"
+    },
+    {
+      "nome": "Frango Inteiro sem Miúdos Seara 8g",
+      "url": "https://www.seara.com.br/produto/frango-inteiro-congelado-sem-miudos-seara-8g/"
+    },
+    {
+      "nome": "Picanha Suína Temperada Churrasco Seara",
+      "url": "https://www.seara.com.br/produto/picanha-suina-temperada-churrasco-seara-2/"
+    },
+    {
+      "nome": "Peito Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/peito-bandeja-seara-2/"
+    },
+    {
+      "nome": "Peito sem Pele Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/peito-sem-pele-bandeja-seara/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/filezinho-de-peito-sassami-bandeja-resfriado/"
+    },
+    {
+      "nome": "Coxinha da Asa Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-bandeja-resfriada-seara/"
+    },
+    {
+      "nome": "Asa Inteira Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/asa-inteira-bandeja-resfriada-seara/"
+    },
+    {
+      "nome": "Meio da Asa Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/meio-da-asa-bandeja-seara-resfriado/"
+    },
+    {
+      "nome": "Sobrecoxa sem Pele Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-sem-pele-bandeja-seara-resfriado/"
+    },
+    {
+      "nome": "Sobrecoxa Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-seara-bandeja-resfriada/"
+    },
+    {
+      "nome": "Moela de Frango Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/moela-de-frango-bandeja-seara/"
+    },
+    {
+      "nome": "Fígado de Frango Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/figado-de-frango-resfriado-bandeja-seara/"
+    },
+    {
+      "nome": "Coxa sem Pele Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/coxa-sem-pele-bandeja-seara/"
+    },
+    {
+      "nome": "Coxa com Sobrecoxa Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/coxa-com-sobrecoxa-bandeja-seara/"
+    },
+    {
+      "nome": "Filé de Peito Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/file-de-peito-seara-bandeja-resfriada/"
+    },
+    {
+      "nome": "Filé de Peito Strogonoff Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/file-de-peito-strogonoff-bandeja-resfriado-seara/"
+    },
+    {
+      "nome": "Filé de Peito em Cubos Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/file-de-peito-em-cubos-bandeja-resfriado/"
+    },
+    {
+      "nome": "Filé de Sobrecoxa sem Pele Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/file-de-sobrecoxa-bandeja-resfriado/"
+    },
+    {
+      "nome": "Filé de Peito em Bifes Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/bife-de-file-de-peito-bandeja-seara/"
+    },
+    {
+      "nome": "Coxa Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/coxa-bandeja-seara/"
+    },
+    {
+      "nome": "Coração de Frango Bandeja Resfriada Seara",
+      "url": "https://www.seara.com.br/produto/coracao-de-frango-bandeja-seara/"
+    },
+    {
+      "nome": "Asa Inteira Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/asa-inteira-bandeja-congelada-seara-1kg/"
+    },
+    {
+      "nome": "Coxa e Sobrecoxa Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxa-e-sobrecoxa-bandeja-congelada-seara-1kg/"
+    },
+    {
+      "nome": "Moela de Frango Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/moela-frango-congelada-bandeja-seara-1kg/"
+    },
+    {
+      "nome": "Sobrecoxa Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-seara-bandeja-congelada-1kg/"
+    },
+    {
+      "nome": "Meio da Asa Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/meio-da-asa-bandeja-seara-congelado-1kg/"
+    },
+    {
+      "nome": "Fígado de Frango Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/figado-de-frango-bandeja-seara-1kg/"
+    },
+    {
+      "nome": "Coxinha da Asa Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-bandeja-seara-1kg/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami Bandeja Congelada Seara 1Kg",
+      "url": "https://www.seara.com.br/produto/filezinho-sassami-seara-bandeja-congelada-1kg/"
+    },
+    {
+      "nome": "Coxa com Sobrecoxa Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxa-com-sobrecoxa-bandeja-seara-1kg/"
+    },
+    {
+      "nome": "Coxa Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxa-bandeja-seara-1kg/"
+    },
+    {
+      "nome": "Filé de Peito Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-seara-bandeja-congelada/"
+    },
+    {
+      "nome": "Coração de Frango Bandeja Congelada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coracao-de-frango-bandeja-seara-1kg/"
+    },
+    {
+      "nome": "Bacon Suíno Defumado Seara",
+      "url": "https://www.seara.com.br/produto/bacon-suino-seara/"
+    },
+    {
+      "nome": "Bacon em Pedaços Seara",
+      "url": "https://www.seara.com.br/produto/bacon-em-pedacos-seara-mantinha/"
+    },
+    {
+      "nome": "Bacon Extra Paleta Seara",
+      "url": "https://www.seara.com.br/produto/bacon-extra-paleta-seara-2/"
+    },
+    {
+      "nome": "Alcatra Suína Porcionada Seara",
+      "url": "https://www.seara.com.br/produto/alcatra-suina-porcionada-seara/"
+    },
+    {
+      "nome": "Filé Mignon Suíno Seara Reserva",
+      "url": "https://www.seara.com.br/produto/file-suino-seara-reserva/"
+    },
+    {
+      "nome": "Ave Fiesta Desossada Seara",
+      "url": "https://www.seara.com.br/produto/fiesta-desossado-e-temperado-aprox-2kg/"
+    },
+    {
+      "nome": "Feijoada com Calabresa Seara 300g",
+      "url": "https://www.seara.com.br/produto/feijoada-na-panelinha/"
+    },
+    {
+      "nome": "Peito de Peru Defumado Seara",
+      "url": "https://www.seara.com.br/produto/peito-de-peru-defumado-seara/"
+    },
+    {
+      "nome": "Caldinho de Feijão Seara 300g",
+      "url": "https://www.seara.com.br/produto/caldinho-de-feijao/"
+    },
+    {
+      "nome": "Fraldinha Suína Seara Reserva",
+      "url": "https://www.seara.com.br/produto/fraldinha-suina-seara-reserva/"
+    },
+    {
+      "nome": "Caldo de Mandioquinha com Frango Seara 300g",
+      "url": "https://www.seara.com.br/produto/caldo-de-mandioquinha-com-frango-na-panelinha/"
+    },
+    {
+      "nome": "Lombo em Cubos Seara Reserva",
+      "url": "https://www.seara.com.br/produto/lombo-em-cubos-seara-reserva/"
+    },
+    {
+      "nome": "Alcatra Suína para Grill Seara Reserva",
+      "url": "https://www.seara.com.br/produto/alcatra-grill-suino-seara-reserva/"
+    },
+    {
+      "nome": "T-bone Suíno Fatiado Seara Reserva",
+      "url": "https://www.seara.com.br/produto/t-bone-suino-fatiado-seara-reserva/"
+    },
+    {
+      "nome": "Arroz Carreteiro Seara 300g",
+      "url": "https://www.seara.com.br/produto/arroz-carreteiro-na-panelinha/"
+    },
+    {
+      "nome": "Pé Suíno Salgado Seara",
+      "url": "https://www.seara.com.br/produto/pe-suino-salgado-seara/"
+    },
+    {
+      "nome": "Barriga Suína em Cubos Seara Reserva",
+      "url": "https://www.seara.com.br/produto/barriga-suina-em-cubos-seara-reserva/"
+    },
+    {
+      "nome": "Escondidinho de Carne Moída Seara 300g",
+      "url": "https://www.seara.com.br/produto/escondidinho-de-carne-moida-na-panelinha/"
+    },
+    {
+      "nome": "Pernil Suíno Temperado Seara",
+      "url": "https://www.seara.com.br/produto/pernil-suino-temperado-seara/"
+    },
+    {
+      "nome": "Fricassê de Frango Seara 300g",
+      "url": "https://www.seara.com.br/produto/fricasse-de-frango-na-panelinha/"
+    },
+    {
+      "nome": "Bacalhau Desfiado Seara 400g",
+      "url": "https://www.seara.com.br/produto/bacalhau-desfiado-iqf-400g/"
+    },
+    {
+      "nome": "Rabo Suíno Salgado Seara",
+      "url": "https://www.seara.com.br/produto/rabo-suino-salgado-seara/"
+    },
+    {
+      "nome": "Filé de Peito em Tiras Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-em-tiras-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Moela de Frango Seara 1kg",
+      "url": "https://www.seara.com.br/produto/moela-de-frango-seara-1kg/"
+    },
+    {
+      "nome": "Caldo Verde com Calabresa Seara 300g",
+      "url": "https://www.seara.com.br/produto/caldo-verde-com-calabresa-na-panelinha/"
+    },
+    {
+      "nome": "Filé de Peito em Cubos Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-em-cubos-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Filé de Peito Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Postas de Bacalhau Seara 800g",
+      "url": "https://www.seara.com.br/produto/posta-de-bacalhau-800g/"
+    },
+    {
+      "nome": "Salaminho Seara",
+      "url": "https://www.seara.com.br/produto/salaminho-seara/"
+    },
+    {
+      "nome": "Coxinha da Asa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Bolinhos com Bacalhau Seara 300g",
+      "url": "https://www.seara.com.br/produto/bolinho-de-bacalhau-seara-300g/"
+    },
+    {
+      "nome": "Finesse de Peru Seara",
+      "url": "https://www.seara.com.br/produto/finesse-de-peru-seara/"
+    },
+    {
+      "nome": "Lombo Temperado Seara",
+      "url": "https://www.seara.com.br/produto/lombo-temperado-seara/"
+    },
+    {
+      "nome": "Frango Inteiro sem Miúdos Seara 5,5g",
+      "url": "https://www.seara.com.br/produto/frango-inteiro-congelado-sem-miudos-seara/"
+    },
+    {
+      "nome": "Frango de Padaria à Passarinho Seara 1kg",
+      "url": "https://www.seara.com.br/produto/petisco-temperado-frango-de-padaria-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Frango de Padaria na Cerveja Seara",
+      "url": "https://www.seara.com.br/produto/frango-de-padaria-na-cerveja-seara/"
+    },
+    {
+      "nome": "Frango de Padaria à Passarinho Seara 800g",
+      "url": "https://www.seara.com.br/produto/frango-de-padaria-passarinho-800g/"
+    },
+    {
+      "nome": "Filé de Peito em Bifes Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-em-bife-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Maminha Suína Seara Reserva",
+      "url": "https://www.seara.com.br/produto/maminha-suina-seara-reserva/"
+    },
+    {
+      "nome": "Frango Carcaça sem Miúdos Seara",
+      "url": "https://www.seara.com.br/produto/frango-inteiro-resfriado-sem-miudos-seara/"
+    },
+    {
+      "nome": "Prime Rib Suíno Seara Reserva",
+      "url": "https://www.seara.com.br/produto/prime-rib-suino-seara-reserva/"
+    },
+    {
+      "nome": "Pizza Levíssimo e Brócolis Seara 420g",
+      "url": "https://www.seara.com.br/produto/pizza-levissimo-e-brocolis/"
+    },
+    {
+      "nome": "Pizza de Frango com Catupiry® Seara 460g",
+      "url": "https://www.seara.com.br/produto/pizza-de-frango-com-catupiry-seara-460g/"
+    },
+    {
+      "nome": "Pizza de Lombo com Catupiry® Seara 460g",
+      "url": "https://www.seara.com.br/produto/pizza-de-lombo-com-catupiry-seara-460g/"
+    },
+    {
+      "nome": "Pizza Quatro Queijos Seara 460g",
+      "url": "https://www.seara.com.br/produto/pizza-quatro-queijos-seara-460g/"
+    },
+    {
+      "nome": "Pizza de Mussarela Seara 440g",
+      "url": "https://www.seara.com.br/produto/pizza-de-mussarela-seara-440g/"
+    },
+    {
+      "nome": "Pizza Portuguesa Seara 460g",
+      "url": "https://www.seara.com.br/produto/pizza-portuguesa-seara-460g/"
+    },
+    {
+      "nome": "Coxa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxa-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Meio da Asa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/meio-da-asa-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami Seara 1kg",
+      "url": "https://www.seara.com.br/produto/filezinho-de-frango-sassami-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Filé de Frango à Parmegiana Seara 500g",
+      "url": "https://www.seara.com.br/produto/file-de-frango-a-parmegiana/"
+    },
+    {
+      "nome": "Ave Fiesta Temperada Seara",
+      "url": "https://www.seara.com.br/produto/fiesta-temperado-aprox-34/"
+    },
+    {
+      "nome": "Sobrecoxa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Picanha Suína Porcionada Seara",
+      "url": "https://www.seara.com.br/produto/picanha-suina-porcionada-seara/"
+    },
+    {
+      "nome": "Filé Mignon Suíno em Medalhão Seara 800g",
+      "url": "https://www.seara.com.br/produto/file-mignon-suino-em-medalhao-seara-iqf-800g/"
+    },
+    {
+      "nome": "Bisteca Suína Seara 800g",
+      "url": "https://www.seara.com.br/produto/bisteca-suina-congelada-seara-800g/"
+    },
+    {
+      "nome": "Lombo Suíno Porcionado Seara",
+      "url": "https://www.seara.com.br/produto/lombo-suino-porcionado-seara/"
+    },
+    {
+      "nome": "Costela Suína Temperada Churrasco Seara",
+      "url": "https://www.seara.com.br/produto/costela-suina-temperada-churrasco-seara/"
+    },
+    {
+      "nome": "Copa Lombo Suína em Bifes Seara 800g",
+      "url": "https://www.seara.com.br/produto/copa-lombo-suina-em-bifes-seara-iqf-800g/"
+    },
+    {
+      "nome": "Hambúrguer de Frango Seara 672g",
+      "url": "https://www.seara.com.br/produto/hamburguer-de-frango-seara-672g/"
+    },
+    {
+      "nome": "Copa Lombo Suína Porcionada Seara",
+      "url": "https://www.seara.com.br/produto/copa-lombo-suino-porcionado-seara/"
+    },
+    {
+      "nome": "Texas Burger 90g",
+      "url": "https://www.seara.com.br/produto/texas-burguer-90g/"
+    },
+    {
+      "nome": "Texas Burger Misto 56g",
+      "url": "https://www.seara.com.br/produto/texas-burger-misto-56g/"
+    },
+    {
+      "nome": "Texas Burger Frango 56g",
+      "url": "https://www.seara.com.br/produto/texas-burguer-frango-56g/"
+    },
+    {
+      "nome": "Filé de Merluza Seara 500g",
+      "url": "https://www.seara.com.br/produto/file-de-merluza-seara-pescados-500g/"
+    },
+    {
+      "nome": "Postas de Tilápia Seara 500g",
+      "url": "https://www.seara.com.br/produto/posta-de-tilapia-seara-500g/"
+    },
+    {
+      "nome": "Filé de Salmão (Pedaço) Seara 500g",
+      "url": "https://www.seara.com.br/produto/file-de-salmao-inteiro-em-pedaco-seara-pescados-500g/"
+    },
+    {
+      "nome": "Panceta Suína Temperada Churrasco Seara",
+      "url": "https://www.seara.com.br/produto/panceta-suina-temperada-churrasco-seara/"
+    },
+    {
+      "nome": "Camarão Descascado 30/50 Seara 400g",
+      "url": "https://www.seara.com.br/produto/camarao-descascado-30-50-seara-pescados-400g/"
+    },
+    {
+      "nome": "Camarão Descascado 80/100 Seara 400g",
+      "url": "https://www.seara.com.br/produto/camarao-descascado-80-100-seara-400g/"
+    },
+    {
+      "nome": "Filé de Tilápia Seara 600g",
+      "url": "https://www.seara.com.br/produto/file-de-tilapia-seara-pescados-iqf-600g/"
+    },
+    {
+      "nome": "Camarão sem Cabeça 40/50 Seara 200g",
+      "url": "https://www.seara.com.br/produto/camarao-sem-cabeca-40-55-200g/"
+    },
+    {
+      "nome": "Camarão Descascado 60/80 Seara 400g",
+      "url": "https://www.seara.com.br/produto/camarao-descascado-60-80-seara-pescados-400g/"
+    },
+    {
+      "nome": "Camarão Descascado 30/45 Seara 200g",
+      "url": "https://www.seara.com.br/produto/camarao-descascado-30-45-200g/"
+    },
+    {
+      "nome": "Coxinha da Asa Temperada Churrasco Seara",
+      "url": "https://www.seara.com.br/produto/coxinha-temperada-churrasco-seara/"
+    },
+    {
+      "nome": "Filé de Salmão em Pedaços Seara 500g",
+      "url": "https://www.seara.com.br/produto/file-de-salmao-em-pedacos-seara-pescados-iqf-500g/"
+    },
+    {
+      "nome": "Coração Temperado Churrasco Seara",
+      "url": "https://www.seara.com.br/produto/coracao-temperado-churrasco-seara/"
+    },
+    {
+      "nome": "Picanha Suína Temperada Seara",
+      "url": "https://www.seara.com.br/produto/picanha-suina-temperada-churrasco-seara/"
+    },
+    {
+      "nome": "Filé de Coxa e Sobrecoxa Temperado Churrasco Seara",
+      "url": "https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-temperado-churrasco-seara/"
+    },
+    {
+      "nome": "Lombos de Bacalhau Seara 600g",
+      "url": "https://www.seara.com.br/produto/lombo-de-bacalhau-600g/"
+    },
+    {
+      "nome": "Kit Paella Seara 400g",
+      "url": "https://www.seara.com.br/produto/kit-paella-seara-pescados-iqf-400g/"
+    },
+    {
+      "nome": "Presunto Fatiado Seara 180g",
+      "url": "https://www.seara.com.br/produto/presunto-fatiado-seara-180g/"
+    },
+    {
+      "nome": "Sobrecoxa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-congelada-seara/"
+    },
+    {
+      "nome": "Fiesta na Churrasqueira ao Vinho Branco Seara",
+      "url": "https://www.seara.com.br/produto/fiesta-na-churrasqueira-ao-vinho-branco-seara-13kg/"
+    },
+    {
+      "nome": "Presunto de Peru Seara",
+      "url": "https://www.seara.com.br/produto/presunto-de-peru-seara/"
+    },
+    {
+      "nome": "Bife de Filé Mignon Suíno Seara Reserva",
+      "url": "https://www.seara.com.br/produto/bife-de-file-mignon-suino-seara-reserva/"
+    },
+    {
+      "nome": "Jerked Suíno Seara 3kg",
+      "url": "https://www.seara.com.br/produto/jerked-suino-seara-3kg/"
+    },
+    {
+      "nome": "Panceta Suína Porcionada Seara",
+      "url": "https://www.seara.com.br/produto/panceta-porcionada-seara/"
+    },
+    {
+      "nome": "Meio da Asa Suculentíssimo Seara 1kg",
+      "url": "https://www.seara.com.br/produto/meio-da-asa-temperada-suculentissimo-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Sobrecoxa Suculentíssimo Seara 1kg",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-temperada-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami Suculentíssimo Seara 1kg",
+      "url": "https://www.seara.com.br/produto/filezinho-de-peito-temperado-suculentissimo-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Coxa Suculentíssimo Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxa-temperada-suculentissimo-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Coxinha da Asa Suculentíssimo Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-temperada-suculentissimo-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Filé de Coxa e Sobrecoxa Suculentíssimo Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-temperada-suculentissimo-seara/"
+    },
+    {
+      "nome": "Filé de Peito Suculentíssimo Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-suculentissimo-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Bisteca Suína 4 Fatias Seara",
+      "url": "https://www.seara.com.br/produto/bisteca-suina-4-fatias-seara/"
+    },
+    {
+      "nome": "Filé Mignon Suíno Porcionado Seara",
+      "url": "https://www.seara.com.br/produto/file-mignon-suino-porcionado-seara/"
+    },
+    {
+      "nome": "Peito de Peru Fatiado Seara 150g",
+      "url": "https://www.seara.com.br/produto/peito-de-peru-fatiado-seara-150g/"
+    },
+    {
+      "nome": "Peru Temperado Seara",
+      "url": "https://www.seara.com.br/produto/peru-temperado-aprox-10kg/"
+    },
+    {
+      "nome": "Bife de Linguiça Seara 90g",
+      "url": "https://www.seara.com.br/produto/bife-de-linguica-seara-90g/"
+    },
+    {
+      "nome": "Mortadela sem Toucinho Seara 800g",
+      "url": "https://www.seara.com.br/produto/mortadela-sem-toucinho-seara-800g/"
+    },
+    {
+      "nome": "Bife de Pernil com Limão Seara 90g",
+      "url": "https://www.seara.com.br/produto/bife-de-pernil-com-limao-seara-90g/"
+    },
+    {
+      "nome": "Peito de Frango Fatiado Seara 150g",
+      "url": "https://www.seara.com.br/produto/peito-de-frango-fatiado-seara-150g/"
+    },
+    {
+      "nome": "Peito de Frango Defumado Seara",
+      "url": "https://www.seara.com.br/produto/peito-de-frango-defumado-seara/"
+    },
+    {
+      "nome": "Patê de Mortadela Seara 100g",
+      "url": "https://www.seara.com.br/produto/pate-de-mortadela-seara-100g/"
+    },
+    {
+      "nome": "Patê de Presunto Seara 100g",
+      "url": "https://www.seara.com.br/produto/pate-de-presunto-seara-100g/"
+    },
+    {
+      "nome": "Patê de Frango Seara 100g",
+      "url": "https://www.seara.com.br/produto/pate-de-frango-seara-100g/"
+    },
+    {
+      "nome": "Patê de Peito de Peru Seara 100g",
+      "url": "https://www.seara.com.br/produto/pate-de-peito-de-peru-seara-100g/"
+    },
+    {
+      "nome": "Patê de Frango com Ervas Seara 100g",
+      "url": "https://www.seara.com.br/produto/pate-de-frango-com-ervas-seara-100g/"
+    },
+    {
+      "nome": "Mortadela com Toucinho Seara 800g",
+      "url": "https://www.seara.com.br/produto/mortadela-com-toucinho-seara-800g/"
+    },
+    {
+      "nome": "Mix de Ingredientes Suínos Salgados Seara",
+      "url": "https://www.seara.com.br/produto/mix-de-ingredientes-suinos-salgados-seara/"
+    },
+    {
+      "nome": "Mortadela Tradicional Fatiada Seara 180g",
+      "url": "https://www.seara.com.br/produto/mortadela-tradicional-fatiada-seara-180g/"
+    },
+    {
+      "nome": "Mortadela de Frango Seara 400g",
+      "url": "https://www.seara.com.br/produto/mortadela-de-frango-seara-400g/"
+    },
+    {
+      "nome": "Máscara Suína Salgada Seara",
+      "url": "https://www.seara.com.br/produto/mascara-suina-salgada-seara/"
+    },
+    {
+      "nome": "Bife de Panela Acebolado Seara 90g",
+      "url": "https://www.seara.com.br/produto/bife-de-panela-acebolado-seara-90g/"
+    },
+    {
+      "nome": "Linguiça Toscana Seara 5kg",
+      "url": "https://www.seara.com.br/produto/linguica-toscana-seara-congelada-5kg/"
+    },
+    {
+      "nome": "Linguiça Suína Seara 700g",
+      "url": "https://www.seara.com.br/produto/linguica-suina-seara-700g/"
+    },
+    {
+      "nome": "Linguiça Suína Seara 5kg",
+      "url": "https://www.seara.com.br/produto/linguica-suina-seara-5kg/"
+    },
+    {
+      "nome": "Linguiça de Pernil Seara 700g",
+      "url": "https://www.seara.com.br/produto/linguica-de-pernil-seara-700g/"
+    },
+    {
+      "nome": "Linguiça de Pernil Seara 5kg",
+      "url": "https://www.seara.com.br/produto/linguica-de-pernil-seara-5kg/"
+    },
+    {
+      "nome": "Linguiça de Frango Seara 700g",
+      "url": "https://www.seara.com.br/produto/linguica-de-frango-churrasco-seara-700g/"
+    },
+    {
+      "nome": "Linguiça de Frango Seara 5kg",
+      "url": "https://www.seara.com.br/produto/linguica-de-frango-seara-5kg/"
+    },
+    {
+      "nome": "Linguiça Apimentada Seara 600g",
+      "url": "https://www.seara.com.br/produto/linguica-apimentada-seara/"
+    },
+    {
+      "nome": "Linguiça Alho e Ervas Seara 600g",
+      "url": "https://www.seara.com.br/produto/linguica-alho-e-ervas-seara/"
+    },
+    {
+      "nome": "Linguiça Chimichurri Seara 600g",
+      "url": "https://www.seara.com.br/produto/linguica-chimichurri-seara-600g/"
+    },
+    {
+      "nome": "Paio Seara",
+      "url": "https://www.seara.com.br/produto/paio-seara/"
+    },
+    {
+      "nome": "Linguiça Paio Seara 370g",
+      "url": "https://www.seara.com.br/produto/linguica-paio-seara-370g/"
+    },
+    {
+      "nome": "Linguiça Defumada Reta Seara",
+      "url": "https://www.seara.com.br/produto/linguica-reta-seara/"
+    },
+    {
+      "nome": "Linguiça Fininha Defumada Seara",
+      "url": "https://www.seara.com.br/produto/linguica-fininha-defumada-seara-2/"
+    },
+    {
+      "nome": "Linguiça Fininha Defumada Seara 215g",
+      "url": "https://www.seara.com.br/produto/linguica-fininha-defumada-seara/"
+    },
+    {
+      "nome": "Lombo Suíno Temperado Seara",
+      "url": "https://www.seara.com.br/produto/lombo-suino-resfriado-temperado-seara/"
+    },
+    {
+      "nome": "Lasanha à Bolonhesa Seara 350g",
+      "url": "https://www.seara.com.br/produto/lasanha-bolonhesa-seara-350g/"
+    },
+    {
+      "nome": "Lasanha à Bolonhesa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/lasanha-bolonhesa-seara-1kg/"
+    },
+    {
+      "nome": "Lasanha à Parisiense Seara 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-parisiense-seara-600g/"
+    },
+    {
+      "nome": "Lasanha de Presunto e Queijo Seara 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-de-presunto-e-queijo-seara-600g/"
+    },
+    {
+      "nome": "Lasanha de Frango Seara 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-de-frango-seara-600g/"
+    },
+    {
+      "nome": "Lasanha de Calabresa Seara 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-de-calabresa-seara-600g/"
+    },
+    {
+      "nome": "Lasanha 4 Queijos Seara 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-4-queijos-seara-600g/"
+    },
+    {
+      "nome": "Mortadela Seara",
+      "url": "https://www.seara.com.br/produto/mortadela-seara/"
+    },
+    {
+      "nome": "Moela Bandeja Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/moela-bandeja-seara-organico-600g/"
+    },
+    {
+      "nome": "Frango sem Miúdos Seara Orgânico",
+      "url": "https://www.seara.com.br/produto/frango-sem-miudos-seara-organico/"
+    },
+    {
+      "nome": "Ave Fiesta Temperada Seara Orgânico",
+      "url": "https://www.seara.com.br/produto/ave-fiesta-organico-aprox-28kg/"
+    },
+    {
+      "nome": "Fígado Bandeja Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/figado-bandeja-seara-organico-600g/"
+    },
+    {
+      "nome": "Coxinha da Asa Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/coxinha-de-asa-seara-organico-iqf-600g/"
+    },
+    {
+      "nome": "Sobrecoxa Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-de-frango-organico-seara-iqf-600g/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/filezinho-sassami-seara-organico-iqf-600g/"
+    },
+    {
+      "nome": "Filé de Peito em Bifes Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/file-de-peito-em-bifes-seara-organico-iqf-600g/"
+    },
+    {
+      "nome": "Filé de Peito Bandeja Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/file-de-peito-bandeja-seara-organico-600g/"
+    },
+    {
+      "nome": "Filé de Coxa e Sobrecoxa Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-organico-sem-osso-seara-iqf-600g/"
+    },
+    {
+      "nome": "Coxa Bandeja Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/coxa-de-frango-organico-seara-bandeja-600g/"
+    },
+    {
+      "nome": "Filé de Peito em Tiras Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/file-de-peito-em-tiras-seara-organico-iqf-600g/"
+    },
+    {
+      "nome": "Coração Bandeja Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/coracao-seara-organico-bandeja-600g/"
+    },
+    {
+      "nome": "Sobrecoxa Bandeja Seara Orgânico 600g",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-bandeja-seara-organico-600g/"
+    },
+    {
+      "nome": "Kibe Seara 500g",
+      "url": "https://www.seara.com.br/produto/kibe-seara-500g/"
+    },
+    {
+      "nome": "Frango Inteiro com Miúdos Seara",
+      "url": "https://www.seara.com.br/produto/frango-inteiro-congelado-pacote/"
+    },
+    {
+      "nome": "Filé Mignon Suíno Temperado Seara",
+      "url": "https://www.seara.com.br/produto/file-mignon-suino-resfriado-temperado-seara/"
+    },
+    {
+      "nome": "Filé de Peito Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-congelado-seara/"
+    },
+    {
+      "nome": "Jerked Suíno Seara 400g",
+      "url": "https://www.seara.com.br/produto/jerked-suino-seara-400g/"
+    },
+    {
+      "nome": "Costela Suína Temperada Seara",
+      "url": "https://www.seara.com.br/produto/costela-suina-temperada-resfriada-seara/"
+    },
+    {
+      "nome": "Coxinha da Asa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-resfriada-seara-1kg/"
+    },
+    {
+      "nome": "Sobrecoxa Temperada Seara Assa Fácil 800g",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-assa-facil-800g/"
+    },
+    {
+      "nome": "Ave Fiesta Temperada Seara Assa Fácil",
+      "url": "https://www.seara.com.br/produto/fiesta-assa-facil-aprox-33kg/"
+    },
+    {
+      "nome": "Frango Inteiro Temperado Seara Assa Fácil",
+      "url": "https://www.seara.com.br/produto/frango-inteiro-temperado-seara-assa-facil/"
+    },
+    {
+      "nome": "Filé de Peito Temperado Seara Assa Fácil 800g",
+      "url": "https://www.seara.com.br/produto/file-de-peito-temperado-seara-assa-facil-800g/"
+    },
+    {
+      "nome": "Coxa Temperada Seara Assa Fácil 800g",
+      "url": "https://www.seara.com.br/produto/coxa-temperada-seara-assa-facil-800g/"
+    },
+    {
+      "nome": "Peru Temperado Seara Assa Fácil",
+      "url": "https://www.seara.com.br/produto/peru-inteiro-temperado-assa-facil-aprox-38kg/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami Seara 1kg",
+      "url": "https://www.seara.com.br/produto/filezinho-peito-congelada-alm-se/"
+    },
+    {
+      "nome": "Coxinha da Asa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-congelada-seara-1kg/"
+    },
+    {
+      "nome": "Mandioca Supreme Seara Nature 600g",
+      "url": "https://www.seara.com.br/produto/mandioca-supreme-seara-nature-600g/"
+    },
+    {
+      "nome": "Mandioca Supreme Seara Nature 1,5kg",
+      "url": "https://www.seara.com.br/produto/mandioca-supreme-seara-nature/"
+    },
+    {
+      "nome": "Mandioca Tolete Seara Nature 1kg",
+      "url": "https://www.seara.com.br/produto/mandioca-tolete-seara-nature/"
+    },
+    {
+      "nome": "Brócolis Florete Seara Nature 1,05kg",
+      "url": "https://www.seara.com.br/produto/brocolis-florete-congelado-seara-nature-1kg/"
+    },
+    {
+      "nome": "Brócolis Florete Seara Nature 300g",
+      "url": "https://www.seara.com.br/produto/brocolis-florete-seara-nature-300g/"
+    },
+    {
+      "nome": "Seleta Mista Seara Nature 300g",
+      "url": "https://www.seara.com.br/produto/seleta-mista-seara-nature-300g/"
+    },
+    {
+      "nome": "Seleta Mista Seara Nature 1,05kg",
+      "url": "https://www.seara.com.br/produto/seleta-mista-congelada-seara-nature-105kg/"
+    },
+    {
+      "nome": "Couve Flor Seara Nature 300g",
+      "url": "https://www.seara.com.br/produto/couve-flor-seara-nature-300g/"
+    },
+    {
+      "nome": "Ervilha Seara Nature 300g",
+      "url": "https://www.seara.com.br/produto/ervilha-congelada-seara-nature-300g/"
+    },
+    {
+      "nome": "Empanado em Crosta de Grãos Seara Nature 300g",
+      "url": "https://www.seara.com.br/produto/filezinho-de-frango-em-crosta-de-graos-seara-nature-300g/"
+    },
+    {
+      "nome": "Costela Suína Salgada Seara",
+      "url": "https://www.seara.com.br/produto/costela-suina-salgada-seara/"
+    },
+    {
+      "nome": "Filé de Coxa e Sobrecoxa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Barriga Suína Temperada Seara",
+      "url": "https://www.seara.com.br/produto/barriga-suina-resfriada-temperada-seara/"
+    },
+    {
+      "nome": "Coxa e Sobrecoxa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coxa-com-sobrecoxa-resfriada-seara-1-kg/"
+    },
+    {
+      "nome": "Escondidinho de Calabresa Seara 600g",
+      "url": "https://www.seara.com.br/produto/escondidinho-de-calabresa-seara-600g/"
+    },
+    {
+      "nome": "Pernil com Osso sem Tempero Seara",
+      "url": "https://www.seara.com.br/produto/pernil-com-osso-sem-temperado-seara/"
+    },
+    {
+      "nome": "Coração de Frango Seara 1kg",
+      "url": "https://www.seara.com.br/produto/coracao-de-frango-congelado-seara-1kg/"
+    },
+    {
+      "nome": "Copa Lombo Suína Temperada Seara",
+      "url": "https://www.seara.com.br/produto/copa-lombo-suina-temperada-seara/"
+    },
+    {
+      "nome": "Banha Suína Seara 1kg",
+      "url": "https://www.seara.com.br/produto/banha-suina-seara-1kg/"
+    },
+    {
+      "nome": "Peito de Peru Recheado Seara",
+      "url": "https://www.seara.com.br/produto/peito-de-peru-recheado-seara/"
+    },
+    {
+      "nome": "Fettuccine com Levíssimo e Brócolis Seara 350g",
+      "url": "https://www.seara.com.br/produto/fettuccine-com-levissimo-e-brocolis-seara-350g/"
+    },
+    {
+      "nome": "Frango a Passarinho Seara 1kg",
+      "url": "https://www.seara.com.br/produto/frango-a-passarinho-seara-iqf-1kg/"
+    },
+    {
+      "nome": "Peito de Frango Desfiado Seara 400g",
+      "url": "https://www.seara.com.br/produto/peito-de-frango-desfiado-seara-prepara-facil-400g/"
+    },
+    {
+      "nome": "Apresuntado Retangular Seara",
+      "url": "https://www.seara.com.br/produto/apresuntado-retangular-seara/"
+    },
+    {
+      "nome": "Yakisoba Seara 500g",
+      "url": "https://www.seara.com.br/produto/yakisoba-seara/"
+    },
+    {
+      "nome": "Penne à Parisiense Seara 350g",
+      "url": "https://www.seara.com.br/produto/penne-a-parisiense/"
+    },
+    {
+      "nome": "Costela Suína Seara",
+      "url": "https://www.seara.com.br/produto/costela-suina-congelada-seara/"
+    },
+    {
+      "nome": "Hot Hit X-Bacon Seara 145g",
+      "url": "https://www.seara.com.br/produto/hot-hit-bacon-seara/"
+    },
+    {
+      "nome": "Hot Hit Cheddar Seara 145g",
+      "url": "https://www.seara.com.br/produto/hot-hit-cheddar-seara-145g/"
+    },
+    {
+      "nome": "Hot Hit Picanha Seara 145g",
+      "url": "https://www.seara.com.br/produto/hot-hit-picanha-seara-145g/"
+    },
+    {
+      "nome": "Apresuntado Fatiado Seara 180g",
+      "url": "https://www.seara.com.br/produto/apresuntado-fatiado-seara/"
+    },
+    {
+      "nome": "Hot Hit Barbecue Seara 145g",
+      "url": "https://www.seara.com.br/produto/hot-hit-barbecue-seara-145g/"
+    },
+    {
+      "nome": "Hot Hit Cheddar e Bacon Seara 145g",
+      "url": "https://www.seara.com.br/produto/hot-hit-cheddar-e-bacon-seara-145g/"
+    },
+    {
+      "nome": "Burrito Hot Hit de Costela com Barbecue Seara 100g",
+      "url": "https://www.seara.com.br/produto/burrito-hot-hit-de-costela-com-barbecue-seara-100g/"
+    },
+    {
+      "nome": "Asa Inteira Seara 1kg",
+      "url": "https://www.seara.com.br/produto/asa-inteira-seara-1kg/"
+    },
+    {
+      "nome": "Burrito Hot Hit de Frango com Requeijão Seara 100g",
+      "url": "https://www.seara.com.br/produto/burrito-frango-com-requeijao-hot-hit-seara-100g/"
+    },
+    {
+      "nome": "Burrito Hot Hit de Pizza Seara 100g",
+      "url": "https://www.seara.com.br/produto/burrito-pizza-hot-hit-seara/"
+    },
+    {
+      "nome": "Tender Suíno Bolinha Seara",
+      "url": "https://www.seara.com.br/produto/tender-suino-bolinha-seara/"
+    },
+    {
+      "nome": "Ave Fiesta Sabor Mediterrâneo Seara",
+      "url": "https://www.seara.com.br/produto/ave-fiesta-sabor-mediterraneo-seara/"
+    },
+    {
+      "nome": "Peito de Fiesta Recheio de Ervas Seara",
+      "url": "https://www.seara.com.br/produto/peito-fiesta-recheio-de-ervas-seara/"
+    },
+    {
+      "nome": "Almôndega Seara 500g",
+      "url": "https://www.seara.com.br/produto/almondega-seara-500g/"
+    },
+    {
+      "nome": "Fettuccine à Bolonhesa Seara 350g",
+      "url": "https://www.seara.com.br/produto/fettuccine-a-bolonhesa/"
+    },
+    {
+      "nome": "Pernil Desossado Temperado Seara",
+      "url": "https://www.seara.com.br/produto/pernil-sem-osso-temperado-seara/"
+    },
+    {
+      "nome": "Escondidinho de Carne Moída Seara 600g",
+      "url": "https://www.seara.com.br/produto/escondidinho-de-carne/"
+    },
+    {
+      "nome": "Frango a Passarinho Seara 1kg",
+      "url": "https://www.seara.com.br/produto/frango-a-passarinho-pacote-congelada/"
+    },
+    {
+      "nome": "Mac&Cheese Tradicional Seara 300g",
+      "url": "https://www.seara.com.br/produto/maccheese-tradicional-seara-300g/"
+    },
+    {
+      "nome": "Galeto sem Miúdos Seara 800g",
+      "url": "https://www.seara.com.br/produto/galeto-congelado/"
+    },
+    {
+      "nome": "Copa Lombo Suína Seara 800g",
+      "url": "https://www.seara.com.br/produto/copa-lombo-suino-em-bifes-seara-iqf-800g/"
+    },
+    {
+      "nome": "Meio da Asa Seara 1kg",
+      "url": "https://www.seara.com.br/produto/meio-da-asa-congelada/"
+    },
+    {
+      "nome": "Mac&Cheese Cheddar e Bacon Seara 300g",
+      "url": "https://www.seara.com.br/produto/maccheese-cheddar-e-bacon-seara-300g/"
+    },
+    {
+      "nome": "Frango Inteiro Caipira Nhô Bento",
+      "url": "https://www.seara.com.br/produto/frango-inteiro-caipira-nho-bento/"
+    },
+    {
+      "nome": "Ingredientes para Feijoada Seara 1kg",
+      "url": "https://www.seara.com.br/produto/ingredientes-para-feijoada-resfriado/"
+    },
+    {
+      "nome": "Frango à Passarinho Caipira Nhô Bento 700g",
+      "url": "https://www.seara.com.br/produto/frango-a-passarinho-caipira-nho-bento-700g/"
+    },
+    {
+      "nome": "Coração de Frango Caipira Bandeja Nhô Bento 600g",
+      "url": "https://www.seara.com.br/produto/coracao-frango-caipira-bandeja-nho-bento/"
+    },
+    {
+      "nome": "Coxa de Frango Caipira Bandeja Nhô Bento 600g",
+      "url": "https://www.seara.com.br/produto/coxa-de-frango-caipira-bandeja-nho-bento-600g/"
+    },
+    {
+      "nome": "Filé de Peito de Frango Caipira Bandeja Nhô Bento 600g",
+      "url": "https://www.seara.com.br/produto/file-de-peito-de-frango-caipira-bandeja-nho-bento/"
+    },
+    {
+      "nome": "Moela de Frango Caipira Bandeja Nhô Bento 600g",
+      "url": "https://www.seara.com.br/produto/moela-de-frango-caipira-bandeja-nho-bento-600g/"
+    },
+    {
+      "nome": "Asa Inteira Caipira Bandeja Nhô Bento 700g",
+      "url": "https://www.seara.com.br/produto/asa-inteira-caipira-bandeja-nho-bento-700g/"
+    },
+    {
+      "nome": "Frango Caipira Cortado Nhô Bento",
+      "url": "https://www.seara.com.br/produto/frango-caipira-nho-bento-cortado/"
+    },
+    {
+      "nome": "Angus Burger com Bacon Seara Gourmet 150g",
+      "url": "https://www.seara.com.br/produto/angus-burger-com-bacon-seara-gourmet-150g/"
+    },
+    {
+      "nome": "Angus Burger com Costela Seara Gourmet 150g",
+      "url": "https://www.seara.com.br/produto/angus-burger-com-costela-seara-gourmet-150g/"
+    },
+    {
+      "nome": "Angus Burger com Trufas Seara Gourmet 150g",
+      "url": "https://www.seara.com.br/produto/angus-burger-com-trufas-seara-gourmet-150g/"
+    },
+    {
+      "nome": "Angus Burger com Fraldinha Seara Gourmet 150g",
+      "url": "https://www.seara.com.br/produto/angus-burger-com-fraldinha-seara-gourmet-150g/"
+    },
+    {
+      "nome": "Presunto Royal Fatiado Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/presunto-royal-fatiado-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Sobrecoxa de Frango Caipira Bandeja Nhô Bento 600g",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-sem-pele-nho-bento-caipira/"
+    },
+    {
+      "nome": "Filé de Coxa e Sobrecoxa DaGranja 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-dagranja-iqf-1kg/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami DaGranja 1kg",
+      "url": "https://www.seara.com.br/produto/filezinho-de-peito-dagranja-iqf-1kg-2/"
+    },
+    {
+      "nome": "Coxa DaGranja 1kg",
+      "url": "https://www.seara.com.br/produto/coxa-dagranja-iqf-1kg/"
+    },
+    {
+      "nome": "Filé de Peito DaGranja 1kg",
+      "url": "https://www.seara.com.br/produto/file-de-peito-dagranja-iqf-1kg/"
+    },
+    {
+      "nome": "Frango Sem Miúdos DaGranja",
+      "url": "https://www.seara.com.br/produto/frango-sem-miudos-dagranja/"
+    },
+    {
+      "nome": "Filé de Peito Bandeja DaGranja 600g",
+      "url": "https://www.seara.com.br/produto/file-peito-dagranja-bandeja-600g/"
+    },
+    {
+      "nome": "Meio da Asa Bandeja DaGranja 600g",
+      "url": "https://www.seara.com.br/produto/meio-da-asa-bandeja-dagranja-600g/"
+    },
+    {
+      "nome": "Coxinha da Asa DaGranja 1kg",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-dagranja-iqf-1kg/"
+    },
+    {
+      "nome": "Coração Bandeja DaGranja 600g",
+      "url": "https://www.seara.com.br/produto/coracao-bandeja-dagranja-600g/"
+    },
+    {
+      "nome": "Sobrecoxa DaGranja 1kg",
+      "url": "https://www.seara.com.br/produto/filezinho-de-peito-dagranja-iqf-1kg/"
+    },
+    {
+      "nome": "Filé de Coxa e Sobrecoxa Bandeja DaGranja 600g",
+      "url": "https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-dagranja-bandeja-600g/"
+    },
+    {
+      "nome": "Sobrecoxa Bandeja DaGranja 600g",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-dagranja-bandeja-600g/"
+    },
+    {
+      "nome": "Coxa Bandeja DaGranja 600g",
+      "url": "https://www.seara.com.br/produto/coxa-bandeja-dagranja-600g/"
+    },
+    {
+      "nome": "Frango de Padaria Tempero Tradicional",
+      "url": "https://www.seara.com.br/produto/frango-de-padaria-tempero-tradicional/"
+    },
+    {
+      "nome": "Presunto Alemão Fatiado Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/presunto-alemao-fatiado-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Mortadela Defumada Fatiada Seara Gourmet 150g",
+      "url": "https://www.seara.com.br/produto/mortadela-defumada-fatiada-seara-gourmet-150g/"
+    },
+    {
+      "nome": "Mortadela Italiana 471 Fatiada Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/mortadela-italiana-471-fatiada-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Mortadela Italiana 471SP Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/mortadela-italiana-471/"
+    },
+    {
+      "nome": "Mortadela Defumada Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/mortadela-defumada-seara-gourmet/"
+    },
+    {
+      "nome": "Mortadela Defumada Fatiada Seara Gourmet 180g",
+      "url": "https://www.seara.com.br/produto/mortadela-defumada-fat-seara-gourmet/"
+    },
+    {
+      "nome": "Tender Defumado Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/tender-defumado-seara-gourmet/"
+    },
+    {
+      "nome": "Salame com Alho Negro Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/salame-com-alho-negro-seara-gourmet-3/"
+    },
+    {
+      "nome": "Salame com Vinho Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/salame-com-vinho-seara-gourmet/"
+    },
+    {
+      "nome": "Salame Italiano Grande Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/salame-italiano-grande-seara-gourmet/"
+    },
+    {
+      "nome": "Salame Hamburguês Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/salame-hamburgues-seara-gourmet/"
+    },
+    {
+      "nome": "Salame Italiano Pequeno Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/salame-italiano-pequeno-seara-gourmet/"
+    },
+    {
+      "nome": "Salame Tipo Italiano Fatiado Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/salame-tipo-italiano-fatiado-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Salame tipo Hamburguês Fatiado Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/salame-tipo-hamburgues-fatiado-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Salame com Borda de Pimenta Fatiado Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/salame-com-borda-pimenta-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Pepperoni Fatiado Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/pepperoni-fatiado-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Copa Fatiada Seara Gourmet 100g",
+      "url": "https://www.seara.com.br/produto/copa-fatiada-seara-gourmet-100g/"
+    },
+    {
+      "nome": "Jamón Serrano Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/presunto-serrano-seara-gourmet/"
+    },
+    {
+      "nome": "Jamón Serrano Fatiado Seara Gourmet 80g",
+      "url": "https://www.seara.com.br/produto/jamon-serrano-fatiado-seara-gourmet/"
+    },
+    {
+      "nome": "Presunto Royal Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/presunto-royal-seara-gourmet/"
+    },
+    {
+      "nome": "Lombo Canadense Fatiado Seara Gourmet 150g",
+      "url": "https://www.seara.com.br/produto/lombo-canadense-fatiado-seara-gourmet-200g/"
+    },
+    {
+      "nome": "Lombo Tipo Canadense Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/lombo-tipo-canadense-seara-gourmet/"
+    },
+    {
+      "nome": "Presunto de Parma Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/presunto-de-parma-seara-gourmet/"
+    },
+    {
+      "nome": "Presunto Cru Italiano Seara Gourmet 80g",
+      "url": "https://www.seara.com.br/produto/presunto-cru-italiano-seara-gourmet-80g/"
+    },
+    {
+      "nome": "Pernil Temperado com Limão e Ervas Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/pernil-temperado-com-limao-e-ervas-seara-gourmet/"
+    },
+    {
+      "nome": "Pizza Calabrese Seara Gourmet 450g",
+      "url": "https://www.seara.com.br/produto/pizza-calabrese-seara-gourmet/"
+    },
+    {
+      "nome": "Pizza Margherita Seara Gourmet 450g",
+      "url": "https://www.seara.com.br/produto/pizza-margherita-seara-gourmet-450g/"
+    },
+    {
+      "nome": "Pizza Pepperoni Seara Gourmet 450g",
+      "url": "https://www.seara.com.br/produto/pizza-de-pepperoni-seara-gourmet/"
+    },
+    {
+      "nome": "Pizza Frango com Requeijão Seara Gourmet 450g",
+      "url": "https://www.seara.com.br/produto/pizza-frango-com-requeijao-seara-gourmet-450g/"
+    },
+    {
+      "nome": "Pizza Lombo com Requeijão Seara Gourmet 450g",
+      "url": "https://www.seara.com.br/produto/pizza-lombo-com-requeijao-seara-gourmet-450g/"
+    },
+    {
+      "nome": "Tomahawk Suíno Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/tomahawk-suino-seara-gourmet/"
+    },
+    {
+      "nome": "Tradicional Burger Seara Gourmet 360g",
+      "url": "https://www.seara.com.br/produto/tradicional-burger-seara-gourmet-360g/"
+    },
+    {
+      "nome": "Frango Crispy Burguer Seara Gourmet 320g",
+      "url": "https://www.seara.com.br/produto/frango-crispy-burger-seara-gourmet-320g/"
+    },
+    {
+      "nome": "Gran Angus Burger Seara Gourmet 400g",
+      "url": "https://www.seara.com.br/produto/gran-angus-burger-seara-gourmet-400g/"
+    },
+    {
+      "nome": "100% Vegetal Burger Seara Gourmet 310g",
+      "url": "https://www.seara.com.br/produto/incrivel-burger-seara-gourmet-310g/"
+    },
+    {
+      "nome": "Polpetone Seara Gourmet 320g",
+      "url": "https://www.seara.com.br/produto/polpetone-seara-gourmet-320g/"
+    },
+    {
+      "nome": "Linguiça de Pernil com Queijo Coalho Seara Gourmet 500g",
+      "url": "https://www.seara.com.br/produto/linguica-de-pernil-com-queijo-coalho-seara-gourmet-500g/"
+    },
+    {
+      "nome": "Linguiça com Alho Poró Seara Gourmet 500g",
+      "url": "https://www.seara.com.br/produto/linguica-de-alho-poro-seara-gourmet/"
+    },
+    {
+      "nome": "Linguiça de Frango com Bacon Seara Gourmet 500g",
+      "url": "https://www.seara.com.br/produto/linguica-de-frango-com-bacon-seara-gourmet/"
+    },
+    {
+      "nome": "Linguiça com Pimenta Biquinho Seara Gourmet 500g",
+      "url": "https://www.seara.com.br/produto/linguica-com-pimenta-biquinho-seara-gourmet/"
+    },
+    {
+      "nome": "Linguiça Apimentada Seara Gourmet 450g",
+      "url": "https://www.seara.com.br/produto/linguica-apimentada-seara-gourmet/"
+    },
+    {
+      "nome": "Linguiça tipo Cuiabana Seara Gourmet 500g",
+      "url": "https://www.seara.com.br/produto/linguica-tipo-cuiabana-seara-gourmet-500g/"
+    },
+    {
+      "nome": "Lasanha Bolognese Seara Gourmet 350g",
+      "url": "https://www.seara.com.br/produto/lasanha-bolognese-seara-gourmet-350g/"
+    },
+    {
+      "nome": "Lasanha Bolognese Seara Gourmet 800g",
+      "url": "https://www.seara.com.br/produto/lasanha-bolognese-seara-gourmet-800g/"
+    },
+    {
+      "nome": "Lasanha Quatro Queijos Seara Gourmet 350g",
+      "url": "https://www.seara.com.br/produto/lasanha-quatro-queijos-seara-gourmet-350g/"
+    },
+    {
+      "nome": "Picanha Suína ao Alho Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/picanha-suina-ao-alho-congelada/"
+    },
+    {
+      "nome": "Sobrecoxa com Chimichurri Seara Gourmet 800g",
+      "url": "https://www.seara.com.br/produto/sobrecoxa-com-chimichurri-seara-gourmet/"
+    },
+    {
+      "nome": "Panceta Suína com Lemon Pepper Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/panceta-suina-lemon-pepper-congelada/"
+    },
+    {
+      "nome": "Panceta com Ervas e Tomate Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/panceta-recheada-com-ervas-e-tomate/"
+    },
+    {
+      "nome": "Bacon Extra Double Lombo Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/bacon-extra-double-lombo-seara-gourmet/"
+    },
+    {
+      "nome": "Bacon em Fatias Seara Gourmet 250g",
+      "url": "https://www.seara.com.br/produto/bacon-fatias-seara-gourmet/"
+    },
+    {
+      "nome": "Bacon Tablete Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/bacon-tablete-seara-gourmet/"
+    },
+    {
+      "nome": "Bacon Fatias Double Smoked Seara Gourmet 180g",
+      "url": "https://www.seara.com.br/produto/bacon-fatias-double-smoked-seara-gourmet-180g/"
+    },
+    {
+      "nome": "Bacon em Cubos Seara Gourmet 140g",
+      "url": "https://www.seara.com.br/produto/bacon-em-cubos-seara-gourmet-140g/"
+    },
+    {
+      "nome": "Pão de Queijo Seara Gourmet 300g",
+      "url": "https://www.seara.com.br/produto/pao-de-queijo-seara-gourmet-300g/"
+    },
+    {
+      "nome": "Coxinha da Asa Buffalo Wings Seara Gourmet 800g",
+      "url": "https://www.seara.com.br/produto/coxinha-da-asa-buffalo-wings-seara-gourmet/"
+    },
+    {
+      "nome": "Lombo Fatiado Barbecue Seara Gourmet 1kg",
+      "url": "https://www.seara.com.br/produto/lombo-fatiado-barbecue-seara-gourmet-1kg/"
+    },
+    {
+      "nome": "Coração com Ervas Finas Seara Gourmet 800g",
+      "url": "https://www.seara.com.br/produto/coracao-com-ervas-finas-seara-gourmet-800g/"
+    },
+    {
+      "nome": "Costela Suína com Alecrim Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/costela-suina-com-alecrim-seara-gourmet/"
+    },
+    {
+      "nome": "Filé de Coxa e Sobrecoxa Limão e Ervas  Assa fácil Seara Gourmet 800g",
+      "url": "https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-limao-e-ervas-seara-gourmet-800g/"
+    },
+    {
+      "nome": "Salsicha Hot Dog Rezende 5kg",
+      "url": "https://www.seara.com.br/produto/salsicha-rezende/"
+    },
+    {
+      "nome": "Salsicha Hot Dog Rezende 500g",
+      "url": "https://www.seara.com.br/produto/salsicha-hot-dog-rezende-500g/"
+    },
+    {
+      "nome": "Steak de Frango Rezende 100g",
+      "url": "https://www.seara.com.br/produto/steak-de-frango-rezende/"
+    },
+    {
+      "nome": "Chicken Bits Rezende 1kg",
+      "url": "https://www.seara.com.br/produto/chicken-bits-rezende/"
+    },
+    {
+      "nome": "Batata Palito Rezende 400g",
+      "url": "https://www.seara.com.br/produto/batata-palito-congelada-rezende-400g/"
+    },
+    {
+      "nome": "Pizza de Calabresa Rezende 400g",
+      "url": "https://www.seara.com.br/produto/pizza-de-calabresa-rezende-400g/"
+    },
+    {
+      "nome": "Pizza de Frango com Requeijão Rezende",
+      "url": "https://www.seara.com.br/produto/pizza-de-frango-com-requeijao-rezende-400g/"
+    },
+    {
+      "nome": "Pizza de Mussarela Rezende",
+      "url": "https://www.seara.com.br/produto/pizza-de-mussarela-rezende-400g/"
+    },
+    {
+      "nome": "Hambúrguer Rezende 56g",
+      "url": "https://www.seara.com.br/produto/hamburguer-rezende-56g/"
+    },
+    {
+      "nome": "Hambúrguer Rezende 672g",
+      "url": "https://www.seara.com.br/produto/hamburguer-rezende-672g/"
+    },
+    {
+      "nome": "Linguiça Suína Rezende 700g",
+      "url": "https://www.seara.com.br/produto/linguica-suina-rezende-700g/"
+    },
+    {
+      "nome": "Linguiça Palitus Rezende",
+      "url": "https://www.seara.com.br/produto/linguica-palitus-rezende/"
+    },
+    {
+      "nome": "Linguiça Defumada Rezende",
+      "url": "https://www.seara.com.br/produto/linguica-defumada-rezende/"
+    },
+    {
+      "nome": "Linguiça Churrasco Rezende",
+      "url": "https://www.seara.com.br/produto/linguica-churrasco-rezende/"
+    },
+    {
+      "nome": "Linguiça Defumada Reta Rezende",
+      "url": "https://www.seara.com.br/produto/linguica-defumada-reta-rezende/"
+    },
+    {
+      "nome": "Lasanha de Presunto e Queijo Rezende 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-de-presunto-e-queijo-rezende-600g/"
+    },
+    {
+      "nome": "Peru Defumado Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/peru-defumado-seara-gourmet-aprox-2kg/"
+    },
+    {
+      "nome": "Ancho Suíno ao Chimichurri Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/ancho-suino-ao-chimichurri-seara-gourmet/"
+    },
+    {
+      "nome": "Costela Barbecue Seara Gourmet 1kg",
+      "url": "https://www.seara.com.br/produto/costela-barbecue-seara-gourmet-1kg/"
+    },
+    {
+      "nome": "Frango Defumado Seara Gourmet",
+      "url": "https://www.seara.com.br/produto/frango-defumado-seara-gourmet-aprox-1kg/"
+    },
+    {
+      "nome": "Margarina Doriana com Sal 250g",
+      "url": "https://www.seara.com.br/produto/margarina-doriana-com-sal-250g/"
+    },
+    {
+      "nome": "Margarina Doriana com Sal 500g",
+      "url": "https://www.seara.com.br/produto/margarina-doriana-com-sal-500g/"
+    },
+    {
+      "nome": "Pizza de Frango com Requeijão Lebon 400g",
+      "url": "https://www.seara.com.br/produto/pizza-de-frango-com-requeijao-lebon-400g/"
+    },
+    {
+      "nome": "Pizza de Lombo com Requeijão Lebon 400g",
+      "url": "https://www.seara.com.br/produto/pizza-de-lombo-com-requeijao-lebon-400g/"
+    },
+    {
+      "nome": "Pizza de Mussarela Lebon 400g",
+      "url": "https://www.seara.com.br/produto/pizza-de-mussarela-lebon-400g/"
+    },
+    {
+      "nome": "Pizza de Calabresa Lebon 400g",
+      "url": "https://www.seara.com.br/produto/pizza-de-calabresa-lebon-400g/"
+    },
+    {
+      "nome": "Lasanha de Frango Rezende 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-de-frango-rezende-600g/"
+    },
+    {
+      "nome": "Lasanha à Bolonhesa Rezende 600g",
+      "url": "https://www.seara.com.br/produto/lasanha-bolonhesa-rezende-600g/"
+    },
+    {
+      "nome": "Briscker Rezende",
+      "url": "https://www.seara.com.br/produto/briscker-rezende/"
+    },
+    {
+      "nome": "Bacon Tablete Rezende",
+      "url": "https://www.seara.com.br/produto/bacon-tablete-rezende/"
+    },
+    {
+      "nome": "Presunto Cozido Oval Rezende",
+      "url": "https://www.seara.com.br/produto/presunto-cozido-oval-rezende/"
+    },
+    {
+      "nome": "Peito de Peru Defumado Rezende",
+      "url": "https://www.seara.com.br/produto/peito-de-peru-defumado-rezende/"
+    },
+    {
+      "nome": "Mortadela Rezende",
+      "url": "https://www.seara.com.br/produto/mortadela-rezende/"
+    },
+    {
+      "nome": "Delice de Peru Rezende",
+      "url": "https://www.seara.com.br/produto/delice-de-peru-rezende/"
+    },
+    {
+      "nome": "Bacon Manta Rezende",
+      "url": "https://www.seara.com.br/produto/bacon-manta-rezende/"
+    },
+    {
+      "nome": "Bacon Em Pedaços Rezende",
+      "url": "https://www.seara.com.br/produto/bacon-em-pedacos-rezende/"
+    },
+    {
+      "nome": "Apresuntado Rezende",
+      "url": "https://www.seara.com.br/produto/apresuntado-rezende/"
+    },
+    {
+      "nome": "Margarina Doriana com Sal 1Kg",
+      "url": "https://www.seara.com.br/produto/margarina-doriana-1kg/"
+    },
+    {
+      "nome": "Margarina Doriana sem Sal 250g",
+      "url": "https://www.seara.com.br/produto/margarina-doriana-sem-sal-250g/"
+    },
+    {
+      "nome": "Margarina Doriana sem Sal 500g",
+      "url": "https://www.seara.com.br/produto/margarina-doriana-sem-sal-500g/"
+    },
+    {
+      "nome": "Filezinho de Peito Sassami Bandeja Big Frango",
+      "url": "https://www.seara.com.br/produto/filezinho-frango-rf-bandeja/"
+    },
+    {
+      "nome": "Margarina Doriana sem Sal 1kg",
+      "url": "https://www.seara.com.br/produto/margarina-cremosa-sem-sal-doriana-1kg/"
+    },
+    {
+      "nome": "Margarina Doriana Light com Sal 500g",
+      "url": "https://www.seara.com.br/produto/margarina-doriana-light-com-sal-500g/"
+    },
+    {
+      "nome": "Tablete Culinário 80% Gordura Doriana 400g",
+      "url": "https://www.seara.com.br/produto/tablete-culinario-80-gordura-doriana-400g/"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+2025-07-13 17:56:18,065 - INFO - 🚀 INICIANDO COLETA DE URLs
+2025-07-13 17:56:18,066 - INFO - ============================================================
+2025-07-13 17:56:18,066 - INFO - 📄 Processando página 1: https://www.seara.com.br/produtos/
+2025-07-13 17:56:18,066 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/
+2025-07-13 17:56:18,470 - INFO - Encontrados 20 produtos na página 1
+2025-07-13 17:56:18,471 - INFO - ✅ Empanado Round Chicken Netflix Seara 280g
+2025-07-13 17:56:18,471 - INFO - ✅ Frango de Padaria Alho na Manteiga
+2025-07-13 17:56:18,471 - INFO - ✅ Lasanha Bolonhesa Air Fryer Seara 300g
+2025-07-13 17:56:18,471 - INFO - ✅ Lasanha de Frango Air Fryer Seara 300g
+2025-07-13 17:56:18,472 - INFO - ✅ Lasanha 4 Queijos Air Fryer Seara 300g
+2025-07-13 17:56:18,473 - INFO - ✅ Pizza de Calabresa Air Fryer Seara 250g
+2025-07-13 17:56:18,473 - INFO - ✅ Pizza de Bacon e Milho Air Fryer Seara 250g
+2025-07-13 17:56:18,474 - INFO - ✅ Pizza de Mussarela Air Fryer Seara 220g
+2025-07-13 17:56:18,474 - INFO - ✅ Levíssimo Fatiado Seara 150g
+2025-07-13 17:56:18,475 - INFO - ✅ Presunto Fatiado Seara 150g
+2025-07-13 17:56:18,475 - INFO - ✅ Filezinho Empanado Air Fryer 400g
+2025-07-13 17:56:18,475 - INFO - ✅ Milanesa de Frango Air Fryer 100g
+2025-07-13 17:56:18,475 - INFO - ✅ Coxinha da Asa Crocante Air Fryer 400g
+2025-07-13 17:56:18,476 - INFO - ✅ Iscas de Frango Levemente Apimentada Air Fryer 300g
+2025-07-13 17:56:18,476 - INFO - ✅ Filé a Milanesa Air Fryer 400g
+2025-07-13 17:56:18,478 - INFO - ✅ Iscas de Frango Air Fryer 300g
+2025-07-13 17:56:18,478 - INFO - ✅ Texas Burger Misto Tradicional 112g
+2025-07-13 17:56:18,479 - INFO - ✅ Texas Burger Misto Cheddar 112g
+2025-07-13 17:56:18,479 - INFO - ✅ Chicken Supreme Seara Netflix
+2025-07-13 17:56:18,480 - INFO - ✅ Pipoquinha de Frango Seara Netflix
+2025-07-13 17:56:20,482 - INFO - 📄 Processando página 2: https://www.seara.com.br/produtos/page/2/
+2025-07-13 17:56:20,483 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/2/
+2025-07-13 17:56:21,055 - INFO - Encontrados 20 produtos na página 2
+2025-07-13 17:56:21,057 - INFO - ✅ Coxinha da Asa Apimentada Air Fryer Seara 400g
+2025-07-13 17:56:21,058 - INFO - ✅ Bolinho de Carne Barbecue Seara Netflix
+2025-07-13 17:56:21,058 - INFO - ✅ Mini Hot Dog Coreano Seara Netflix
+2025-07-13 17:56:21,058 - INFO - ✅ Salsicha Air Fryer Seara
+2025-07-13 17:56:21,059 - INFO - ✅ Hambúrguer Air Fryer Seara
+2025-07-13 17:56:21,060 - INFO - ✅ Presunto Cozido Magro Oval Seara
+2025-07-13 17:56:21,061 - INFO - ✅ Presunto Fatiado Seara 350g
+2025-07-13 17:56:21,062 - INFO - ✅ Levíssimo Seara
+2025-07-13 17:56:21,062 - INFO - ✅ Levíssimo Fatiado Seara 180g
+2025-07-13 17:56:21,063 - INFO - ✅ Linguiça Calabresa Seara
+2025-07-13 17:56:21,065 - INFO - ✅ Linguiça tipo Calabresa Seara
+2025-07-13 17:56:21,066 - INFO - ✅ Salsicha Hot Dog Seara 500g
+2025-07-13 17:56:21,066 - INFO - ✅ Pizza Calabresa Seara
+2025-07-13 17:56:21,067 - INFO - ✅ Lasanha à Bolonhesa Seara 600g
+2025-07-13 17:56:21,068 - INFO - ✅ Supreme Seara 300g
+2025-07-13 17:56:21,069 - INFO - ✅ Chicken Crispy Tradicional Seara 300g
+2025-07-13 17:56:21,069 - INFO - ✅ Big Tekitos Tradicional 900g
+2025-07-13 17:56:21,069 - INFO - ✅ Texas Burger 672g
+2025-07-13 17:56:21,070 - INFO - ✅ Hambúrguer Bovino Seara 672g
+2025-07-13 17:56:21,070 - INFO - ✅ Linguiça Toscana Seara 700g
+2025-07-13 17:56:23,072 - INFO - 📄 Processando página 3: https://www.seara.com.br/produtos/page/3/
+2025-07-13 17:56:23,074 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/3/
+2025-07-13 17:56:23,502 - INFO - Encontrados 20 produtos na página 3
+2025-07-13 17:56:23,503 - INFO - ✅ Salsicha Seara 3kg
+2025-07-13 17:56:23,504 - INFO - ✅ Salsicha Seara 5kg
+2025-07-13 17:56:23,505 - INFO - ✅ Salsicha de Frango Seara 500g
+2025-07-13 17:56:23,507 - INFO - ✅ Salsicha Defumada Seara
+2025-07-13 17:56:23,510 - INFO - ✅ Salsicha Defumada Seara 3kg
+2025-07-13 17:56:23,512 - INFO - ✅ Salsicha Longuette Seara 500g
+2025-07-13 17:56:23,513 - INFO - ✅ Supreme Seara com 2 Molhos 220g
+2025-07-13 17:56:23,513 - INFO - ✅ Supreme Seara 900g
+2025-07-13 17:56:23,514 - INFO - ✅ Chicken Crispy Provolone Seara 300g
+2025-07-13 17:56:23,515 - INFO - ✅ Iscas de Frango Tradicional Seara 300g
+2025-07-13 17:56:23,516 - INFO - ✅ Iscas de Frango Levemente Apimentada Seara 300g
+2025-07-13 17:56:23,517 - INFO - ✅ Iscas de Frango Air Fryer Seara 900g
+2025-07-13 17:56:23,518 - INFO - ✅ Coxinha da Asa Tradicional Seara 400g
+2025-07-13 17:56:23,518 - INFO - ✅ Coxinha da Asa Air Fryer Seara 900g
+2025-07-13 17:56:23,519 - INFO - ✅ Coxinha da Asa Apimentada Seara 400g
+2025-07-13 17:56:23,520 - INFO - ✅ Filezinho Empanado Seara 400g
+2025-07-13 17:56:23,520 - INFO - ✅ Filé à Milanesa Individual Seara 100g
+2025-07-13 17:56:23,521 - INFO - ✅ Filé de Frango à Milanesa Seara 400g
+2025-07-13 17:56:23,521 - INFO - ✅ Empanado Levíssimo Seara 110g
+2025-07-13 17:56:23,521 - INFO - ✅ Empanado Presunto e Queijo Seara 110g
+2025-07-13 17:56:25,523 - INFO - 📄 Processando página 4: https://www.seara.com.br/produtos/page/4/
+2025-07-13 17:56:25,524 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/4/
+2025-07-13 17:56:28,305 - INFO - Encontrados 20 produtos na página 4
+2025-07-13 17:56:28,305 - INFO - ✅ Empanado Cheddar e Bacon Seara 110g
+2025-07-13 17:56:28,305 - INFO - ✅ Steak Tradicional Seara 100g
+2025-07-13 17:56:28,305 - INFO - ✅ Steak de Queijo Seara 100g
+2025-07-13 17:56:28,306 - INFO - ✅ Empanados com Queijo Seara Turma da Mônica 300g
+2025-07-13 17:56:28,306 - INFO - ✅ Empanados Tradicional Seara Turma da Mônica 300g
+2025-07-13 17:56:28,306 - INFO - ✅ Tekitos Queijo 300g
+2025-07-13 17:56:28,306 - INFO - ✅ Big Tekitos com Queijo 900g
+2025-07-13 17:56:28,307 - INFO - ✅ Tekitos Tradicional 300g
+2025-07-13 17:56:28,307 - INFO - ✅ Tekitos Tradicional 1kg
+2025-07-13 17:56:28,307 - INFO - ✅ Tekitos Queijo 1kg
+2025-07-13 17:56:28,307 - INFO - ✅ Tekitos Tradicional 2,5kg
+2025-07-13 17:56:28,307 - INFO - ✅ Pão de Queijo Seara Turma da Mônica 400g
+2025-07-13 17:56:28,308 - INFO - ✅ Mortadela de Frango Seara Turma da Mônica 400g
+2025-07-13 17:56:28,308 - INFO - ✅ Mortadela de Frango Fatiada Seara Turma da Mônica 180g
+2025-07-13 17:56:28,308 - INFO - ✅ Camarão Empanado Seara 300g
+2025-07-13 17:56:28,308 - INFO - ✅ Batata Formatos Seara Turma da Mônica 400g
+2025-07-13 17:56:28,308 - INFO - ✅ Batata Palito Seara 400g
+2025-07-13 17:56:28,309 - INFO - ✅ Frango de Padaria com Farofa Seara
+2025-07-13 17:56:28,309 - INFO - ✅ Tirinha de Peixe Empanada Seara 300g
+2025-07-13 17:56:28,309 - INFO - ✅ Filé de Tilápia Empanada Seara 400g
+2025-07-13 17:56:30,309 - INFO - 📄 Processando página 5: https://www.seara.com.br/produtos/page/5/
+2025-07-13 17:56:30,310 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/5/
+2025-07-13 17:56:32,660 - INFO - Encontrados 20 produtos na página 5
+2025-07-13 17:56:32,660 - INFO - ✅ Frango Inteiro sem Miúdos Seara 8g
+2025-07-13 17:56:32,660 - INFO - ✅ Picanha Suína Temperada Churrasco Seara
+2025-07-13 17:56:32,661 - INFO - ✅ Peito Bandeja Resfriada Seara
+2025-07-13 17:56:32,661 - INFO - ✅ Peito sem Pele Bandeja Resfriada Seara
+2025-07-13 17:56:32,661 - INFO - ✅ Filezinho de Peito Sassami Bandeja Resfriada Seara
+2025-07-13 17:56:32,661 - INFO - ✅ Coxinha da Asa Bandeja Resfriada Seara
+2025-07-13 17:56:32,662 - INFO - ✅ Asa Inteira Bandeja Resfriada Seara
+2025-07-13 17:56:32,662 - INFO - ✅ Meio da Asa Bandeja Resfriada Seara
+2025-07-13 17:56:32,662 - INFO - ✅ Sobrecoxa sem Pele Bandeja Resfriada Seara
+2025-07-13 17:56:32,662 - INFO - ✅ Sobrecoxa Bandeja Resfriada Seara
+2025-07-13 17:56:32,663 - INFO - ✅ Moela de Frango Bandeja Resfriada Seara
+2025-07-13 17:56:32,663 - INFO - ✅ Fígado de Frango Bandeja Resfriada Seara
+2025-07-13 17:56:32,663 - INFO - ✅ Coxa sem Pele Bandeja Resfriada Seara
+2025-07-13 17:56:32,663 - INFO - ✅ Coxa com Sobrecoxa Bandeja Resfriada Seara
+2025-07-13 17:56:32,663 - INFO - ✅ Filé de Peito Bandeja Resfriada Seara
+2025-07-13 17:56:32,663 - INFO - ✅ Filé de Peito Strogonoff Bandeja Resfriada Seara
+2025-07-13 17:56:32,664 - INFO - ✅ Filé de Peito em Cubos Bandeja Resfriada Seara
+2025-07-13 17:56:32,664 - INFO - ✅ Filé de Sobrecoxa sem Pele Bandeja Resfriada Seara
+2025-07-13 17:56:32,664 - INFO - ✅ Filé de Peito em Bifes Bandeja Resfriada Seara
+2025-07-13 17:56:32,664 - INFO - ✅ Coxa Bandeja Resfriada Seara
+2025-07-13 17:56:34,665 - INFO - 📄 Processando página 6: https://www.seara.com.br/produtos/page/6/
+2025-07-13 17:56:34,665 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/6/
+2025-07-13 17:56:36,707 - INFO - Encontrados 20 produtos na página 6
+2025-07-13 17:56:36,708 - INFO - ✅ Coração de Frango Bandeja Resfriada Seara
+2025-07-13 17:56:36,708 - INFO - ✅ Asa Inteira Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,709 - INFO - ✅ Coxa e Sobrecoxa Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,710 - INFO - ✅ Moela de Frango Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,711 - INFO - ✅ Sobrecoxa Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,712 - INFO - ✅ Meio da Asa Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,712 - INFO - ✅ Fígado de Frango Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,712 - INFO - ✅ Coxinha da Asa Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,712 - INFO - ✅ Filezinho de Peito Sassami Bandeja Congelada Seara 1Kg
+2025-07-13 17:56:36,713 - INFO - ✅ Coxa com Sobrecoxa Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,713 - INFO - ✅ Coxa Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,713 - INFO - ✅ Filé de Peito Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,713 - INFO - ✅ Coração de Frango Bandeja Congelada Seara 1kg
+2025-07-13 17:56:36,713 - INFO - ✅ Bacon Suíno Defumado Seara
+2025-07-13 17:56:36,714 - INFO - ✅ Bacon em Pedaços Seara
+2025-07-13 17:56:36,714 - INFO - ✅ Bacon Extra Paleta Seara
+2025-07-13 17:56:36,714 - INFO - ✅ Alcatra Suína Porcionada Seara
+2025-07-13 17:56:36,714 - INFO - ✅ Filé Mignon Suíno Seara Reserva
+2025-07-13 17:56:36,714 - INFO - ✅ Ave Fiesta Desossada Seara
+2025-07-13 17:56:36,714 - INFO - ✅ Feijoada com Calabresa Seara 300g
+2025-07-13 17:56:38,715 - INFO - 📄 Processando página 7: https://www.seara.com.br/produtos/page/7/
+2025-07-13 17:56:38,716 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/7/
+2025-07-13 17:56:41,417 - INFO - Encontrados 20 produtos na página 7
+2025-07-13 17:56:41,419 - INFO - ✅ Peito de Peru Defumado Seara
+2025-07-13 17:56:41,420 - INFO - ✅ Caldinho de Feijão Seara 300g
+2025-07-13 17:56:41,421 - INFO - ✅ Fraldinha Suína Seara Reserva
+2025-07-13 17:56:41,423 - INFO - ✅ Caldo de Mandioquinha com Frango Seara 300g
+2025-07-13 17:56:41,424 - INFO - ✅ Lombo em Cubos Seara Reserva
+2025-07-13 17:56:41,425 - INFO - ✅ Alcatra Suína para Grill Seara Reserva
+2025-07-13 17:56:41,426 - INFO - ✅ T-bone Suíno Fatiado Seara Reserva
+2025-07-13 17:56:41,426 - INFO - ✅ Arroz Carreteiro Seara 300g
+2025-07-13 17:56:41,427 - INFO - ✅ Pé Suíno Salgado Seara
+2025-07-13 17:56:41,427 - INFO - ✅ Barriga Suína em Cubos Seara Reserva
+2025-07-13 17:56:41,428 - INFO - ✅ Escondidinho de Carne Moída Seara 300g
+2025-07-13 17:56:41,428 - INFO - ✅ Pernil Suíno Temperado Seara
+2025-07-13 17:56:41,430 - INFO - ✅ Fricassê de Frango Seara 300g
+2025-07-13 17:56:41,432 - INFO - ✅ Bacalhau Desfiado Seara 400g
+2025-07-13 17:56:41,434 - INFO - ✅ Rabo Suíno Salgado Seara
+2025-07-13 17:56:41,435 - INFO - ✅ Filé de Peito em Tiras Seara 1kg
+2025-07-13 17:56:41,437 - INFO - ✅ Moela de Frango Seara 1kg
+2025-07-13 17:56:41,437 - INFO - ✅ Caldo Verde com Calabresa Seara 300g
+2025-07-13 17:56:41,438 - INFO - ✅ Filé de Peito em Cubos Seara 1kg
+2025-07-13 17:56:41,439 - INFO - ✅ Filé de Peito Seara 1kg
+2025-07-13 17:56:43,439 - INFO - 📄 Processando página 8: https://www.seara.com.br/produtos/page/8/
+2025-07-13 17:56:43,440 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/8/
+2025-07-13 17:56:45,484 - INFO - Encontrados 20 produtos na página 8
+2025-07-13 17:56:45,484 - INFO - ✅ Postas de Bacalhau Seara 800g
+2025-07-13 17:56:45,485 - INFO - ✅ Salaminho Seara
+2025-07-13 17:56:45,485 - INFO - ✅ Coxinha da Asa Seara 1kg
+2025-07-13 17:56:45,485 - INFO - ✅ Bolinhos com Bacalhau Seara 300g
+2025-07-13 17:56:45,486 - INFO - ✅ Finesse de Peru Seara
+2025-07-13 17:56:45,486 - INFO - ✅ Lombo Temperado Seara
+2025-07-13 17:56:45,486 - INFO - ✅ Frango Inteiro sem Miúdos Seara 5,5g
+2025-07-13 17:56:45,487 - INFO - ✅ Frango de Padaria à Passarinho Seara 1kg
+2025-07-13 17:56:45,487 - INFO - ✅ Frango de Padaria na Cerveja Seara
+2025-07-13 17:56:45,487 - INFO - ✅ Frango de Padaria à Passarinho Seara 800g
+2025-07-13 17:56:45,488 - INFO - ✅ Filé de Peito em Bifes Seara 1kg
+2025-07-13 17:56:45,488 - INFO - ✅ Maminha Suína Seara Reserva
+2025-07-13 17:56:45,488 - INFO - ✅ Frango Carcaça sem Miúdos Seara
+2025-07-13 17:56:45,489 - INFO - ✅ Prime Rib Suíno Seara Reserva
+2025-07-13 17:56:45,489 - INFO - ✅ Pizza Levíssimo e Brócolis Seara 420g
+2025-07-13 17:56:45,489 - INFO - ✅ Pizza de Frango com Catupiry® Seara 460g
+2025-07-13 17:56:45,489 - INFO - ✅ Pizza de Lombo com Catupiry® Seara 460g
+2025-07-13 17:56:45,489 - INFO - ✅ Pizza Quatro Queijos Seara 460g
+2025-07-13 17:56:45,490 - INFO - ✅ Pizza de Mussarela Seara 440g
+2025-07-13 17:56:45,490 - INFO - ✅ Pizza Portuguesa Seara 460g
+2025-07-13 17:56:47,490 - INFO - 📄 Processando página 9: https://www.seara.com.br/produtos/page/9/
+2025-07-13 17:56:47,490 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/9/
+2025-07-13 17:56:50,691 - INFO - Encontrados 20 produtos na página 9
+2025-07-13 17:56:50,692 - INFO - ✅ Coxa Seara 1kg
+2025-07-13 17:56:50,693 - INFO - ✅ Meio da Asa Seara 1kg
+2025-07-13 17:56:50,693 - INFO - ✅ Filezinho de Peito Sassami Seara 1kg
+2025-07-13 17:56:50,693 - INFO - ✅ Filé de Frango à Parmegiana Seara 500g
+2025-07-13 17:56:50,694 - INFO - ✅ Ave Fiesta Temperada Seara
+2025-07-13 17:56:50,694 - INFO - ✅ Sobrecoxa Seara 1kg
+2025-07-13 17:56:50,694 - INFO - ✅ Picanha Suína Porcionada Seara
+2025-07-13 17:56:50,695 - INFO - ✅ Filé Mignon Suíno em Medalhão Seara 800g
+2025-07-13 17:56:50,695 - INFO - ✅ Bisteca Suína Seara 800g
+2025-07-13 17:56:50,695 - INFO - ✅ Lombo Suíno Porcionado Seara
+2025-07-13 17:56:50,696 - INFO - ✅ Costela Suína Temperada Churrasco Seara
+2025-07-13 17:56:50,696 - INFO - ✅ Copa Lombo Suína em Bifes Seara 800g
+2025-07-13 17:56:50,696 - INFO - ✅ Hambúrguer de Frango Seara 672g
+2025-07-13 17:56:50,696 - INFO - ✅ Copa Lombo Suína Porcionada Seara
+2025-07-13 17:56:50,696 - INFO - ✅ Texas Burger 90g
+2025-07-13 17:56:50,696 - INFO - ✅ Texas Burger Misto 56g
+2025-07-13 17:56:50,696 - INFO - ✅ Texas Burger Frango 56g
+2025-07-13 17:56:50,697 - INFO - ✅ Filé de Merluza Seara 500g
+2025-07-13 17:56:50,697 - INFO - ✅ Postas de Tilápia Seara 500g
+2025-07-13 17:56:50,697 - INFO - ✅ Filé de Salmão (Pedaço) Seara 500g
+2025-07-13 17:56:52,697 - INFO - 📄 Processando página 10: https://www.seara.com.br/produtos/page/10/
+2025-07-13 17:56:52,697 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/10/
+2025-07-13 17:56:54,680 - INFO - Encontrados 20 produtos na página 10
+2025-07-13 17:56:54,681 - INFO - ✅ Panceta Suína Temperada Churrasco Seara
+2025-07-13 17:56:54,681 - INFO - ✅ Camarão Descascado 30/50 Seara 400g
+2025-07-13 17:56:54,681 - INFO - ✅ Camarão Descascado 80/100 Seara 400g
+2025-07-13 17:56:54,682 - INFO - ✅ Filé de Tilápia Seara 600g
+2025-07-13 17:56:54,682 - INFO - ✅ Camarão sem Cabeça 40/50 Seara 200g
+2025-07-13 17:56:54,682 - INFO - ✅ Camarão Descascado 60/80 Seara 400g
+2025-07-13 17:56:54,683 - INFO - ✅ Camarão Descascado 30/45 Seara 200g
+2025-07-13 17:56:54,683 - INFO - ✅ Coxinha da Asa Temperada Churrasco Seara
+2025-07-13 17:56:54,683 - INFO - ✅ Filé de Salmão em Pedaços Seara 500g
+2025-07-13 17:56:54,683 - INFO - ✅ Coração Temperado Churrasco Seara
+2025-07-13 17:56:54,684 - INFO - ✅ Picanha Suína Temperada Seara
+2025-07-13 17:56:54,684 - INFO - ✅ Filé de Coxa e Sobrecoxa Temperado Churrasco Seara
+2025-07-13 17:56:54,684 - INFO - ✅ Lombos de Bacalhau Seara 600g
+2025-07-13 17:56:54,685 - INFO - ✅ Kit Paella Seara 400g
+2025-07-13 17:56:54,685 - INFO - ✅ Presunto Fatiado Seara 180g
+2025-07-13 17:56:54,685 - INFO - ✅ Sobrecoxa Seara 1kg
+2025-07-13 17:56:54,686 - INFO - ✅ Fiesta na Churrasqueira ao Vinho Branco Seara
+2025-07-13 17:56:54,686 - INFO - ✅ Presunto de Peru Seara
+2025-07-13 17:56:54,686 - INFO - ✅ Bife de Filé Mignon Suíno Seara Reserva
+2025-07-13 17:56:54,687 - INFO - ✅ Jerked Suíno Seara 3kg
+2025-07-13 17:56:56,687 - INFO - 📄 Processando página 11: https://www.seara.com.br/produtos/page/11/
+2025-07-13 17:56:56,687 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/11/
+2025-07-13 17:56:59,121 - INFO - Encontrados 20 produtos na página 11
+2025-07-13 17:56:59,121 - INFO - ✅ Panceta Suína Porcionada Seara
+2025-07-13 17:56:59,121 - INFO - ✅ Meio da Asa Suculentíssimo Seara 1kg
+2025-07-13 17:56:59,122 - INFO - ✅ Sobrecoxa Suculentíssimo Seara 1kg
+2025-07-13 17:56:59,122 - INFO - ✅ Filezinho de Peito Sassami Suculentíssimo Seara 1kg
+2025-07-13 17:56:59,122 - INFO - ✅ Coxa Suculentíssimo Seara 1kg
+2025-07-13 17:56:59,122 - INFO - ✅ Coxinha da Asa Suculentíssimo Seara 1kg
+2025-07-13 17:56:59,123 - INFO - ✅ Filé de Coxa e Sobrecoxa Suculentíssimo Seara 1kg
+2025-07-13 17:56:59,123 - INFO - ✅ Filé de Peito Suculentíssimo Seara 1kg
+2025-07-13 17:56:59,123 - INFO - ✅ Bisteca Suína 4 Fatias Seara
+2025-07-13 17:56:59,123 - INFO - ✅ Filé Mignon Suíno Porcionado Seara
+2025-07-13 17:56:59,123 - INFO - ✅ Peito de Peru Fatiado Seara 150g
+2025-07-13 17:56:59,123 - INFO - ✅ Peru Temperado Seara
+2025-07-13 17:56:59,124 - INFO - ✅ Bife de Linguiça Seara 90g
+2025-07-13 17:56:59,124 - INFO - ✅ Mortadela sem Toucinho Seara 800g
+2025-07-13 17:56:59,124 - INFO - ✅ Bife de Pernil com Limão Seara 90g
+2025-07-13 17:56:59,124 - INFO - ✅ Peito de Frango Fatiado Seara 150g
+2025-07-13 17:56:59,124 - INFO - ✅ Peito de Frango Defumado Seara
+2025-07-13 17:56:59,124 - INFO - ✅ Patê de Mortadela Seara 100g
+2025-07-13 17:56:59,125 - INFO - ✅ Patê de Presunto Seara 100g
+2025-07-13 17:56:59,125 - INFO - ✅ Patê de Frango Seara 100g
+2025-07-13 17:57:01,125 - INFO - 📄 Processando página 12: https://www.seara.com.br/produtos/page/12/
+2025-07-13 17:57:01,125 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/12/
+2025-07-13 17:57:03,923 - INFO - Encontrados 20 produtos na página 12
+2025-07-13 17:57:03,924 - INFO - ✅ Patê de Peito de Peru Seara 100g
+2025-07-13 17:57:03,924 - INFO - ✅ Patê de Frango com Ervas Seara 100g
+2025-07-13 17:57:03,924 - INFO - ✅ Mortadela com Toucinho Seara 800g
+2025-07-13 17:57:03,925 - INFO - ✅ Mix de Ingredientes Suínos Salgados Seara
+2025-07-13 17:57:03,925 - INFO - ✅ Mortadela Tradicional Fatiada Seara 180g
+2025-07-13 17:57:03,925 - INFO - ✅ Mortadela de Frango Seara 400g
+2025-07-13 17:57:03,925 - INFO - ✅ Máscara Suína Salgada Seara
+2025-07-13 17:57:03,926 - INFO - ✅ Bife de Panela Acebolado Seara 90g
+2025-07-13 17:57:03,926 - INFO - ✅ Linguiça Toscana Seara 5kg
+2025-07-13 17:57:03,926 - INFO - ✅ Linguiça Suína Seara 700g
+2025-07-13 17:57:03,927 - INFO - ✅ Linguiça Suína Seara 5kg
+2025-07-13 17:57:03,927 - INFO - ✅ Linguiça de Pernil Seara 700g
+2025-07-13 17:57:03,928 - INFO - ✅ Linguiça de Pernil Seara 5kg
+2025-07-13 17:57:03,928 - INFO - ✅ Linguiça de Frango Seara 700g
+2025-07-13 17:57:03,929 - INFO - ✅ Linguiça de Frango Seara 5kg
+2025-07-13 17:57:03,929 - INFO - ✅ Linguiça Apimentada Seara 600g
+2025-07-13 17:57:03,930 - INFO - ✅ Linguiça Alho e Ervas Seara 600g
+2025-07-13 17:57:03,930 - INFO - ✅ Linguiça Chimichurri Seara 600g
+2025-07-13 17:57:03,930 - INFO - ✅ Paio Seara
+2025-07-13 17:57:03,930 - INFO - ✅ Linguiça Paio Seara 370g
+2025-07-13 17:57:05,931 - INFO - 📄 Processando página 13: https://www.seara.com.br/produtos/page/13/
+2025-07-13 17:57:05,931 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/13/
+2025-07-13 17:57:08,001 - INFO - Encontrados 20 produtos na página 13
+2025-07-13 17:57:08,001 - INFO - ✅ Linguiça Defumada Reta Seara
+2025-07-13 17:57:08,001 - INFO - ✅ Linguiça Fininha Defumada Seara
+2025-07-13 17:57:08,002 - INFO - ✅ Linguiça Fininha Defumada Seara 215g
+2025-07-13 17:57:08,002 - INFO - ✅ Lombo Suíno Temperado Seara
+2025-07-13 17:57:08,002 - INFO - ✅ Lasanha à Bolonhesa Seara 350g
+2025-07-13 17:57:08,002 - INFO - ✅ Lasanha à Bolonhesa Seara 1kg
+2025-07-13 17:57:08,002 - INFO - ✅ Lasanha à Parisiense Seara 600g
+2025-07-13 17:57:08,002 - INFO - ✅ Lasanha de Presunto e Queijo Seara 600g
+2025-07-13 17:57:08,003 - INFO - ✅ Lasanha de Frango Seara 600g
+2025-07-13 17:57:08,003 - INFO - ✅ Lasanha de Calabresa Seara 600g
+2025-07-13 17:57:08,003 - INFO - ✅ Lasanha 4 Queijos Seara 600g
+2025-07-13 17:57:08,003 - INFO - ✅ Mortadela Seara
+2025-07-13 17:57:08,003 - INFO - ✅ Moela Bandeja Seara Orgânico 600g
+2025-07-13 17:57:08,004 - INFO - ✅ Frango sem Miúdos Seara Orgânico
+2025-07-13 17:57:08,004 - INFO - ✅ Ave Fiesta Temperada Seara Orgânico
+2025-07-13 17:57:08,004 - INFO - ✅ Fígado Bandeja Seara Orgânico 600g
+2025-07-13 17:57:08,004 - INFO - ✅ Coxinha da Asa Seara Orgânico 600g
+2025-07-13 17:57:08,004 - INFO - ✅ Sobrecoxa Seara Orgânico 600g
+2025-07-13 17:57:08,004 - INFO - ✅ Filezinho de Peito Sassami Seara Orgânico 600g
+2025-07-13 17:57:08,005 - INFO - ✅ Filé de Peito em Bifes Seara Orgânico 600g
+2025-07-13 17:57:10,005 - INFO - 📄 Processando página 14: https://www.seara.com.br/produtos/page/14/
+2025-07-13 17:57:10,005 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/14/
+2025-07-13 17:57:12,665 - INFO - Encontrados 20 produtos na página 14
+2025-07-13 17:57:12,665 - INFO - ✅ Filé de Peito Bandeja Seara Orgânico 600g
+2025-07-13 17:57:12,665 - INFO - ✅ Filé de Coxa e Sobrecoxa Seara Orgânico 600g
+2025-07-13 17:57:12,666 - INFO - ✅ Coxa Bandeja Seara Orgânico 600g
+2025-07-13 17:57:12,666 - INFO - ✅ Filé de Peito em Tiras Seara Orgânico 600g
+2025-07-13 17:57:12,666 - INFO - ✅ Coração Bandeja Seara Orgânico 600g
+2025-07-13 17:57:12,666 - INFO - ✅ Sobrecoxa Bandeja Seara Orgânico 600g
+2025-07-13 17:57:12,666 - INFO - ✅ Kibe Seara 500g
+2025-07-13 17:57:12,666 - INFO - ✅ Frango Inteiro com Miúdos Seara
+2025-07-13 17:57:12,667 - INFO - ✅ Filé Mignon Suíno Temperado Seara
+2025-07-13 17:57:12,667 - INFO - ✅ Filé de Peito Seara 1kg
+2025-07-13 17:57:12,667 - INFO - ✅ Jerked Suíno Seara 400g
+2025-07-13 17:57:12,668 - INFO - ✅ Costela Suína Temperada Seara
+2025-07-13 17:57:12,668 - INFO - ✅ Coxinha da Asa Seara 1kg
+2025-07-13 17:57:12,668 - INFO - ✅ Sobrecoxa Temperada Seara Assa Fácil 800g
+2025-07-13 17:57:12,668 - INFO - ✅ Ave Fiesta Temperada Seara Assa Fácil
+2025-07-13 17:57:12,668 - INFO - ✅ Frango Inteiro Temperado Seara Assa Fácil
+2025-07-13 17:57:12,669 - INFO - ✅ Filé de Peito Temperado Seara Assa Fácil 800g
+2025-07-13 17:57:12,669 - INFO - ✅ Coxa Temperada Seara Assa Fácil 800g
+2025-07-13 17:57:12,669 - INFO - ✅ Peru Temperado Seara Assa Fácil
+2025-07-13 17:57:12,669 - INFO - ✅ Filezinho de Peito Sassami Seara 1kg
+2025-07-13 17:57:14,669 - INFO - 📄 Processando página 15: https://www.seara.com.br/produtos/page/15/
+2025-07-13 17:57:14,670 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/15/
+2025-07-13 17:57:16,688 - INFO - Encontrados 20 produtos na página 15
+2025-07-13 17:57:16,689 - INFO - ✅ Coxinha da Asa Seara 1kg
+2025-07-13 17:57:16,690 - INFO - ✅ Mandioca Supreme Seara Nature 600g
+2025-07-13 17:57:16,692 - INFO - ✅ Mandioca Supreme Seara Nature 1,5kg
+2025-07-13 17:57:16,693 - INFO - ✅ Mandioca Tolete Seara Nature 1kg
+2025-07-13 17:57:16,695 - INFO - ✅ Brócolis Florete Seara Nature 1,05kg
+2025-07-13 17:57:16,696 - INFO - ✅ Brócolis Florete Seara Nature 300g
+2025-07-13 17:57:16,698 - INFO - ✅ Seleta Mista Seara Nature 300g
+2025-07-13 17:57:16,699 - INFO - ✅ Seleta Mista Seara Nature 1,05kg
+2025-07-13 17:57:16,699 - INFO - ✅ Couve Flor Seara Nature 300g
+2025-07-13 17:57:16,700 - INFO - ✅ Ervilha Seara Nature 300g
+2025-07-13 17:57:16,700 - INFO - ✅ Empanado em Crosta de Grãos Seara Nature 300g
+2025-07-13 17:57:16,701 - INFO - ✅ Costela Suína Salgada Seara
+2025-07-13 17:57:16,701 - INFO - ✅ Filé de Coxa e Sobrecoxa Seara 1kg
+2025-07-13 17:57:16,701 - INFO - ✅ Barriga Suína Temperada Seara
+2025-07-13 17:57:16,702 - INFO - ✅ Coxa e Sobrecoxa Seara 1kg
+2025-07-13 17:57:16,702 - INFO - ✅ Escondidinho de Calabresa Seara 600g
+2025-07-13 17:57:16,702 - INFO - ✅ Pernil com Osso sem Tempero Seara
+2025-07-13 17:57:16,703 - INFO - ✅ Coração de Frango Seara 1kg
+2025-07-13 17:57:16,703 - INFO - ✅ Copa Lombo Suína Temperada Seara
+2025-07-13 17:57:16,703 - INFO - ✅ Banha Suína Seara 1kg
+2025-07-13 17:57:18,704 - INFO - 📄 Processando página 16: https://www.seara.com.br/produtos/page/16/
+2025-07-13 17:57:18,704 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/16/
+2025-07-13 17:57:20,915 - INFO - Encontrados 20 produtos na página 16
+2025-07-13 17:57:20,915 - INFO - ✅ Peito de Peru Recheado Seara
+2025-07-13 17:57:20,916 - INFO - ✅ Fettuccine com Levíssimo e Brócolis Seara 350g
+2025-07-13 17:57:20,916 - INFO - ✅ Frango a Passarinho Seara 1kg
+2025-07-13 17:57:20,916 - INFO - ✅ Peito de Frango Desfiado Seara 400g
+2025-07-13 17:57:20,917 - INFO - ✅ Apresuntado Retangular Seara
+2025-07-13 17:57:20,917 - INFO - ✅ Yakisoba Seara 500g
+2025-07-13 17:57:20,917 - INFO - ✅ Penne à Parisiense Seara 350g
+2025-07-13 17:57:20,917 - INFO - ✅ Costela Suína Seara
+2025-07-13 17:57:20,918 - INFO - ✅ Hot Hit X-Bacon Seara 145g
+2025-07-13 17:57:20,918 - INFO - ✅ Hot Hit Cheddar Seara 145g
+2025-07-13 17:57:20,918 - INFO - ✅ Hot Hit Picanha Seara 145g
+2025-07-13 17:57:20,919 - INFO - ✅ Apresuntado Fatiado Seara 180g
+2025-07-13 17:57:20,919 - INFO - ✅ Hot Hit Barbecue Seara 145g
+2025-07-13 17:57:20,919 - INFO - ✅ Hot Hit Cheddar e Bacon Seara 145g
+2025-07-13 17:57:20,919 - INFO - ✅ Burrito Hot Hit de Costela com Barbecue Seara 100g
+2025-07-13 17:57:20,920 - INFO - ✅ Asa Inteira Seara 1kg
+2025-07-13 17:57:20,920 - INFO - ✅ Burrito Hot Hit de Frango com Requeijão Seara 100g
+2025-07-13 17:57:20,920 - INFO - ✅ Burrito Hot Hit de Pizza Seara 100g
+2025-07-13 17:57:20,921 - INFO - ✅ Tender Suíno Bolinha Seara
+2025-07-13 17:57:20,921 - INFO - ✅ Ave Fiesta Sabor Mediterrâneo Seara
+2025-07-13 17:57:22,921 - INFO - 📄 Processando página 17: https://www.seara.com.br/produtos/page/17/
+2025-07-13 17:57:22,922 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/17/
+2025-07-13 17:57:25,490 - INFO - Encontrados 20 produtos na página 17
+2025-07-13 17:57:25,490 - INFO - ✅ Peito de Fiesta Recheio de Ervas Seara
+2025-07-13 17:57:25,491 - INFO - ✅ Almôndega Seara 500g
+2025-07-13 17:57:25,491 - INFO - ✅ Fettuccine à Bolonhesa Seara 350g
+2025-07-13 17:57:25,491 - INFO - ✅ Pernil Desossado Temperado Seara
+2025-07-13 17:57:25,491 - INFO - ✅ Escondidinho de Carne Moída Seara 600g
+2025-07-13 17:57:25,492 - INFO - ✅ Frango a Passarinho Seara 1kg
+2025-07-13 17:57:25,492 - INFO - ✅ Mac&Cheese Tradicional Seara 300g
+2025-07-13 17:57:25,492 - INFO - ✅ Galeto sem Miúdos Seara 800g
+2025-07-13 17:57:25,492 - INFO - ✅ Copa Lombo Suína Seara 800g
+2025-07-13 17:57:25,493 - INFO - ✅ Meio da Asa Seara 1kg
+2025-07-13 17:57:25,493 - INFO - ✅ Mac&Cheese Cheddar e Bacon Seara 300g
+2025-07-13 17:57:25,493 - INFO - ✅ Frango Inteiro Caipira Nhô Bento
+2025-07-13 17:57:25,493 - INFO - ✅ Ingredientes para Feijoada Seara 1kg
+2025-07-13 17:57:25,493 - INFO - ✅ Frango à Passarinho Caipira Nhô Bento 700g
+2025-07-13 17:57:25,494 - INFO - ✅ Coração de Frango Caipira Bandeja Nhô Bento 600g
+2025-07-13 17:57:25,494 - INFO - ✅ Coxa de Frango Caipira Bandeja Nhô Bento 600g
+2025-07-13 17:57:25,494 - INFO - ✅ Filé de Peito de Frango Caipira Bandeja Nhô Bento 600g
+2025-07-13 17:57:25,494 - INFO - ✅ Moela de Frango Caipira Bandeja Nhô Bento 600g
+2025-07-13 17:57:25,494 - INFO - ✅ Asa Inteira Caipira Bandeja Nhô Bento 700g
+2025-07-13 17:57:25,495 - INFO - ✅ Frango Caipira Cortado Nhô Bento
+2025-07-13 17:57:27,495 - INFO - 📄 Processando página 18: https://www.seara.com.br/produtos/page/18/
+2025-07-13 17:57:27,495 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/18/
+2025-07-13 17:57:29,585 - INFO - Encontrados 20 produtos na página 18
+2025-07-13 17:57:29,585 - INFO - ✅ Angus Burger com Bacon Seara Gourmet 150g
+2025-07-13 17:57:29,585 - INFO - ✅ Angus Burger com Costela Seara Gourmet 150g
+2025-07-13 17:57:29,586 - INFO - ✅ Angus Burger com Trufas Seara Gourmet 150g
+2025-07-13 17:57:29,586 - INFO - ✅ Angus Burger com Fraldinha Seara Gourmet 150g
+2025-07-13 17:57:29,586 - INFO - ✅ Presunto Royal Fatiado Seara Gourmet 100g
+2025-07-13 17:57:29,586 - INFO - ✅ Sobrecoxa de Frango Caipira Bandeja Nhô Bento 600g
+2025-07-13 17:57:29,587 - INFO - ✅ Filé de Coxa e Sobrecoxa DaGranja 1kg
+2025-07-13 17:57:29,587 - INFO - ✅ Filezinho de Peito Sassami DaGranja 1kg
+2025-07-13 17:57:29,587 - INFO - ✅ Coxa DaGranja 1kg
+2025-07-13 17:57:29,587 - INFO - ✅ Filé de Peito DaGranja 1kg
+2025-07-13 17:57:29,588 - INFO - ✅ Frango Sem Miúdos DaGranja
+2025-07-13 17:57:29,588 - INFO - ✅ Filé de Peito Bandeja DaGranja 600g
+2025-07-13 17:57:29,588 - INFO - ✅ Meio da Asa Bandeja DaGranja 600g
+2025-07-13 17:57:29,588 - INFO - ✅ Coxinha da Asa DaGranja 1kg
+2025-07-13 17:57:29,589 - INFO - ✅ Coração Bandeja DaGranja 600g
+2025-07-13 17:57:29,589 - INFO - ✅ Sobrecoxa DaGranja 1kg
+2025-07-13 17:57:29,589 - INFO - ✅ Filé de Coxa e Sobrecoxa Bandeja DaGranja 600g
+2025-07-13 17:57:29,590 - INFO - ✅ Sobrecoxa Bandeja DaGranja 600g
+2025-07-13 17:57:29,590 - INFO - ✅ Coxa Bandeja DaGranja 600g
+2025-07-13 17:57:29,590 - INFO - ✅ Frango de Padaria Tempero Tradicional
+2025-07-13 17:57:31,591 - INFO - 📄 Processando página 19: https://www.seara.com.br/produtos/page/19/
+2025-07-13 17:57:31,591 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/19/
+2025-07-13 17:57:33,597 - INFO - Encontrados 20 produtos na página 19
+2025-07-13 17:57:33,597 - INFO - ✅ Presunto Alemão Fatiado Seara Gourmet 100g
+2025-07-13 17:57:33,598 - INFO - ✅ Mortadela Defumada Fatiada Seara Gourmet 150g
+2025-07-13 17:57:33,598 - INFO - ✅ Mortadela Italiana 471 Fatiada Seara Gourmet 100g
+2025-07-13 17:57:33,598 - INFO - ✅ Mortadela Italiana 471SP Seara Gourmet
+2025-07-13 17:57:33,599 - INFO - ✅ Mortadela Defumada Seara Gourmet
+2025-07-13 17:57:33,599 - INFO - ✅ Mortadela Defumada Fatiada Seara Gourmet 180g
+2025-07-13 17:57:33,599 - INFO - ✅ Tender Defumado Seara Gourmet
+2025-07-13 17:57:33,600 - INFO - ✅ Salame com Alho Negro Seara Gourmet
+2025-07-13 17:57:33,600 - INFO - ✅ Salame com Vinho Seara Gourmet
+2025-07-13 17:57:33,601 - INFO - ✅ Salame Italiano Grande Seara Gourmet
+2025-07-13 17:57:33,601 - INFO - ✅ Salame Hamburguês Seara Gourmet
+2025-07-13 17:57:33,601 - INFO - ✅ Salame Italiano Pequeno Seara Gourmet
+2025-07-13 17:57:33,602 - INFO - ✅ Salame Tipo Italiano Fatiado Seara Gourmet 100g
+2025-07-13 17:57:33,602 - INFO - ✅ Salame tipo Hamburguês Fatiado Seara Gourmet 100g
+2025-07-13 17:57:33,602 - INFO - ✅ Salame com Borda de Pimenta Fatiado Seara Gourmet 100g
+2025-07-13 17:57:33,602 - INFO - ✅ Pepperoni Fatiado Seara Gourmet 100g
+2025-07-13 17:57:33,603 - INFO - ✅ Copa Fatiada Seara Gourmet 100g
+2025-07-13 17:57:33,603 - INFO - ✅ Jamón Serrano Seara Gourmet
+2025-07-13 17:57:33,603 - INFO - ✅ Jamón Serrano Fatiado Seara Gourmet 80g
+2025-07-13 17:57:33,604 - INFO - ✅ Presunto Royal Seara Gourmet
+2025-07-13 17:57:35,605 - INFO - 📄 Processando página 20: https://www.seara.com.br/produtos/page/20/
+2025-07-13 17:57:35,605 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/20/
+2025-07-13 17:57:37,643 - INFO - Encontrados 20 produtos na página 20
+2025-07-13 17:57:37,643 - INFO - ✅ Lombo Canadense Fatiado Seara Gourmet 150g
+2025-07-13 17:57:37,644 - INFO - ✅ Lombo Tipo Canadense Seara Gourmet
+2025-07-13 17:57:37,644 - INFO - ✅ Presunto de Parma Seara Gourmet
+2025-07-13 17:57:37,644 - INFO - ✅ Presunto Cru Italiano Seara Gourmet 80g
+2025-07-13 17:57:37,644 - INFO - ✅ Pernil Temperado com Limão e Ervas Seara Gourmet
+2025-07-13 17:57:37,645 - INFO - ✅ Pizza Calabrese Seara Gourmet 450g
+2025-07-13 17:57:37,645 - INFO - ✅ Pizza Margherita Seara Gourmet 450g
+2025-07-13 17:57:37,646 - INFO - ✅ Pizza Pepperoni Seara Gourmet 450g
+2025-07-13 17:57:37,646 - INFO - ✅ Pizza Frango com Requeijão Seara Gourmet 450g
+2025-07-13 17:57:37,646 - INFO - ✅ Pizza Lombo com Requeijão Seara Gourmet 450g
+2025-07-13 17:57:37,646 - INFO - ✅ Tomahawk Suíno Seara Gourmet
+2025-07-13 17:57:37,646 - INFO - ✅ Tradicional Burger Seara Gourmet 360g
+2025-07-13 17:57:37,647 - INFO - ✅ Frango Crispy Burguer Seara Gourmet 320g
+2025-07-13 17:57:37,647 - INFO - ✅ Gran Angus Burger Seara Gourmet 400g
+2025-07-13 17:57:37,647 - INFO - ✅ 100% Vegetal Burger Seara Gourmet 310g
+2025-07-13 17:57:37,647 - INFO - ✅ Polpetone Seara Gourmet 320g
+2025-07-13 17:57:37,647 - INFO - ✅ Linguiça de Pernil com Queijo Coalho Seara Gourmet 500g
+2025-07-13 17:57:37,648 - INFO - ✅ Linguiça com Alho Poró Seara Gourmet 500g
+2025-07-13 17:57:37,648 - INFO - ✅ Linguiça de Frango com Bacon Seara Gourmet 500g
+2025-07-13 17:57:37,648 - INFO - ✅ Linguiça com Pimenta Biquinho Seara Gourmet 500g
+2025-07-13 17:57:39,649 - INFO - 📄 Processando página 21: https://www.seara.com.br/produtos/page/21/
+2025-07-13 17:57:39,650 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/21/
+2025-07-13 17:57:42,091 - INFO - Encontrados 20 produtos na página 21
+2025-07-13 17:57:42,092 - INFO - ✅ Linguiça Apimentada Seara Gourmet 450g
+2025-07-13 17:57:42,092 - INFO - ✅ Linguiça tipo Cuiabana Seara Gourmet 500g
+2025-07-13 17:57:42,092 - INFO - ✅ Lasanha Bolognese Seara Gourmet 350g
+2025-07-13 17:57:42,092 - INFO - ✅ Lasanha Bolognese Seara Gourmet 800g
+2025-07-13 17:57:42,093 - INFO - ✅ Lasanha Quatro Queijos Seara Gourmet 350g
+2025-07-13 17:57:42,093 - INFO - ✅ Picanha Suína ao Alho Seara Gourmet
+2025-07-13 17:57:42,093 - INFO - ✅ Sobrecoxa com Chimichurri Seara Gourmet 800g
+2025-07-13 17:57:42,093 - INFO - ✅ Panceta Suína com Lemon Pepper Seara Gourmet
+2025-07-13 17:57:42,093 - INFO - ✅ Panceta com Ervas e Tomate Seara Gourmet
+2025-07-13 17:57:42,094 - INFO - ✅ Bacon Extra Double Lombo Seara Gourmet
+2025-07-13 17:57:42,094 - INFO - ✅ Bacon em Fatias Seara Gourmet 250g
+2025-07-13 17:57:42,094 - INFO - ✅ Bacon Tablete Seara Gourmet
+2025-07-13 17:57:42,094 - INFO - ✅ Bacon Fatias Double Smoked Seara Gourmet 180g
+2025-07-13 17:57:42,095 - INFO - ✅ Bacon em Cubos Seara Gourmet 140g
+2025-07-13 17:57:42,095 - INFO - ✅ Pão de Queijo Seara Gourmet 300g
+2025-07-13 17:57:42,095 - INFO - ✅ Coxinha da Asa Buffalo Wings Seara Gourmet 800g
+2025-07-13 17:57:42,095 - INFO - ✅ Lombo Fatiado Barbecue Seara Gourmet 1kg
+2025-07-13 17:57:42,096 - INFO - ✅ Coração com Ervas Finas Seara Gourmet 800g
+2025-07-13 17:57:42,096 - INFO - ✅ Costela Suína com Alecrim Seara Gourmet
+2025-07-13 17:57:42,096 - INFO - ✅ Filé de Coxa e Sobrecoxa Limão e Ervas  Assa fácil Seara Gourmet 800g
+2025-07-13 17:57:44,096 - INFO - 📄 Processando página 22: https://www.seara.com.br/produtos/page/22/
+2025-07-13 17:57:44,097 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/22/
+2025-07-13 17:57:46,165 - INFO - Encontrados 20 produtos na página 22
+2025-07-13 17:57:46,166 - INFO - ✅ Salsicha Hot Dog Rezende 5kg
+2025-07-13 17:57:46,166 - INFO - ✅ Salsicha Hot Dog Rezende 500g
+2025-07-13 17:57:46,167 - INFO - ✅ Steak de Frango Rezende 100g
+2025-07-13 17:57:46,167 - INFO - ✅ Chicken Bits Rezende 1kg
+2025-07-13 17:57:46,167 - INFO - ✅ Batata Palito Rezende 400g
+2025-07-13 17:57:46,168 - INFO - ✅ Pizza de Calabresa Rezende 400g
+2025-07-13 17:57:46,168 - INFO - ✅ Pizza de Frango com Requeijão Rezende
+2025-07-13 17:57:46,169 - INFO - ✅ Pizza de Mussarela Rezende
+2025-07-13 17:57:46,169 - INFO - ✅ Hambúrguer Rezende 56g
+2025-07-13 17:57:46,169 - INFO - ✅ Hambúrguer Rezende 672g
+2025-07-13 17:57:46,170 - INFO - ✅ Linguiça Suína Rezende 700g
+2025-07-13 17:57:46,170 - INFO - ✅ Linguiça Palitus Rezende
+2025-07-13 17:57:46,170 - INFO - ✅ Linguiça Defumada Rezende
+2025-07-13 17:57:46,170 - INFO - ✅ Linguiça Churrasco Rezende
+2025-07-13 17:57:46,171 - INFO - ✅ Linguiça Defumada Reta Rezende
+2025-07-13 17:57:46,171 - INFO - ✅ Lasanha de Presunto e Queijo Rezende 600g
+2025-07-13 17:57:46,171 - INFO - ✅ Peru Defumado Seara Gourmet
+2025-07-13 17:57:46,171 - INFO - ✅ Ancho Suíno ao Chimichurri Seara Gourmet
+2025-07-13 17:57:46,172 - INFO - ✅ Costela Barbecue Seara Gourmet 1kg
+2025-07-13 17:57:46,172 - INFO - ✅ Frango Defumado Seara Gourmet
+2025-07-13 17:57:48,172 - INFO - 📄 Processando página 23: https://www.seara.com.br/produtos/page/23/
+2025-07-13 17:57:48,172 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/23/
+2025-07-13 17:57:50,298 - INFO - Encontrados 20 produtos na página 23
+2025-07-13 17:57:50,299 - INFO - ✅ Margarina Doriana com Sal 250g
+2025-07-13 17:57:50,300 - INFO - ✅ Margarina Doriana com Sal 500g
+2025-07-13 17:57:50,300 - INFO - ✅ Pizza de Frango com Requeijão Lebon 400g
+2025-07-13 17:57:50,300 - INFO - ✅ Pizza de Lombo com Requeijão Lebon 400g
+2025-07-13 17:57:50,300 - INFO - ✅ Pizza de Mussarela Lebon 400g
+2025-07-13 17:57:50,301 - INFO - ✅ Pizza de Calabresa Lebon 400g
+2025-07-13 17:57:50,301 - INFO - ✅ Lasanha de Frango Rezende 600g
+2025-07-13 17:57:50,301 - INFO - ✅ Lasanha à Bolonhesa Rezende 600g
+2025-07-13 17:57:50,302 - INFO - ✅ Briscker Rezende
+2025-07-13 17:57:50,302 - INFO - ✅ Bacon Tablete Rezende
+2025-07-13 17:57:50,303 - INFO - ✅ Presunto Cozido Oval Rezende
+2025-07-13 17:57:50,303 - INFO - ✅ Peito de Peru Defumado Rezende
+2025-07-13 17:57:50,303 - INFO - ✅ Mortadela Rezende
+2025-07-13 17:57:50,304 - INFO - ✅ Delice de Peru Rezende
+2025-07-13 17:57:50,304 - INFO - ✅ Bacon Manta Rezende
+2025-07-13 17:57:50,304 - INFO - ✅ Bacon Em Pedaços Rezende
+2025-07-13 17:57:50,304 - INFO - ✅ Apresuntado Rezende
+2025-07-13 17:57:50,305 - INFO - ✅ Margarina Doriana com Sal 1Kg
+2025-07-13 17:57:50,305 - INFO - ✅ Margarina Doriana sem Sal 250g
+2025-07-13 17:57:50,305 - INFO - ✅ Margarina Doriana sem Sal 500g
+2025-07-13 17:57:52,306 - INFO - 📄 Processando página 24: https://www.seara.com.br/produtos/page/24/
+2025-07-13 17:57:52,306 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/24/
+2025-07-13 17:57:52,544 - INFO - Encontrados 4 produtos na página 24
+2025-07-13 17:57:52,545 - INFO - ✅ Filezinho de Peito Sassami Bandeja Big Frango
+2025-07-13 17:57:52,546 - INFO - ✅ Margarina Doriana sem Sal 1kg
+2025-07-13 17:57:52,548 - INFO - ✅ Margarina Doriana Light com Sal 500g
+2025-07-13 17:57:52,549 - INFO - ✅ Tablete Culinário 80% Gordura Doriana 400g
+2025-07-13 17:57:54,550 - INFO - 📄 Processando página 25: https://www.seara.com.br/produtos/page/25/
+2025-07-13 17:57:54,551 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/page/25/
+2025-07-13 17:57:54,799 - INFO - 🏁 Fim das páginas encontrado!
+2025-07-13 17:57:54,799 - INFO - 📊 Total de URLs coletadas: 464
+2025-07-13 17:57:54,807 - INFO - 💾 URLs salvas em: dados/urls_produtos_seara.json

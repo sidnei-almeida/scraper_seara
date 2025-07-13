@@ -1,0 +1,469 @@
+NOME_PRODUTO,URL,CATEGORIA,PORCAO (g),CALORIAS (kcal),CARBOIDRATOS (g),PROTEINAS (g),GORDURAS_TOTAIS (g),GORDURAS_SATURADAS (g),GORDURAS_TRANS (g),FIBRAS (g),ACUCARES (g),SODIO (mg)
+Frango de Padaria Alho na Manteiga - Seara,https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/,Aves,100,124.0,0.0,16.0,6.5,2.1,0.0,0.0,0.0,542.0
+Texas Burger Misto Cheddar 112g - Seara,https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/,Aves,100,202.0,1.7,15.0,15.0,6.3,0.0,0.0,1.2,591.0
+Bacon Suíno Defumado Seara - Seara,https://www.seara.com.br/produto/bacon-suino-seara/,Aves,100,366.0,0.0,15.0,34.0,13.0,0.1,0.0,0.0,1254.0
+Filé de Tilápia Empanada Seara 400g - Seara,https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/,Aves,100,192.0,8.3,15.0,11.0,3.4,0.2,0.8,3.0,514.0
+Empanado Round Chicken Netflix Seara 280g - Seara,https://www.seara.com.br/produto/empanado-round-chicken-netflix-seara-280g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frango de Padaria Alho na Manteiga - Seara,https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/,Aves,100,124.0,0.0,16.0,6.5,2.1,0.0,0.0,0.0,542.0
+Lasanha Bolonhesa Air Fryer Seara 300g - Seara,https://www.seara.com.br/produto/lasanha-bolonhesa-air-fryer-seara-300g/,Aves,100,116.0,11.0,6.7,4.8,2.7,0.2,0.8,2.0,482.0
+Lasanha de Frango Air Fryer Seara 300g - Seara,https://www.seara.com.br/produto/lasanha-de-frango-air-fryer-seara-300g/,Aves,100,111.0,12.0,5.8,4.1,1.9,0.1,1.2,1.6,407.0
+Lasanha 4 Queijos Air Fryer Seara 300g - Seara,https://www.seara.com.br/produto/lasanha-4-queijos-air-fryer-seara-300g/,Aves,100,121.0,14.0,3.6,5.6,3.2,0.1,0.6,1.6,426.0
+Pizza de Calabresa Air Fryer Seara 250g - Seara,https://www.seara.com.br/produto/pizza-de-calabresa-air-fryer-seara-250g/,Aves,100,252.0,26.0,11.0,11.0,3.8,0.0,2.1,1.5,552.0
+Pizza de Bacon e Milho Air Fryer Seara 250g - Seara,https://www.seara.com.br/produto/pizza-de-bacon-e-milho-air-fryer-seara-250g/,Aves,100,247.0,26.0,11.0,11.0,3.8,0.1,2.0,1.5,552.0
+Pizza de Mussarela Air Fryer Seara 220g - Seara,https://www.seara.com.br/produto/pizza-de-mussarela-air-fryer-seara-220g/,Aves,100,215.0,26.0,10.0,7.2,2.9,0.1,2.6,2.1,477.0
+Levíssimo Fatiado Seara 150g - Seara,https://www.seara.com.br/produto/levissimo-fatiado-seara-150g/,Aves,100,79.0,1.6,16.0,1.0,0.4,0.0,0.0,1.6,550.0
+Presunto Fatiado Seara 150g - Seara,https://www.seara.com.br/produto/presunto-fatiado-seara-150g/,Aves,100,76.0,1.7,15.0,1.0,0.3,0.0,0.0,1.7,1080.0
+Filezinho Empanado Air Fryer 400g - Seara,https://www.seara.com.br/produto/filezinho-empanado-air-fryer/,Aves,100,177.0,0.5,16.0,5.5,2.0,0.1,0.0,0.0,530.0
+Milanesa de Frango Air Fryer 100g - Seara,https://www.seara.com.br/produto/milanesa-de-frango-air-fryer/,Aves,100,226.0,12.0,13.0,14.0,3.7,0.0,0.5,1.0,576.0
+Coxinha da Asa Crocante Air Fryer 400g - Seara,https://www.seara.com.br/produto/coxinha-da-asa-crocante-air-fryer/,Aves,100,229.0,12.0,16.0,13.0,3.7,0.2,0.9,0.5,507.0
+Iscas de Frango Levemente Apimentada Air Fryer 300g - Seara,https://www.seara.com.br/produto/iscas-de-frango-levemente-apimentada-air-fryer-400g/,Aves,100,179.0,11.0,15.0,8.7,1.5,0.0,1.0,0.5,538.0
+Filé a Milanesa Air Fryer 400g - Seara,https://www.seara.com.br/produto/file-a-milanesa-air-fryer-400g/,Aves,100,166.0,13.0,17.0,5.1,1.0,0.1,0.9,0.5,439.0
+Iscas de Frango Air Fryer 300g - Seara,https://www.seara.com.br/produto/filezinho-empanado-air-fryer-400g/,Aves,100,133.0,11.0,15.0,2.9,0.5,0.1,0.7,0.5,543.0
+Texas Burger Misto Tradicional 112g - Seara,https://www.seara.com.br/produto/texas-burger-misto-tradicional-112g/,Aves,100,202.0,1.7,15.0,15.0,6.3,0.0,0.0,1.2,591.0
+Texas Burger Misto Cheddar 112g - Seara,https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/,Aves,100,202.0,1.7,15.0,15.0,6.3,0.0,0.0,1.2,591.0
+Chicken Supreme Seara Netflix - Seara,https://www.seara.com.br/produto/chicken-supreme-netflix-2-molhos/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Pipoquinha de Frango Seara Netflix - Seara,https://www.seara.com.br/produto/pipoquinha-de-frango-netflix/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxinha da Asa Apimentada Air Fryer Seara 400g - Seara,https://www.seara.com.br/produto/coxinha-da-asa-apimentada-air-fryer/,Aves,100,224.0,11.0,15.0,13.0,3.3,0.2,0.0,0.5,525.0
+Bolinho de Carne Barbecue Seara Netflix - Seara,https://www.seara.com.br/produto/bolinho-de-carne-barbecue-netflix/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mini Hot Dog Coreano Seara Netflix - Seara,https://www.seara.com.br/produto/hot-dog-coreano-netflix/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Salsicha Air Fryer Seara - Seara,https://www.seara.com.br/produto/salsicha-air-fryer-seara/,Aves,100,229.0,2.6,12.0,19.0,6.6,0.0,0.0,0.6,1010.0
+Hambúrguer Air Fryer Seara - Seara,https://www.seara.com.br/produto/hamburguer-airfryer-seara/,Aves,150,257.0,0.0,17.0,21.0,11.0,0.0,0.0,0.0,59.0
+Presunto Cozido Magro Oval Seara - Seara,https://www.seara.com.br/produto/presunto-cozido-magro-oval-seara/,Aves,100,76.0,1.5,16.0,0.7,0.2,0.0,0.0,1.3,598.0
+Presunto Fatiado Seara 350g - Seara,https://www.seara.com.br/produto/presunto-fatiado-seara-350g/,Aves,100,79.0,1.7,16.0,1.0,0.2,0.0,0.0,1.7,725.0
+Levíssimo Seara - Seara,https://www.seara.com.br/produto/levissimo-seara/,Aves,100,78.0,1.3,16.0,1.0,0.4,0.0,0.0,1.1,550.0
+Levíssimo Fatiado Seara 180g - Seara,https://www.seara.com.br/produto/levissimo-fatiado-seara-180g/,Aves,100,78.0,1.3,16.0,1.0,0.4,0.0,0.0,1.1,550.0
+Linguiça Calabresa Seara - Seara,https://www.seara.com.br/produto/linguica-calabresa-seara-400g/,Aves,100,312.0,1.3,16.0,27.0,8.5,0.1,0.6,0.5,1500.0
+Linguiça tipo Calabresa Seara - Seara,https://www.seara.com.br/produto/linguica-tipo-calabresa-seara/,Aves,100,326.0,1.5,17.0,28.0,11.0,0.1,0.0,0.5,1500.0
+Salsicha Hot Dog Seara 500g - Seara,https://www.seara.com.br/produto/salsicha-hot-dog-seara-10-unidades-seara/,Aves,100,229.0,2.6,12.0,19.0,6.6,0.0,0.0,0.6,1010.0
+Pizza Calabresa Seara - Seara,https://www.seara.com.br/produto/pizza-de-calabresa-seara-460g/,Aves,100,253.0,28.0,12.0,9.8,3.5,0.1,2.5,2.6,560.0
+Lasanha à Bolonhesa Seara 600g - Seara,https://www.seara.com.br/produto/lasanha-a-bolonhesa-seara-600g/,Aves,100,114.0,11.0,6.7,4.8,2.7,0.2,0.8,2.0,430.0
+Supreme Seara 300g - Seara,https://www.seara.com.br/produto/chicken-supreme-seara-300g/,Aves,100,175.0,10.0,13.0,9.3,2.1,0.1,0.5,0.7,446.0
+Chicken Crispy Tradicional Seara 300g - Seara,https://www.seara.com.br/produto/chicken-crispy-tradicional-seara-300g/,Aves,100,193.0,17.0,13.0,8.1,2.3,0.0,0.5,0.3,588.0
+Big Tekitos Tradicional 900g - Seara,https://www.seara.com.br/produto/big-tekitos-tradicional-900g/,Aves,130,309.0,20.0,17.0,18.0,5.9,0.1,0.5,0.0,753.0
+Texas Burger 672g - Seara,https://www.seara.com.br/produto/texas-burguer-12-unidades/,Aves,80,176.0,1.8,13.0,13.0,6.1,0.0,0.0,0.0,570.0
+Hambúrguer Bovino Seara 672g - Seara,https://www.seara.com.br/produto/hamburguer-bovino/,Aves,100,229.0,1.9,15.0,18.0,9.1,0.7,0.0,0.0,757.0
+Linguiça Toscana Seara 700g - Seara,https://www.seara.com.br/produto/linguica-toscana-seara-700g/,Aves,100,222.0,1.0,14.0,18.0,4.7,0.1,0.0,0.5,970.0
+Salsicha Seara 3kg - Seara,https://www.seara.com.br/produto/salsicha-resfriada-seara/,Aves,100,239.0,4.0,13.0,19.0,7.5,0.0,0.0,0.7,1120.0
+Salsicha Seara 5kg - Seara,https://www.seara.com.br/produto/salsicha-congelada-seara/,Aves,100,245.0,3.3,13.0,20.0,7.0,0.0,0.0,1.3,1120.0
+Salsicha de Frango Seara 500g - Seara,https://www.seara.com.br/produto/salsicha-de-frango-seara-500g/,Aves,100,213.0,2.2,13.0,17.0,5.0,0.0,0.0,0.0,598.0
+Salsicha Defumada Seara - Seara,https://www.seara.com.br/produto/salsicha-defumada-seara-500g/,Aves,100,229.0,2.6,12.0,19.0,6.6,0.0,0.0,0.6,1010.0
+Salsicha Defumada Seara 3kg - Seara,https://www.seara.com.br/produto/salsicha-defumada-seara-3kg/,Aves,100,229.0,2.6,12.0,19.0,6.6,0.0,0.0,0.6,1010.0
+Salsicha Longuette Seara 500g - Seara,https://www.seara.com.br/produto/salsicha-longuette-seara-500g/,Aves,100,229.0,2.6,12.0,19.0,6.6,0.0,0.0,0.6,1010.0
+Supreme Seara com 2 Molhos 220g - Seara,https://www.seara.com.br/produto/supreme-seara-com-2-molhos-220g/,Aves,100,182.0,11.0,12.0,10.0,2.2,0.1,0.5,2.2,458.0
+Supreme Seara 900g - Seara,https://www.seara.com.br/produto/supreme-seara-900g/,Aves,100,176.0,10.0,13.0,9.3,2.1,0.1,0.5,0.7,446.0
+Chicken Crispy Provolone Seara 300g - Seara,https://www.seara.com.br/produto/chicken-crispy-provolone-seara-300g/,Aves,100,201.0,17.0,13.0,9.0,3.1,0.0,0.4,0.5,595.0
+Iscas de Frango Tradicional Seara 300g - Seara,https://www.seara.com.br/produto/iscas-tradicional-seara-300g/,Aves,100,166.0,11.0,14.0,7.4,1.4,0.0,0.0,0.5,437.0
+Iscas de Frango Levemente Apimentada Seara 300g - Seara,https://www.seara.com.br/produto/iscas-apimentadas-seara-300g/,Aves,100,179.0,12.0,16.0,7.5,1.3,0.1,0.5,1.1,511.0
+Iscas de Frango Air Fryer Seara 900g - Seara,https://www.seara.com.br/produto/iscas-de-frango-tradicional-seara-900g/,Aves,100,133.0,11.0,15.0,2.9,0.5,0.1,0.7,0.5,543.0
+Coxinha da Asa Tradicional Seara 400g - Seara,https://www.seara.com.br/produto/coxinha-de-frango-empanada-tradicional-seara-400g/,Aves,100,249.0,10.0,14.0,17.0,3.9,0.0,0.3,0.5,590.0
+Coxinha da Asa Air Fryer Seara 900g - Seara,https://www.seara.com.br/produto/coxinha-da-asa-tradicional-seara-900g/,Aves,100,229.0,12.0,16.0,13.0,3.7,0.2,0.9,0.5,507.0
+Coxinha da Asa Apimentada Seara 400g - Seara,https://www.seara.com.br/produto/coxinha-da-asa-apimentada-seara-400g/,Aves,100,246.0,9.3,14.0,17.0,3.9,0.0,0.4,0.5,590.0
+Filezinho Empanado Seara 400g - Seara,https://www.seara.com.br/produto/filezinho-seara-400g/,Aves,100,172.0,13.0,17.0,5.8,0.8,0.0,0.0,0.5,476.0
+Filé à Milanesa Individual Seara 100g - Seara,https://www.seara.com.br/produto/milanesa-individual-100g/,Aves,100,192.0,8.3,15.0,11.0,3.9,0.0,2.1,1.1,527.0
+Filé de Frango à Milanesa Seara 400g - Seara,https://www.seara.com.br/produto/file-de-frango-a-milanesa-seara-400g/,Aves,100,191.0,14.0,15.0,8.4,1.5,0.0,0.0,0.5,590.0
+Empanado Levíssimo Seara 110g - Seara,https://www.seara.com.br/produto/frango-crocante-levissimo-seara/,Aves,100,181.0,12.0,14.0,8.5,2.7,0.1,0.9,0.5,380.0
+Empanado Presunto e Queijo Seara 110g - Seara,https://www.seara.com.br/produto/empanado-presunto-e-queijo-seara-110g/,Aves,100,220.0,13.0,15.0,0.2,0.2,0.0,0.5,2.2,634.0
+Empanado Cheddar e Bacon Seara 110g - Seara,https://www.seara.com.br/produto/empanado-cheddar-e-bacon-seara-110g/,Aves,100,192.0,8.3,15.0,11.0,3.9,0.0,2.1,1.1,527.0
+Steak Tradicional Seara 100g - Seara,https://www.seara.com.br/produto/steak-tradicional-seara/,Aves,100,194.0,17.0,12.0,8.3,2.5,0.0,1.5,1.0,591.0
+Steak de Queijo Seara 100g - Seara,https://www.seara.com.br/produto/steak-de-queijo-seara/,Aves,100,224.0,18.0,11.0,12.0,2.8,0.1,0.4,1.6,587.0
+Empanados com Queijo Seara Turma da Mônica 300g - Seara,https://www.seara.com.br/produto/empanados-com-queijo-seara-turma-da-monica-300g/,Aves,100,203.0,17.0,12.0,9.7,3.5,0.0,0.0,1.4,510.0
+Empanados Tradicional Seara Turma da Mônica 300g - Seara,https://www.seara.com.br/produto/empanados-tradicional-seara-turma-da-monica-300g/,Aves,100,195.0,15.0,13.0,9.2,2.4,0.1,0.0,1.4,486.0
+Tekitos Queijo 300g - Seara,https://www.seara.com.br/produto/tekitos-queijo-e-oregano/,Aves,100,348.0,28.0,14.0,20.0,0,0.0,2.0,0.0,832.0
+Big Tekitos com Queijo 900g - Seara,https://www.seara.com.br/produto/big-tekitos-queijo-e-oregano-900g/,Aves,130,326.0,21.0,17.0,20.0,5.9,0.3,0.5,0.0,759.0
+Tekitos Tradicional 300g - Seara,https://www.seara.com.br/produto/tekitos-tradicional-300g/,Aves,100,235.0,15.0,10.0,15.0,4.2,0.1,1.4,1.3,495.0
+Tekitos Tradicional 1kg - Seara,https://www.seara.com.br/produto/tekitos-tradicional-1kg/,Aves,100,235.0,15.0,10.0,15.0,4.2,0.1,1.4,1.3,495.0
+Tekitos Queijo 1kg - Seara,https://www.seara.com.br/produto/tekitos-queijo-e-oregano-1kg/,Aves,100,348.0,28.0,14.0,20.0,0,0.0,2.0,0.0,832.0
+"Tekitos Tradicional 2,5kg - Seara",https://www.seara.com.br/produto/tekitos-tradicional-25kg/,Aves,100,235.0,15.0,10.0,15.0,4.2,0.1,1.4,1.3,495.0
+Pão de Queijo Seara Turma da Mônica 400g - Seara,https://www.seara.com.br/produto/pao-de-queijo-seara-turma-da-monica-400g/,Aves,100,204.0,33.0,2.9,6.6,3.4,2.2,0.6,0.7,337.0
+Mortadela de Frango Seara Turma da Mônica 400g - Seara,https://www.seara.com.br/produto/mortadela-de-frango-seara-turma-da-monica/,Aves,100,215.0,5.6,13.0,16.0,4.7,0.0,0.0,0.9,570.0
+Mortadela de Frango Fatiada Seara Turma da Mônica 180g - Seara,https://www.seara.com.br/produto/mortadela-de-frango-fatiada-seara-turma-da-monica-180g/,Aves,100,218.0,5.6,13.0,16.0,4.7,0.0,0.0,0.9,570.0
+Camarão Empanado Seara 300g - Seara,https://www.seara.com.br/produto/camarao-empanado-300g/,Aves,100,200.0,18.0,13.0,8.4,2.3,0.2,1.1,2.8,583.0
+Batata Formatos Seara Turma da Mônica 400g - Seara,https://www.seara.com.br/produto/batatas-divertidas-turma-da-monica-400g/,Aves,100,0.0,22.0,2.7,7.8,2.2,0.0,3.2,0.0,265.0
+Batata Palito Seara 400g - Seara,https://www.seara.com.br/produto/batata-palito-seara-400g/,Aves,100,0.0,33.0,3.2,11.0,1.8,0.0,3.5,0.0,47.0
+Frango de Padaria com Farofa Seara - Seara,https://www.seara.com.br/produto/frango-de-padaria-com-farofa-seara/,Aves,100,164.0,1.4,1.4,11.0,3.1,0.0,0.6,1.4,542.0
+Tirinha de Peixe Empanada Seara 300g - Seara,https://www.seara.com.br/produto/tirinha-peixe-empanada/,Aves,100,201.0,13.0,12.0,11.0,4.9,0.0,1.0,0.0,520.0
+Filé de Tilápia Empanada Seara 400g - Seara,https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/,Aves,100,192.0,8.3,15.0,11.0,3.4,0.2,0.8,3.0,514.0
+Frango Inteiro sem Miúdos Seara 8g - Seara,https://www.seara.com.br/produto/frango-inteiro-congelado-sem-miudos-seara-8g/,Aves,100,203.0,0.0,17.0,15.0,4.5,0.0,76.0,0.0,0.0
+Picanha Suína Temperada Churrasco Seara - Seara,https://www.seara.com.br/produto/picanha-suina-temperada-churrasco-seara-2/,Aves,100,199.0,0.0,16.0,15.0,6.2,0.1,0.0,0.2,714.0
+Peito Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/peito-bandeja-seara-2/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Peito sem Pele Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/peito-sem-pele-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filezinho de Peito Sassami Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/filezinho-de-peito-sassami-bandeja-resfriado/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxinha da Asa Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/coxinha-da-asa-bandeja-resfriada-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Asa Inteira Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/asa-inteira-bandeja-resfriada-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Meio da Asa Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/meio-da-asa-bandeja-seara-resfriado/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa sem Pele Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/sobrecoxa-sem-pele-bandeja-seara-resfriado/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/sobrecoxa-seara-bandeja-resfriada/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Moela de Frango Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/moela-de-frango-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Fígado de Frango Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/figado-de-frango-resfriado-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa sem Pele Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/coxa-sem-pele-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa com Sobrecoxa Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/coxa-com-sobrecoxa-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/file-de-peito-seara-bandeja-resfriada/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito Strogonoff Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/file-de-peito-strogonoff-bandeja-resfriado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito em Cubos Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/file-de-peito-em-cubos-bandeja-resfriado/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Sobrecoxa sem Pele Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/file-de-sobrecoxa-bandeja-resfriado/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito em Bifes Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/bife-de-file-de-peito-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/coxa-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coração de Frango Bandeja Resfriada Seara - Seara,https://www.seara.com.br/produto/coracao-de-frango-bandeja-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Asa Inteira Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/asa-inteira-bandeja-congelada-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa e Sobrecoxa Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/coxa-e-sobrecoxa-bandeja-congelada-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Moela de Frango Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/moela-frango-congelada-bandeja-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/sobrecoxa-seara-bandeja-congelada-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Meio da Asa Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/meio-da-asa-bandeja-seara-congelado-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Fígado de Frango Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/figado-de-frango-bandeja-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxinha da Asa Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/coxinha-da-asa-bandeja-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filezinho de Peito Sassami Bandeja Congelada Seara 1Kg - Seara,https://www.seara.com.br/produto/filezinho-sassami-seara-bandeja-congelada-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa com Sobrecoxa Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/coxa-com-sobrecoxa-bandeja-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/coxa-bandeja-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-seara-bandeja-congelada/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coração de Frango Bandeja Congelada Seara 1kg - Seara,https://www.seara.com.br/produto/coracao-de-frango-bandeja-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bacon Suíno Defumado Seara - Seara,https://www.seara.com.br/produto/bacon-suino-seara/,Aves,100,366.0,0.0,15.0,34.0,13.0,0.1,0.0,0.0,1254.0
+Bacon em Pedaços Seara - Seara,https://www.seara.com.br/produto/bacon-em-pedacos-seara-mantinha/,Aves,100,366.0,0.0,15.0,34.0,13.0,0.1,0.0,0.0,1254.0
+Bacon Extra Paleta Seara - Seara,https://www.seara.com.br/produto/bacon-extra-paleta-seara-2/,Aves,100,265.0,0.0,19.0,21.0,7.0,0.1,0.0,0.0,1460.0
+Alcatra Suína Porcionada Seara - Seara,https://www.seara.com.br/produto/alcatra-suina-porcionada-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé Mignon Suíno Seara Reserva - Seara,https://www.seara.com.br/produto/file-suino-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ave Fiesta Desossada Seara - Seara,https://www.seara.com.br/produto/fiesta-desossado-e-temperado-aprox-2kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Feijoada com Calabresa Seara 300g - Seara,https://www.seara.com.br/produto/feijoada-na-panelinha/,Aves,100,106.0,9.5,7.0,4.5,1.5,0.0,3.4,0.0,282.0
+Peito de Peru Defumado Seara - Seara,https://www.seara.com.br/produto/peito-de-peru-defumado-seara/,Aves,100,103.0,2.8,19.0,1.8,0.5,0.0,0.0,0.0,590.0
+Caldinho de Feijão Seara 300g - Seara,https://www.seara.com.br/produto/caldinho-de-feijao/,Aves,100,110.0,13.0,6.5,3.8,1.3,0.0,3.8,0.0,403.0
+Fraldinha Suína Seara Reserva - Seara,https://www.seara.com.br/produto/fraldinha-suina-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Caldo de Mandioquinha com Frango Seara 300g - Seara,https://www.seara.com.br/produto/caldo-de-mandioquinha-com-frango-na-panelinha/,Aves,100,60.0,11.0,1.7,1.2,0.6,0.0,1.4,2.5,482.0
+Lombo em Cubos Seara Reserva - Seara,https://www.seara.com.br/produto/lombo-em-cubos-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alcatra Suína para Grill Seara Reserva - Seara,https://www.seara.com.br/produto/alcatra-grill-suino-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+T-bone Suíno Fatiado Seara Reserva - Seara,https://www.seara.com.br/produto/t-bone-suino-fatiado-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Arroz Carreteiro Seara 300g - Seara,https://www.seara.com.br/produto/arroz-carreteiro-na-panelinha/,Aves,100,113.0,7.4,6.2,6.2,2.2,0.0,0.6,0.0,574.0
+Pé Suíno Salgado Seara - Seara,https://www.seara.com.br/produto/pe-suino-salgado-seara/,Aves,100,183.0,0.0,21.0,11.0,3.7,0.0,0.0,0.0,2141.0
+Barriga Suína em Cubos Seara Reserva - Seara,https://www.seara.com.br/produto/barriga-suina-em-cubos-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Escondidinho de Carne Moída Seara 300g - Seara,https://www.seara.com.br/produto/escondidinho-de-carne-moida-na-panelinha/,Aves,100,191.0,10.0,10.0,12.0,5.8,0.4,0.9,0.0,582.0
+Pernil Suíno Temperado Seara - Seara,https://www.seara.com.br/produto/pernil-suino-temperado-seara/,Aves,100,188.0,0.8,17.0,13.0,4.4,0.0,0.0,0.5,704.0
+Fricassê de Frango Seara 300g - Seara,https://www.seara.com.br/produto/fricasse-de-frango-na-panelinha/,Aves,100,175.0,13.0,7.4,11.0,5.5,0.2,1.2,4.5,503.0
+Bacalhau Desfiado Seara 400g - Seara,https://www.seara.com.br/produto/bacalhau-desfiado-iqf-400g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Rabo Suíno Salgado Seara - Seara,https://www.seara.com.br/produto/rabo-suino-salgado-seara/,Aves,100,381.0,0.0,12.0,37.0,13.0,0.1,0.0,0.0,1133.0
+Filé de Peito em Tiras Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-em-tiras-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Moela de Frango Seara 1kg - Seara,https://www.seara.com.br/produto/moela-de-frango-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Caldo Verde com Calabresa Seara 300g - Seara,https://www.seara.com.br/produto/caldo-verde-com-calabresa-na-panelinha/,Aves,100,64.0,8.9,2.4,2.2,0.9,0.0,0.9,0.0,392.0
+Filé de Peito em Cubos Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-em-cubos-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Postas de Bacalhau Seara 800g - Seara,https://www.seara.com.br/produto/posta-de-bacalhau-800g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Salaminho Seara - Seara,https://www.seara.com.br/produto/salaminho-seara/,Aves,100,400.0,3.0,25.0,32.0,11.0,0.2,0.0,2.1,1850.0
+Coxinha da Asa Seara 1kg - Seara,https://www.seara.com.br/produto/coxinha-da-asa-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bolinhos com Bacalhau Seara 300g - Seara,https://www.seara.com.br/produto/bolinho-de-bacalhau-seara-300g/,Aves,100,197.0,13.0,14.0,9.6,2.8,0.0,1.1,0.0,528.0
+Finesse de Peru Seara - Seara,https://www.seara.com.br/produto/finesse-de-peru-seara/,Aves,100,105.0,3.7,17.0,2.5,0.6,0.0,0.0,0.9,590.0
+Lombo Temperado Seara - Seara,https://www.seara.com.br/produto/lombo-temperado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Frango Inteiro sem Miúdos Seara 5,5g - Seara",https://www.seara.com.br/produto/frango-inteiro-congelado-sem-miudos-seara/,Aves,100,197.0,0.0,18.0,14.0,4.0,0.0,0.0,0.0,71.0
+Frango de Padaria à Passarinho Seara 1kg - Seara,https://www.seara.com.br/produto/petisco-temperado-frango-de-padaria-seara-iqf-1kg/,Aves,100,173.0,0.3,16.0,12.0,3.4,0.0,0.3,0.0,597.0
+Frango de Padaria na Cerveja Seara - Seara,https://www.seara.com.br/produto/frango-de-padaria-na-cerveja-seara/,Aves,100,115.0,0.5,17.0,4.8,1.5,0.0,0.0,0.5,402.0
+Frango de Padaria à Passarinho Seara 800g - Seara,https://www.seara.com.br/produto/frango-de-padaria-passarinho-800g/,Aves,100,173.0,0.3,16.0,12.0,3.4,0.0,0.3,0.0,597.0
+Filé de Peito em Bifes Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-em-bife-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Maminha Suína Seara Reserva - Seara,https://www.seara.com.br/produto/maminha-suina-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frango Carcaça sem Miúdos Seara - Seara,https://www.seara.com.br/produto/frango-inteiro-resfriado-sem-miudos-seara/,Aves,100,203.0,0.0,17.0,15.0,4.5,0.0,76.0,0.6,0.0
+Prime Rib Suíno Seara Reserva - Seara,https://www.seara.com.br/produto/prime-rib-suino-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Pizza Levíssimo e Brócolis Seara 420g - Seara,https://www.seara.com.br/produto/pizza-levissimo-e-brocolis/,Aves,100,197.0,29.0,9.5,4.3,1.9,0.1,2.0,1.4,358.0
+Pizza de Frango com Catupiry® Seara 460g - Seara,https://www.seara.com.br/produto/pizza-de-frango-com-catupiry-seara-460g/,Aves,100,214.0,25.0,11.0,7.1,2.6,0.1,1.9,1.5,530.0
+Pizza de Lombo com Catupiry® Seara 460g - Seara,https://www.seara.com.br/produto/pizza-de-lombo-com-catupiry-seara-460g/,Aves,100,205.0,25.0,10.0,6.7,2.8,0.1,2.3,3.0,555.0
+Pizza Quatro Queijos Seara 460g - Seara,https://www.seara.com.br/produto/pizza-quatro-queijos-seara-460g/,Aves,100,239.0,27.0,11.0,9.7,4.0,0.1,2.6,2.2,534.0
+Pizza de Mussarela Seara 440g - Seara,https://www.seara.com.br/produto/pizza-de-mussarela-seara-440g/,Aves,100,208.0,26.0,10.0,7.2,2.9,0.1,2.6,2.1,477.0
+Pizza Portuguesa Seara 460g - Seara,https://www.seara.com.br/produto/pizza-portuguesa-seara-460g/,Aves,100,212.0,24.0,12.0,7.6,3.0,0.1,2.6,2.2,589.0
+Coxa Seara 1kg - Seara,https://www.seara.com.br/produto/coxa-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Meio da Asa Seara 1kg - Seara,https://www.seara.com.br/produto/meio-da-asa-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filezinho de Peito Sassami Seara 1kg - Seara,https://www.seara.com.br/produto/filezinho-de-frango-sassami-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Frango à Parmegiana Seara 500g - Seara,https://www.seara.com.br/produto/file-de-frango-a-parmegiana/,Aves,100,114.0,11.0,6.2,5.0,1.7,0.1,0.0,1.6,535.0
+Ave Fiesta Temperada Seara - Seara,https://www.seara.com.br/produto/fiesta-temperado-aprox-34/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa Seara 1kg - Seara,https://www.seara.com.br/produto/sobrecoxa-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Picanha Suína Porcionada Seara - Seara,https://www.seara.com.br/produto/picanha-suina-porcionada-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé Mignon Suíno em Medalhão Seara 800g - Seara,https://www.seara.com.br/produto/file-mignon-suino-em-medalhao-seara-iqf-800g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bisteca Suína Seara 800g - Seara,https://www.seara.com.br/produto/bisteca-suina-congelada-seara-800g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Lombo Suíno Porcionado Seara - Seara,https://www.seara.com.br/produto/lombo-suino-porcionado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Costela Suína Temperada Churrasco Seara - Seara,https://www.seara.com.br/produto/costela-suina-temperada-churrasco-seara/,Aves,100,155.0,0.2,17.0,9.6,3.7,0.0,0.0,0.2,929.0
+Copa Lombo Suína em Bifes Seara 800g - Seara,https://www.seara.com.br/produto/copa-lombo-suina-em-bifes-seara-iqf-800g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Hambúrguer de Frango Seara 672g - Seara,https://www.seara.com.br/produto/hamburguer-de-frango-seara-672g/,Aves,100,147.0,1.0,17.0,8.4,2.4,0.0,0.0,0.5,656.0
+Copa Lombo Suína Porcionada Seara - Seara,https://www.seara.com.br/produto/copa-lombo-suino-porcionado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Texas Burger 90g - Seara,https://www.seara.com.br/produto/texas-burguer-90g/,Aves,80,176.0,1.8,13.0,13.0,6.1,0.0,0.0,0.0,570.0
+Texas Burger Misto 56g - Seara,https://www.seara.com.br/produto/texas-burger-misto-56g/,Aves,80,176.0,1.8,13.0,13.0,6.1,0.0,0.0,0.0,570.0
+Texas Burger Frango 56g - Seara,https://www.seara.com.br/produto/texas-burguer-frango-56g/,Aves,80,178.0,1.0,12.0,14.0,3.6,0.0,0.0,0.0,532.0
+Filé de Merluza Seara 500g - Seara,https://www.seara.com.br/produto/file-de-merluza-seara-pescados-500g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Postas de Tilápia Seara 500g - Seara,https://www.seara.com.br/produto/posta-de-tilapia-seara-500g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Salmão (Pedaço) Seara 500g - Seara,https://www.seara.com.br/produto/file-de-salmao-inteiro-em-pedaco-seara-pescados-500g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Panceta Suína Temperada Churrasco Seara - Seara,https://www.seara.com.br/produto/panceta-suina-temperada-churrasco-seara/,Aves,100,218.0,0.2,14.0,18.0,6.3,0.1,0.0,0.2,714.0
+Camarão Descascado 30/50 Seara 400g - Seara,https://www.seara.com.br/produto/camarao-descascado-30-50-seara-pescados-400g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camarão Descascado 80/100 Seara 400g - Seara,https://www.seara.com.br/produto/camarao-descascado-80-100-seara-400g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Tilápia Seara 600g - Seara,https://www.seara.com.br/produto/file-de-tilapia-seara-pescados-iqf-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camarão sem Cabeça 40/50 Seara 200g - Seara,https://www.seara.com.br/produto/camarao-sem-cabeca-40-55-200g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camarão Descascado 60/80 Seara 400g - Seara,https://www.seara.com.br/produto/camarao-descascado-60-80-seara-pescados-400g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camarão Descascado 30/45 Seara 200g - Seara,https://www.seara.com.br/produto/camarao-descascado-30-45-200g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxinha da Asa Temperada Churrasco Seara - Seara,https://www.seara.com.br/produto/coxinha-temperada-churrasco-seara/,Aves,100,159.0,0.5,16.0,9.9,2.7,0.0,0.0,0.5,570.0
+Filé de Salmão em Pedaços Seara 500g - Seara,https://www.seara.com.br/produto/file-de-salmao-em-pedacos-seara-pescados-iqf-500g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coração Temperado Churrasco Seara - Seara,https://www.seara.com.br/produto/coracao-temperado-churrasco-seara/,Aves,100,121.0,0.2,12.0,8.1,2.2,0.0,0.0,0.2,495.0
+Picanha Suína Temperada Seara - Seara,https://www.seara.com.br/produto/picanha-suina-temperada-churrasco-seara/,Aves,100,199.0,0.2,16.0,15.0,6.2,0.1,0.0,0.2,704.0
+Filé de Coxa e Sobrecoxa Temperado Churrasco Seara - Seara,https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-temperado-churrasco-seara/,Aves,100,121.0,0.2,12.0,8.1,2.2,0.0,0.0,0.2,495.0
+Lombos de Bacalhau Seara 600g - Seara,https://www.seara.com.br/produto/lombo-de-bacalhau-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Kit Paella Seara 400g - Seara,https://www.seara.com.br/produto/kit-paella-seara-pescados-iqf-400g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Presunto Fatiado Seara 180g - Seara,https://www.seara.com.br/produto/presunto-fatiado-seara-180g/,Aves,100,79.0,1.7,16.0,1.0,0.2,0.0,0.0,1.7,725.0
+Sobrecoxa Seara 1kg - Seara,https://www.seara.com.br/produto/sobrecoxa-congelada-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Fiesta na Churrasqueira ao Vinho Branco Seara - Seara,https://www.seara.com.br/produto/fiesta-na-churrasqueira-ao-vinho-branco-seara-13kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Presunto de Peru Seara - Seara,https://www.seara.com.br/produto/presunto-de-peru-seara/,Aves,100,91.0,1.5,15.0,2.8,0.8,0.0,0.0,1.4,1150.0
+Bife de Filé Mignon Suíno Seara Reserva - Seara,https://www.seara.com.br/produto/bife-de-file-mignon-suino-seara-reserva/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Jerked Suíno Seara 3kg - Seara,https://www.seara.com.br/produto/jerked-suino-seara-3kg/,Aves,100,196.0,0.0,31.0,8.1,3.9,0.0,0.0,0.0,2532.0
+Panceta Suína Porcionada Seara - Seara,https://www.seara.com.br/produto/panceta-porcionada-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Meio da Asa Suculentíssimo Seara 1kg - Seara,https://www.seara.com.br/produto/meio-da-asa-temperada-suculentissimo-seara-iqf-1kg/,Aves,100,167.0,0.4,15.0,12.0,3.4,0.0,0.0,0.4,473.0
+Sobrecoxa Suculentíssimo Seara 1kg - Seara,https://www.seara.com.br/produto/sobrecoxa-temperada-seara-iqf-1kg/,Aves,100,208.0,0.4,14.0,16.0,4.7,0.0,0.0,0.4,494.0
+Filezinho de Peito Sassami Suculentíssimo Seara 1kg - Seara,https://www.seara.com.br/produto/filezinho-de-peito-temperado-suculentissimo-seara-iqf-1kg/,Aves,100,84.0,0.4,19.0,0.0,0.0,0.0,0.0,0.4,507.0
+Coxa Suculentíssimo Seara 1kg - Seara,https://www.seara.com.br/produto/coxa-temperada-suculentissimo-seara-iqf-1kg/,Aves,100,110.0,0.4,17.0,4.3,1.3,0.0,0.0,0.4,460.0
+Coxinha da Asa Suculentíssimo Seara 1kg - Seara,https://www.seara.com.br/produto/coxinha-da-asa-temperada-suculentissimo-seara-iqf-1kg/,Aves,100,0.0,0.4,15.0,9.6,2.9,0.0,0.0,0.4,597.0
+Filé de Coxa e Sobrecoxa Suculentíssimo Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-temperada-suculentissimo-seara/,Aves,100,123.0,0.4,16.0,6.4,1.9,0.0,0.0,0.4,505.0
+Filé de Peito Suculentíssimo Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-suculentissimo-seara-iqf-1kg/,Aves,100,88.0,0.4,20.0,0.0,0.0,0.0,0.0,0.4,473.0
+Bisteca Suína 4 Fatias Seara - Seara,https://www.seara.com.br/produto/bisteca-suina-4-fatias-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé Mignon Suíno Porcionado Seara - Seara,https://www.seara.com.br/produto/file-mignon-suino-porcionado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Peito de Peru Fatiado Seara 150g - Seara,https://www.seara.com.br/produto/peito-de-peru-fatiado-seara-150g/,Aves,100,87.0,1.5,18.0,1.1,0.3,0.0,0.0,0.0,590.0
+Peru Temperado Seara - Seara,https://www.seara.com.br/produto/peru-temperado-aprox-10kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bife de Linguiça Seara 90g - Seara,https://www.seara.com.br/produto/bife-de-linguica-seara-90g/,Aves,100,176.0,0.0,17.0,12.0,4.4,0.0,2.4,0.0,584.0
+Mortadela sem Toucinho Seara 800g - Seara,https://www.seara.com.br/produto/mortadela-sem-toucinho-seara-800g/,Aves,100,268.0,5.5,12.0,22.0,7.8,0.0,0.0,1.1,1675.0
+Bife de Pernil com Limão Seara 90g - Seara,https://www.seara.com.br/produto/bife-de-pernil-com-limao-seara-90g/,Aves,100,159.0,0.0,15.0,11.0,3.8,0.0,2.4,0.0,549.0
+Peito de Frango Fatiado Seara 150g - Seara,https://www.seara.com.br/produto/peito-de-frango-fatiado-seara-150g/,Aves,100,84.0,2.0,19.0,0.0,0.0,0.0,0.0,0.1,590.0
+Peito de Frango Defumado Seara - Seara,https://www.seara.com.br/produto/peito-de-frango-defumado-seara/,Aves,100,95.0,1.5,19.0,1.5,0.5,0.0,0.0,0.1,590.0
+Patê de Mortadela Seara 100g - Seara,https://www.seara.com.br/produto/pate-de-mortadela-seara-100g/,Aves,10,26.0,0.5,1.1,2.2,0.7,0.0,0.0,0.0,85.0
+Patê de Presunto Seara 100g - Seara,https://www.seara.com.br/produto/pate-de-presunto-seara-100g/,Aves,10,23.0,0.0,1.0,1.9,0.5,0.0,0.0,0.0,92.0
+Patê de Frango Seara 100g - Seara,https://www.seara.com.br/produto/pate-de-frango-seara-100g/,Aves,10,22.0,0.0,1.0,1.8,0.4,0.0,0.0,0.0,80.0
+Patê de Peito de Peru Seara 100g - Seara,https://www.seara.com.br/produto/pate-de-peito-de-peru-seara-100g/,Aves,10,19.0,0.0,1.1,1.4,0.3,0.0,0.0,0.0,80.0
+Patê de Frango com Ervas Seara 100g - Seara,https://www.seara.com.br/produto/pate-de-frango-com-ervas-seara-100g/,Aves,10,20.0,0.0,1.1,1.6,0.4,0.0,0.0,0.0,78.0
+Mortadela com Toucinho Seara 800g - Seara,https://www.seara.com.br/produto/mortadela-com-toucinho-seara-800g/,Aves,100,268.0,5.5,12.0,22.0,7.8,0.0,0.0,1.1,1675.0
+Mix de Ingredientes Suínos Salgados Seara - Seara,https://www.seara.com.br/produto/mix-de-ingredientes-suinos-salgados-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mortadela Tradicional Fatiada Seara 180g - Seara,https://www.seara.com.br/produto/mortadela-tradicional-fatiada-seara-180g/,Aves,100,238.0,4.8,12.0,19.0,6.2,0.0,0.0,1.0,1180.0
+Mortadela de Frango Seara 400g - Seara,https://www.seara.com.br/produto/mortadela-de-frango-seara-400g/,Aves,100,216.0,5.0,13.0,16.0,6.5,0.0,0.0,0.5,1180.0
+Máscara Suína Salgada Seara - Seara,https://www.seara.com.br/produto/mascara-suina-salgada-seara/,Aves,100,285.0,0.0,15.0,25.0,7.3,0.1,0.0,0.0,866.0
+Bife de Panela Acebolado Seara 90g - Seara,https://www.seara.com.br/produto/bife-de-panela-acebolado-seara-90g/,Aves,100,156.0,4.3,15.0,8.8,4.4,0.0,1.2,0.0,514.0
+Linguiça Toscana Seara 5kg - Seara,https://www.seara.com.br/produto/linguica-toscana-seara-congelada-5kg/,Aves,100,186.0,1.0,14.0,14.0,4.7,0.1,0.0,0.5,950.0
+Linguiça Suína Seara 700g - Seara,https://www.seara.com.br/produto/linguica-suina-seara-700g/,Aves,100,237.0,1.3,13.0,20.0,7.6,0.1,0.0,0.8,860.0
+Linguiça Suína Seara 5kg - Seara,https://www.seara.com.br/produto/linguica-suina-seara-5kg/,Aves,100,237.0,1.3,13.0,20.0,7.6,0.1,0.0,0.8,860.0
+Linguiça de Pernil Seara 700g - Seara,https://www.seara.com.br/produto/linguica-de-pernil-seara-700g/,Aves,100,186.0,1.1,14.0,14.0,4.7,0.1,0.0,0.5,850.0
+Linguiça de Pernil Seara 5kg - Seara,https://www.seara.com.br/produto/linguica-de-pernil-seara-5kg/,Aves,100,186.0,1.1,14.0,14.0,4.7,0.1,0.0,0.5,850.0
+Linguiça de Frango Seara 700g - Seara,https://www.seara.com.br/produto/linguica-de-frango-churrasco-seara-700g/,Aves,100,117.0,1.1,14.0,13.0,3.8,0.4,0.0,0.5,970.0
+Linguiça de Frango Seara 5kg - Seara,https://www.seara.com.br/produto/linguica-de-frango-seara-5kg/,Aves,100,117.0,1.1,14.0,13.0,3.8,0.4,0.0,0.5,970.0
+Linguiça Apimentada Seara 600g - Seara,https://www.seara.com.br/produto/linguica-apimentada-seara/,Aves,100,222.0,1.0,14.0,18.0,6.8,0.1,0.0,0.5,770.0
+Linguiça Alho e Ervas Seara 600g - Seara,https://www.seara.com.br/produto/linguica-alho-e-ervas-seara/,Aves,100,222.0,1.0,14.0,18.0,6.8,0.1,0.0,0.5,850.0
+Linguiça Chimichurri Seara 600g - Seara,https://www.seara.com.br/produto/linguica-chimichurri-seara-600g/,Aves,100,222.0,1.0,14.0,18.0,6.8,0.1,0.0,0.5,850.0
+Paio Seara - Seara,https://www.seara.com.br/produto/paio-seara/,Aves,50,157.0,0.3,8.3,13.8,4.1,0.0,0.0,0.0,750.0
+Linguiça Paio Seara 370g - Seara,https://www.seara.com.br/produto/linguica-paio-seara-370g/,Aves,50,157.0,0.3,8.3,13.8,4.1,0.0,0.0,0.3,750.0
+Linguiça Defumada Reta Seara - Seara,https://www.seara.com.br/produto/linguica-reta-seara/,Aves,100,308.0,1.5,17.0,26.0,9.9,0.1,0.0,0.5,1500.0
+Linguiça Fininha Defumada Seara - Seara,https://www.seara.com.br/produto/linguica-fininha-defumada-seara-2/,Aves,100,322.0,1.6,16.0,28.0,11.0,0.1,0.0,0.6,1450.0
+Linguiça Fininha Defumada Seara 215g - Seara,https://www.seara.com.br/produto/linguica-fininha-defumada-seara/,Aves,100,322.0,1.6,16.0,28.0,11.0,0.1,0.0,0.6,1450.0
+Lombo Suíno Temperado Seara - Seara,https://www.seara.com.br/produto/lombo-suino-resfriado-temperado-seara/,Aves,100,128.0,0.2,20.0,5.3,2.2,0.0,0.0,0.2,704.0
+Lasanha à Bolonhesa Seara 350g - Seara,https://www.seara.com.br/produto/lasanha-bolonhesa-seara-350g/,Aves,100,114.0,11.0,6.7,4.8,2.7,0.2,0.8,2.0,430.0
+Lasanha à Bolonhesa Seara 1kg - Seara,https://www.seara.com.br/produto/lasanha-bolonhesa-seara-1kg/,Aves,100,114.0,11.0,6.7,4.8,2.7,0.2,0.8,2.0,430.0
+Lasanha à Parisiense Seara 600g - Seara,https://www.seara.com.br/produto/lasanha-parisiense-seara-600g/,Aves,100,108.0,12.0,4.9,4.5,2.3,1.0,0.5,1.1,307.0
+Lasanha de Presunto e Queijo Seara 600g - Seara,https://www.seara.com.br/produto/lasanha-de-presunto-e-queijo-seara-600g/,Aves,100,84.0,8.2,4.6,3.7,2.2,0.1,0.9,1.7,362.0
+Lasanha de Frango Seara 600g - Seara,https://www.seara.com.br/produto/lasanha-de-frango-seara-600g/,Aves,100,108.0,12.0,5.8,4.1,1.9,0.1,1.2,1.6,364.0
+Lasanha de Calabresa Seara 600g - Seara,https://www.seara.com.br/produto/lasanha-de-calabresa-seara-600g/,Aves,100,113.0,11.0,5.1,5.3,2.2,0.1,0.5,1.3,304.0
+Lasanha 4 Queijos Seara 600g - Seara,https://www.seara.com.br/produto/lasanha-4-queijos-seara-600g/,Aves,100,116.0,10.0,4.6,6.2,3.9,0.2,0.8,1.2,357.0
+Mortadela Seara - Seara,https://www.seara.com.br/produto/mortadela-seara/,Aves,100,233.0,7.1,13.0,17.0,5.8,0.0,0.0,1.6,1704.0
+Moela Bandeja Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/moela-bandeja-seara-organico-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frango sem Miúdos Seara Orgânico - Seara,https://www.seara.com.br/produto/frango-sem-miudos-seara-organico/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ave Fiesta Temperada Seara Orgânico - Seara,https://www.seara.com.br/produto/ave-fiesta-organico-aprox-28kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Fígado Bandeja Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/figado-bandeja-seara-organico-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxinha da Asa Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/coxinha-de-asa-seara-organico-iqf-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/sobrecoxa-de-frango-organico-seara-iqf-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filezinho de Peito Sassami Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/filezinho-sassami-seara-organico-iqf-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito em Bifes Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/file-de-peito-em-bifes-seara-organico-iqf-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito Bandeja Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/file-de-peito-bandeja-seara-organico-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Coxa e Sobrecoxa Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-organico-sem-osso-seara-iqf-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa Bandeja Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/coxa-de-frango-organico-seara-bandeja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito em Tiras Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/file-de-peito-em-tiras-seara-organico-iqf-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coração Bandeja Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/coracao-seara-organico-bandeja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa Bandeja Seara Orgânico 600g - Seara,https://www.seara.com.br/produto/sobrecoxa-bandeja-seara-organico-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Kibe Seara 500g - Seara,https://www.seara.com.br/produto/kibe-seara-500g/,Aves,100,180.0,9.3,11.0,11.0,6.0,0.0,2.4,0.0,556.0
+Frango Inteiro com Miúdos Seara - Seara,https://www.seara.com.br/produto/frango-inteiro-congelado-pacote/,Aves,100,189.0,0.0,18.0,13.0,4.0,0.0,0.0,0.0,76.0
+Filé Mignon Suíno Temperado Seara - Seara,https://www.seara.com.br/produto/file-mignon-suino-resfriado-temperado-seara/,Aves,100,89.0,0.2,20.0,1.0,0.4,0.0,0.0,0.2,704.0
+Filé de Peito Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-congelado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Jerked Suíno Seara 400g - Seara,https://www.seara.com.br/produto/jerked-suino-seara-400g/,Aves,100,196.0,0.0,31.0,8.1,3.9,0.0,0.0,0.0,2532.0
+Costela Suína Temperada Seara - Seara,https://www.seara.com.br/produto/costela-suina-temperada-resfriada-seara/,Aves,100,155.0,0.2,17.0,9.6,3.7,0.0,0.0,0.2,915.0
+Coxinha da Asa Seara 1kg - Seara,https://www.seara.com.br/produto/coxinha-da-asa-resfriada-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa Temperada Seara Assa Fácil 800g - Seara,https://www.seara.com.br/produto/sobrecoxa-assa-facil-800g/,Aves,100,142.0,0.0,16.0,8.5,2.5,0.0,0.0,0.0,539.0
+Ave Fiesta Temperada Seara Assa Fácil - Seara,https://www.seara.com.br/produto/fiesta-assa-facil-aprox-33kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frango Inteiro Temperado Seara Assa Fácil - Seara,https://www.seara.com.br/produto/frango-inteiro-temperado-seara-assa-facil/,Aves,100,105.0,0.1,15.0,4.9,1.7,0.0,0.0,0.1,481.0
+Filé de Peito Temperado Seara Assa Fácil 800g - Seara,https://www.seara.com.br/produto/file-de-peito-temperado-seara-assa-facil-800g/,Aves,100,105.0,0.0,20.0,2.6,0.4,0.0,0.0,0.0,454.0
+Coxa Temperada Seara Assa Fácil 800g - Seara,https://www.seara.com.br/produto/coxa-temperada-seara-assa-facil-800g/,Aves,100,104.0,0.0,19.0,3.2,1.0,0.0,0.0,0.0,539.0
+Peru Temperado Seara Assa Fácil - Seara,https://www.seara.com.br/produto/peru-inteiro-temperado-assa-facil-aprox-38kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filezinho de Peito Sassami Seara 1kg - Seara,https://www.seara.com.br/produto/filezinho-peito-congelada-alm-se/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxinha da Asa Seara 1kg - Seara,https://www.seara.com.br/produto/coxinha-da-asa-congelada-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mandioca Supreme Seara Nature 600g - Seara,https://www.seara.com.br/produto/mandioca-supreme-seara-nature-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Mandioca Supreme Seara Nature 1,5kg - Seara",https://www.seara.com.br/produto/mandioca-supreme-seara-nature/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mandioca Tolete Seara Nature 1kg - Seara,https://www.seara.com.br/produto/mandioca-tolete-seara-nature/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Brócolis Florete Seara Nature 1,05kg - Seara",https://www.seara.com.br/produto/brocolis-florete-congelado-seara-nature-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brócolis Florete Seara Nature 300g - Seara,https://www.seara.com.br/produto/brocolis-florete-seara-nature-300g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Seleta Mista Seara Nature 300g - Seara,https://www.seara.com.br/produto/seleta-mista-seara-nature-300g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Seleta Mista Seara Nature 1,05kg - Seara",https://www.seara.com.br/produto/seleta-mista-congelada-seara-nature-105kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Couve Flor Seara Nature 300g - Seara,https://www.seara.com.br/produto/couve-flor-seara-nature-300g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ervilha Seara Nature 300g - Seara,https://www.seara.com.br/produto/ervilha-congelada-seara-nature-300g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Empanado em Crosta de Grãos Seara Nature 300g - Seara,https://www.seara.com.br/produto/filezinho-de-frango-em-crosta-de-graos-seara-nature-300g/,Aves,80,181.0,10.0,24.0,5.2,1.6,0.0,1.4,0.0,520.0
+Costela Suína Salgada Seara - Seara,https://www.seara.com.br/produto/costela-suina-salgada-seara/,Aves,100,168.0,0.0,15.0,12.0,5.1,0.0,0.0,0.0,2430.0
+Filé de Coxa e Sobrecoxa Seara 1kg - Seara,https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Barriga Suína Temperada Seara - Seara,https://www.seara.com.br/produto/barriga-suina-resfriada-temperada-seara/,Aves,100,218.0,0.2,14.0,18.0,6.3,0.1,0.0,0.2,704.0
+Coxa e Sobrecoxa Seara 1kg - Seara,https://www.seara.com.br/produto/coxa-com-sobrecoxa-resfriada-seara-1-kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Escondidinho de Calabresa Seara 600g - Seara,https://www.seara.com.br/produto/escondidinho-de-calabresa-seara-600g/,Aves,100,123.0,6.7,7.0,7.2,3.0,0.1,1.6,0.7,387.0
+Pernil com Osso sem Tempero Seara - Seara,https://www.seara.com.br/produto/pernil-com-osso-sem-temperado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coração de Frango Seara 1kg - Seara,https://www.seara.com.br/produto/coracao-de-frango-congelado-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Copa Lombo Suína Temperada Seara - Seara,https://www.seara.com.br/produto/copa-lombo-suina-temperada-seara/,Aves,100,178.0,0.6,17.0,12.0,4.8,0.1,0.0,0.5,704.0
+Banha Suína Seara 1kg - Seara,https://www.seara.com.br/produto/banha-suina-seara-1kg/,Aves,100,900.0,0.0,0.0,100.0,40.0,0.1,0.0,0.0,0.0
+Peito de Peru Recheado Seara - Seara,https://www.seara.com.br/produto/peito-de-peru-recheado-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Fettuccine com Levíssimo e Brócolis Seara 350g - Seara,https://www.seara.com.br/produto/fettuccine-com-levissimo-e-brocolis-seara-350g/,Aves,100,103.0,8.7,6.8,4.2,2.5,0.1,1.6,1.0,282.0
+Frango a Passarinho Seara 1kg - Seara,https://www.seara.com.br/produto/frango-a-passarinho-seara-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Peito de Frango Desfiado Seara 400g - Seara,https://www.seara.com.br/produto/peito-de-frango-desfiado-seara-prepara-facil-400g/,Aves,100,110.0,2.8,19.0,2.5,1.0,0.0,0.0,0.0,595.0
+Apresuntado Retangular Seara - Seara,https://www.seara.com.br/produto/apresuntado-retangular-seara/,Aves,100,97.0,3.7,15.0,2.5,1.0,0.0,0.0,2.7,1041.0
+Yakisoba Seara 500g - Seara,https://www.seara.com.br/produto/yakisoba-seara/,Aves,100,60.0,9.4,4.3,0.4,0.4,0.0,0.9,1.6,465.0
+Penne à Parisiense Seara 350g - Seara,https://www.seara.com.br/produto/penne-a-parisiense/,Aves,100,129.0,14.0,5.8,5.3,2.8,0.1,0.1,1.3,378.0
+Costela Suína Seara - Seara,https://www.seara.com.br/produto/costela-suina-congelada-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Hot Hit X-Bacon Seara 145g - Seara,https://www.seara.com.br/produto/hot-hit-bacon-seara/,Aves,100,247.0,22.0,14.0,11.0,4.0,0.0,2.0,4.0,605.0
+Hot Hit Cheddar Seara 145g - Seara,https://www.seara.com.br/produto/hot-hit-cheddar-seara-145g/,Aves,100,238.0,24.0,12.0,10.4,4.0,0.0,2.0,4.0,623.0
+Hot Hit Picanha Seara 145g - Seara,https://www.seara.com.br/produto/hot-hit-picanha-seara-145g/,Aves,100,241.0,27.0,12.0,9.0,4.0,0.0,2.0,4.0,619.0
+Apresuntado Fatiado Seara 180g - Seara,https://www.seara.com.br/produto/apresuntado-fatiado-seara/,Aves,100,97.0,3.7,15.0,2.5,1.0,0.0,0.0,2.7,1041.0
+Hot Hit Barbecue Seara 145g - Seara,https://www.seara.com.br/produto/hot-hit-barbecue-seara-145g/,Aves,100,250.0,25.0,14.0,10.4,4.0,0.0,2.0,4.0,623.0
+Hot Hit Cheddar e Bacon Seara 145g - Seara,https://www.seara.com.br/produto/hot-hit-cheddar-e-bacon-seara-145g/,Aves,100,238.0,23.0,13.0,10.4,4.0,0.0,2.0,3.0,626.0
+Burrito Hot Hit de Costela com Barbecue Seara 100g - Seara,https://www.seara.com.br/produto/burrito-hot-hit-de-costela-com-barbecue-seara-100g/,Aves,100,176.0,27.0,10.0,2.8,1.5,0.0,1.5,4.4,382.0
+Asa Inteira Seara 1kg - Seara,https://www.seara.com.br/produto/asa-inteira-seara-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burrito Hot Hit de Frango com Requeijão Seara 100g - Seara,https://www.seara.com.br/produto/burrito-frango-com-requeijao-hot-hit-seara-100g/,Aves,100,182.0,24.0,10.0,4.8,2.2,0.0,1.4,1.0,394.0
+Burrito Hot Hit de Pizza Seara 100g - Seara,https://www.seara.com.br/produto/burrito-pizza-hot-hit-seara/,Aves,100,178.0,23.0,9.5,5.0,2.8,0.0,1.7,2.0,430.0
+Tender Suíno Bolinha Seara - Seara,https://www.seara.com.br/produto/tender-suino-bolinha-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ave Fiesta Sabor Mediterrâneo Seara - Seara,https://www.seara.com.br/produto/ave-fiesta-sabor-mediterraneo-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Peito de Fiesta Recheio de Ervas Seara - Seara,https://www.seara.com.br/produto/peito-fiesta-recheio-de-ervas-seara/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Almôndega Seara 500g - Seara,https://www.seara.com.br/produto/almondega-seara-500g/,Aves,100,181.0,4.3,14.0,12.0,6.5,0.0,1.2,0.0,560.0
+Fettuccine à Bolonhesa Seara 350g - Seara,https://www.seara.com.br/produto/fettuccine-a-bolonhesa/,Aves,100,85.0,9.6,5.7,2.4,1.1,0.1,1.3,2.2,468.0
+Pernil Desossado Temperado Seara - Seara,https://www.seara.com.br/produto/pernil-sem-osso-temperado-seara/,Aves,100,156.0,0.0,18.0,9.5,2.9,0.0,0.0,0.0,599.0
+Escondidinho de Carne Moída Seara 600g - Seara,https://www.seara.com.br/produto/escondidinho-de-carne/,Aves,100,102.0,11.0,6.0,3.5,1.7,0.1,1.0,0.9,303.0
+Frango a Passarinho Seara 1kg - Seara,https://www.seara.com.br/produto/frango-a-passarinho-pacote-congelada/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mac&Cheese Tradicional Seara 300g - Seara,https://www.seara.com.br/produto/maccheese-tradicional-seara-300g/,Aves,100,143.0,18.0,5.0,5.7,3.7,0.2,1.7,1.9,410.0
+Galeto sem Miúdos Seara 800g - Seara,https://www.seara.com.br/produto/galeto-congelado/,Aves,100,197.0,0.0,18.0,14.0,4.0,0.0,0.0,0.0,71.0
+Copa Lombo Suína Seara 800g - Seara,https://www.seara.com.br/produto/copa-lombo-suino-em-bifes-seara-iqf-800g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Meio da Asa Seara 1kg - Seara,https://www.seara.com.br/produto/meio-da-asa-congelada/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mac&Cheese Cheddar e Bacon Seara 300g - Seara,https://www.seara.com.br/produto/maccheese-cheddar-e-bacon-seara-300g/,Aves,100,167.0,18.0,7.1,7.4,4.4,0.2,0.5,1.3,502.0
+Frango Inteiro Caipira Nhô Bento - Seara,https://www.seara.com.br/produto/frango-inteiro-caipira-nho-bento/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Ingredientes para Feijoada Seara 1kg - Seara,https://www.seara.com.br/produto/ingredientes-para-feijoada-resfriado/,Aves,100,194.0,0.0,17.0,14.0,5.2,0.0,0.0,0.0,2470.0
+Frango à Passarinho Caipira Nhô Bento 700g - Seara,https://www.seara.com.br/produto/frango-a-passarinho-caipira-nho-bento-700g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coração de Frango Caipira Bandeja Nhô Bento 600g - Seara,https://www.seara.com.br/produto/coracao-frango-caipira-bandeja-nho-bento/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa de Frango Caipira Bandeja Nhô Bento 600g - Seara,https://www.seara.com.br/produto/coxa-de-frango-caipira-bandeja-nho-bento-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito de Frango Caipira Bandeja Nhô Bento 600g - Seara,https://www.seara.com.br/produto/file-de-peito-de-frango-caipira-bandeja-nho-bento/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Moela de Frango Caipira Bandeja Nhô Bento 600g - Seara,https://www.seara.com.br/produto/moela-de-frango-caipira-bandeja-nho-bento-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Asa Inteira Caipira Bandeja Nhô Bento 700g - Seara,https://www.seara.com.br/produto/asa-inteira-caipira-bandeja-nho-bento-700g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frango Caipira Cortado Nhô Bento - Seara,https://www.seara.com.br/produto/frango-caipira-nho-bento-cortado/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Angus Burger com Bacon Seara Gourmet 150g - Seara,https://www.seara.com.br/produto/angus-burger-com-bacon-seara-gourmet-150g/,Aves,100,257.0,0,17.0,21.0,10.0,0,0,0,493.0
+Angus Burger com Costela Seara Gourmet 150g - Seara,https://www.seara.com.br/produto/angus-burger-com-costela-seara-gourmet-150g/,Aves,100,255.0,0,12.0,23.0,12.0,0,0,0,0
+Angus Burger com Trufas Seara Gourmet 150g - Seara,https://www.seara.com.br/produto/angus-burger-com-trufas-seara-gourmet-150g/,Aves,100,257.0,0,17.0,21.0,10.0,0,0,0,320.0
+Angus Burger com Fraldinha Seara Gourmet 150g - Seara,https://www.seara.com.br/produto/angus-burger-com-fraldinha-seara-gourmet-150g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Presunto Royal Fatiado Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/presunto-royal-fatiado-seara-gourmet-100g/,Aves,100,210.0,0.8,18.0,15.0,5.6,0.0,0.0,0.8,953.0
+Sobrecoxa de Frango Caipira Bandeja Nhô Bento 600g - Seara,https://www.seara.com.br/produto/sobrecoxa-sem-pele-nho-bento-caipira/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Coxa e Sobrecoxa DaGranja 1kg - Seara,https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-dagranja-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filezinho de Peito Sassami DaGranja 1kg - Seara,https://www.seara.com.br/produto/filezinho-de-peito-dagranja-iqf-1kg-2/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa DaGranja 1kg - Seara,https://www.seara.com.br/produto/coxa-dagranja-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito DaGranja 1kg - Seara,https://www.seara.com.br/produto/file-de-peito-dagranja-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frango Sem Miúdos DaGranja - Seara,https://www.seara.com.br/produto/frango-sem-miudos-dagranja/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Peito Bandeja DaGranja 600g - Seara,https://www.seara.com.br/produto/file-peito-dagranja-bandeja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Meio da Asa Bandeja DaGranja 600g - Seara,https://www.seara.com.br/produto/meio-da-asa-bandeja-dagranja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxinha da Asa DaGranja 1kg - Seara,https://www.seara.com.br/produto/coxinha-da-asa-dagranja-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coração Bandeja DaGranja 600g - Seara,https://www.seara.com.br/produto/coracao-bandeja-dagranja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa DaGranja 1kg - Seara,https://www.seara.com.br/produto/filezinho-de-peito-dagranja-iqf-1kg/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Filé de Coxa e Sobrecoxa Bandeja DaGranja 600g - Seara,https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-dagranja-bandeja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sobrecoxa Bandeja DaGranja 600g - Seara,https://www.seara.com.br/produto/sobrecoxa-dagranja-bandeja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Coxa Bandeja DaGranja 600g - Seara,https://www.seara.com.br/produto/coxa-bandeja-dagranja-600g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frango de Padaria Tempero Tradicional - Seara,https://www.seara.com.br/produto/frango-de-padaria-tempero-tradicional/,Aves,100,106.0,0.1,15.0,4.9,1.7,0.0,0.0,0.1,481.0
+Presunto Alemão Fatiado Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/presunto-alemao-fatiado-seara-gourmet-100g/,Aves,100,226.0,1.5,19.0,16.0,5.9,0.1,0.0,1.0,1060.0
+Mortadela Defumada Fatiada Seara Gourmet 150g - Seara,https://www.seara.com.br/produto/mortadela-defumada-fatiada-seara-gourmet-150g/,Aves,100,270.0,5.0,13.0,22.0,7.4,0.1,0.0,0.4,1180.0
+Mortadela Italiana 471 Fatiada Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/mortadela-italiana-471-fatiada-seara-gourmet-100g/,Aves,100,250.0,0.5,17.0,20.0,7.0,0.0,0.0,0.5,1472.0
+Mortadela Italiana 471SP Seara Gourmet - Seara,https://www.seara.com.br/produto/mortadela-italiana-471/,Aves,100,250.0,0.5,17.0,20.0,7.0,0.0,0.0,0.5,1570.0
+Mortadela Defumada Seara Gourmet - Seara,https://www.seara.com.br/produto/mortadela-defumada-seara-gourmet/,Aves,40,100.0,1.1,6.0,7.9,2.6,0.0,0.0,0.0,606.0
+Mortadela Defumada Fatiada Seara Gourmet 180g - Seara,https://www.seara.com.br/produto/mortadela-defumada-fat-seara-gourmet/,Aves,40,114.0,1.4,5.5,9.6,2.9,0.0,0.0,0.0,472.0
+Tender Defumado Seara Gourmet - Seara,https://www.seara.com.br/produto/tender-defumado-seara-gourmet/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Salame com Alho Negro Seara Gourmet - Seara,https://www.seara.com.br/produto/salame-com-alho-negro-seara-gourmet-3/,Aves,40,150.0,1.0,11.0,11.0,3.6,0.0,0.0,0.0,668.0
+Salame com Vinho Seara Gourmet - Seara,https://www.seara.com.br/produto/salame-com-vinho-seara-gourmet/,Aves,40,149.0,0.9,11.0,11.0,3.6,0.0,0.0,0.0,668.0
+Salame Italiano Grande Seara Gourmet - Seara,https://www.seara.com.br/produto/salame-italiano-grande-seara-gourmet/,Aves,40,155.0,0.8,10.0,12.0,3.7,0.0,0.0,0.0,680.0
+Salame Hamburguês Seara Gourmet - Seara,https://www.seara.com.br/produto/salame-hamburgues-seara-gourmet/,Aves,40,145.0,1.0,10.0,11.2,3.4,0.0,0.0,0.0,666.0
+Salame Italiano Pequeno Seara Gourmet - Seara,https://www.seara.com.br/produto/salame-italiano-pequeno-seara-gourmet/,Aves,40,154.0,1.4,10.0,12.0,3.6,0.0,0.0,0.0,684.0
+Salame Tipo Italiano Fatiado Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/salame-tipo-italiano-fatiado-seara-gourmet-100g/,Aves,40,155.0,0.8,10.0,12.0,3.7,0.0,0.0,0.0,680.0
+Salame tipo Hamburguês Fatiado Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/salame-tipo-hamburgues-fatiado-seara-gourmet-100g/,Aves,40,145.0,1.0,10.0,11.0,3.4,0.0,0.0,0.0,660.0
+Salame com Borda de Pimenta Fatiado Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/salame-com-borda-pimenta-seara-gourmet-100g/,Aves,40,148.0,1.1,11.0,11.0,4.0,0.0,0.0,0.0,692.0
+Pepperoni Fatiado Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/pepperoni-fatiado-seara-gourmet-100g/,Aves,40,150.0,0.0,10.0,12.0,3.6,0.0,0.0,0.0,662.0
+Copa Fatiada Seara Gourmet 100g - Seara,https://www.seara.com.br/produto/copa-fatiada-seara-gourmet-100g/,Aves,40,121.0,0.0,16.0,8.2,2.5,0.0,0.0,0.0,879.0
+Jamón Serrano Seara Gourmet - Seara,https://www.seara.com.br/produto/presunto-serrano-seara-gourmet/,Aves,40,99.0,0.0,14.0,4.8,1.5,0.0,0.0,0.0,835.0
+Jamón Serrano Fatiado Seara Gourmet 80g - Seara,https://www.seara.com.br/produto/jamon-serrano-fatiado-seara-gourmet/,Aves,40,99.0,0.0,14.0,4.8,1.5,0.0,0.0,0.0,835.0
+Presunto Royal Seara Gourmet - Seara,https://www.seara.com.br/produto/presunto-royal-seara-gourmet/,Aves,40,63.0,0.4,6.7,4.0,2.0,0.0,0.0,0.0,320.0
+Lombo Canadense Fatiado Seara Gourmet 150g - Seara,https://www.seara.com.br/produto/lombo-canadense-fatiado-seara-gourmet-200g/,Aves,40,50.0,3.0,8.0,1.9,6.0,0.0,0.0,0.0,424.0
+Lombo Tipo Canadense Seara Gourmet - Seara,https://www.seara.com.br/produto/lombo-tipo-canadense-seara-gourmet/,Aves,40,50.0,0.3,8.0,1.9,0.6,0.0,0.0,0.0,424.0
+Presunto de Parma Seara Gourmet - Seara,https://www.seara.com.br/produto/presunto-de-parma-seara-gourmet/,Aves,40,100.0,0.0,11.0,6.0,2.0,0.0,0.0,0.0,800.0
+Presunto Cru Italiano Seara Gourmet 80g - Seara,https://www.seara.com.br/produto/presunto-cru-italiano-seara-gourmet-80g/,Aves,40,95.0,0.0,11.0,5.5,1.9,0.0,0.0,0.0,768.0
+Pernil Temperado com Limão e Ervas Seara Gourmet - Seara,https://www.seara.com.br/produto/pernil-temperado-com-limao-e-ervas-seara-gourmet/,Aves,100,156.0,0.0,18.0,9.5,2.9,0.0,0.0,0.0,599.0
+Pizza Calabrese Seara Gourmet 450g - Seara,https://www.seara.com.br/produto/pizza-calabrese-seara-gourmet/,Aves,100,188.0,23.0,8.0,7.0,2.0,0.0,0.0,0.0,489.0
+Pizza Margherita Seara Gourmet 450g - Seara,https://www.seara.com.br/produto/pizza-margherita-seara-gourmet-450g/,Aves,100,188.0,24.0,9.0,6.3,3.3,0.0,0.0,0.0,379.0
+Pizza Pepperoni Seara Gourmet 450g - Seara,https://www.seara.com.br/produto/pizza-de-pepperoni-seara-gourmet/,Aves,100,601.0,13.0,8.2,6.7,3.3,0.0,0.0,0.0,388.0
+Pizza Frango com Requeijão Seara Gourmet 450g - Seara,https://www.seara.com.br/produto/pizza-frango-com-requeijao-seara-gourmet-450g/,Aves,100,196.0,29.0,12.0,3.6,2.3,0.0,1.6,3.7,465.0
+Pizza Lombo com Requeijão Seara Gourmet 450g - Seara,https://www.seara.com.br/produto/pizza-lombo-com-requeijao-seara-gourmet-450g/,Aves,100,601.0,13.0,8.2,6.7,3.3,0.0,0.0,0.0,388.0
+Tomahawk Suíno Seara Gourmet - Seara,https://www.seara.com.br/produto/tomahawk-suino-seara-gourmet/,Aves,100,181.0,3.7,12.0,13.0,5.3,0.1,0.4,1.5,359.0
+Tradicional Burger Seara Gourmet 360g - Seara,https://www.seara.com.br/produto/tradicional-burger-seara-gourmet-360g/,Aves,80,186.0,0.0,15.0,14.0,4.0,1.0,0.0,0.0,255.0
+Frango Crispy Burguer Seara Gourmet 320g - Seara,https://www.seara.com.br/produto/frango-crispy-burger-seara-gourmet-320g/,Aves,80,260.0,19.0,19.0,12.0,2.1,0.0,0.0,0.0,764.0
+Gran Angus Burger Seara Gourmet 400g - Seara,https://www.seara.com.br/produto/gran-angus-burger-seara-gourmet-400g/,Aves,80,221.0,0.0,17.0,17.0,4.0,0.0,0.0,0.0,44.0
+100% Vegetal Burger Seara Gourmet 310g - Seara,https://www.seara.com.br/produto/incrivel-burger-seara-gourmet-310g/,Aves,80,217.0,2.0,14.0,15.0,3.0,0.0,0.0,0.0,490.0
+Polpetone Seara Gourmet 320g - Seara,https://www.seara.com.br/produto/polpetone-seara-gourmet-320g/,Aves,160,294.0,12.4,15.0,20.0,9.0,1.2,0.0,0.0,704.0
+Linguiça de Pernil com Queijo Coalho Seara Gourmet 500g - Seara,https://www.seara.com.br/produto/linguica-de-pernil-com-queijo-coalho-seara-gourmet-500g/,Aves,50,121.0,0.0,7.0,10.0,3.0,0.0,0.0,0.0,485.0
+Linguiça com Alho Poró Seara Gourmet 500g - Seara,https://www.seara.com.br/produto/linguica-de-alho-poro-seara-gourmet/,Aves,50,114.0,0.0,6.8,9.6,2.8,0.0,0.0,0.0,476.0
+Linguiça de Frango com Bacon Seara Gourmet 500g - Seara,https://www.seara.com.br/produto/linguica-de-frango-com-bacon-seara-gourmet/,Aves,50,102.0,0.0,7.4,8.0,2.4,0.0,0.0,0.0,408.0
+Linguiça com Pimenta Biquinho Seara Gourmet 500g - Seara,https://www.seara.com.br/produto/linguica-com-pimenta-biquinho-seara-gourmet/,Aves,50,111.0,0.0,6.6,9.4,2.8,0.0,0.0,0.0,484.0
+Linguiça Apimentada Seara Gourmet 450g - Seara,https://www.seara.com.br/produto/linguica-apimentada-seara-gourmet/,Aves,50,114.0,0.0,6.8,9.6,2.9,0.0,0.0,0.0,470.0
+Linguiça tipo Cuiabana Seara Gourmet 500g - Seara,https://www.seara.com.br/produto/linguica-tipo-cuiabana-seara-gourmet-500g/,Aves,50,121.0,0.0,7.0,10.0,3.1,0.0,0.0,0.0,485.0
+Lasanha Bolognese Seara Gourmet 350g - Seara,https://www.seara.com.br/produto/lasanha-bolognese-seara-gourmet-350g/,Aves,350,580.0,51.0,39.0,25.0,14.0,0.0,0.0,0.0,1336.0
+Lasanha Bolognese Seara Gourmet 800g - Seara,https://www.seara.com.br/produto/lasanha-bolognese-seara-gourmet-800g/,Aves,100,155.0,16.0,10.0,6.0,2.8,0.0,0.0,0.0,374.0
+Lasanha Quatro Queijos Seara Gourmet 350g - Seara,https://www.seara.com.br/produto/lasanha-quatro-queijos-seara-gourmet-350g/,Aves,350,630.0,49.0,32.0,34.0,20.0,0.5,0.0,0.0,1393.0
+Picanha Suína ao Alho Seara Gourmet - Seara,https://www.seara.com.br/produto/picanha-suina-ao-alho-congelada/,Aves,100,189.0,0.0,17.0,13.5,4.1,0.0,0.0,0.0,408.0
+Sobrecoxa com Chimichurri Seara Gourmet 800g - Seara,https://www.seara.com.br/produto/sobrecoxa-com-chimichurri-seara-gourmet/,Aves,100,173.0,2.2,15.0,12.0,3.5,0.0,0.0,0.0,840.0
+Panceta Suína com Lemon Pepper Seara Gourmet - Seara,https://www.seara.com.br/produto/panceta-suina-lemon-pepper-congelada/,Aves,100,290.0,0.0,14.0,26.0,7.8,0.0,0.0,0.0,743.0
+Panceta com Ervas e Tomate Seara Gourmet - Seara,https://www.seara.com.br/produto/panceta-recheada-com-ervas-e-tomate/,Aves,100,281.0,0.0,13.0,26.0,7.7,0.0,0.0,0.0,569.0
+Bacon Extra Double Lombo Seara Gourmet - Seara,https://www.seara.com.br/produto/bacon-extra-double-lombo-seara-gourmet/,Aves,10,28.0,0.0,2.0,2.2,0.7,0.0,0.0,0.0,130.0
+Bacon em Fatias Seara Gourmet 250g - Seara,https://www.seara.com.br/produto/bacon-fatias-seara-gourmet/,Aves,80,44.0,0.0,0.0,4.4,0.2,0.0,0.0,0.0,138.0
+Bacon Tablete Seara Gourmet - Seara,https://www.seara.com.br/produto/bacon-tablete-seara-gourmet/,Aves,10,37.0,0.0,1.5,3.4,1.0,0.0,0.0,0.0,130.0
+Bacon Fatias Double Smoked Seara Gourmet 180g - Seara,https://www.seara.com.br/produto/bacon-fatias-double-smoked-seara-gourmet-180g/,Aves,80,18.0,0.0,1.9,1.2,0.4,0.0,0.0,0.0,119.0
+Bacon em Cubos Seara Gourmet 140g - Seara,https://www.seara.com.br/produto/bacon-em-cubos-seara-gourmet-140g/,Aves,80,51.0,0.0,1.0,5.2,1.5,0.0,0.0,0.0,138.0
+Pão de Queijo Seara Gourmet 300g - Seara,https://www.seara.com.br/produto/pao-de-queijo-seara-gourmet-300g/,Aves,100,132.0,16.0,3.2,6.1,2.9,0.0,0.0,0.0,298.0
+Coxinha da Asa Buffalo Wings Seara Gourmet 800g - Seara,https://www.seara.com.br/produto/coxinha-da-asa-buffalo-wings-seara-gourmet/,Aves,100,155.0,1.1,17.0,9.2,2.8,0.0,0.0,0.0,484.0
+Lombo Fatiado Barbecue Seara Gourmet 1kg - Seara,https://www.seara.com.br/produto/lombo-fatiado-barbecue-seara-gourmet-1kg/,Aves,100,131.0,8.0,15.0,4.5,2.1,0.8,0.0,0.0,780.0
+Coração com Ervas Finas Seara Gourmet 800g - Seara,https://www.seara.com.br/produto/coracao-com-ervas-finas-seara-gourmet-800g/,Aves,100,134.0,1.1,14.0,8.2,2.5,0.0,0.0,0.0,657.0
+Costela Suína com Alecrim Seara Gourmet - Seara,https://www.seara.com.br/produto/costela-suina-com-alecrim-seara-gourmet/,Aves,100,167.0,0.0,17.0,11.0,3.3,0.0,0.0,0.0,609.0
+Filé de Coxa e Sobrecoxa Limão e Ervas  Assa fácil Seara Gourmet 800g - Seara,https://www.seara.com.br/produto/file-de-coxa-e-sobrecoxa-limao-e-ervas-seara-gourmet-800g/,Aves,100,173.0,2.2,15.0,12.0,3.5,0.0,0.0,0.0,840.0
+Salsicha Hot Dog Rezende 5kg - Seara,https://www.seara.com.br/produto/salsicha-rezende/,Aves,50,111.0,1.1,6.0,9.2,2.8,0.0,0.0,0.0,560.0
+Salsicha Hot Dog Rezende 500g - Seara,https://www.seara.com.br/produto/salsicha-hot-dog-rezende-500g/,Aves,50,120.0,3.0,6.5,9.1,1.9,0.0,0.0,0.0,538.0
+Steak de Frango Rezende 100g - Seara,https://www.seara.com.br/produto/steak-de-frango-rezende/,Aves,100,268.0,13.0,11.0,19.0,5.6,0.7,1.7,0.0,645.0
+Chicken Bits Rezende 1kg - Seara,https://www.seara.com.br/produto/chicken-bits-rezende/,Aves,130,280.0,23.0,14.0,14.0,7.0,0.0,1.7,0.0,740.0
+Batata Palito Rezende 400g - Seara,https://www.seara.com.br/produto/batata-palito-congelada-rezende-400g/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Pizza de Calabresa Rezende 400g - Seara,https://www.seara.com.br/produto/pizza-de-calabresa-rezende-400g/,Aves,100,196.0,20.0,8.6,9.1,3.6,0.0,1.5,0.0,516.0
+Pizza de Frango com Requeijão Rezende - Seara,https://www.seara.com.br/produto/pizza-de-frango-com-requeijao-rezende-400g/,Aves,100,196.0,20.0,8.6,9.1,3.6,0.0,1.5,0.0,516.0
+Pizza de Mussarela Rezende - Seara,https://www.seara.com.br/produto/pizza-de-mussarela-rezende-400g/,Aves,100,166.0,21.0,8.2,5.4,2.2,0.0,1.2,0.0,416.0
+Hambúrguer Rezende 56g - Seara,https://www.seara.com.br/produto/hamburguer-rezende-56g/,Aves,56,58.0,2.0,5.5,3.1,0.9,0.0,0.0,0.0,444.0
+Hambúrguer Rezende 672g - Seara,https://www.seara.com.br/produto/hamburguer-rezende-672g/,Aves,80,153.0,1.8,12.0,11.0,3.2,0.05,0.0,0.0,497.0
+Linguiça Suína Rezende 700g - Seara,https://www.seara.com.br/produto/linguica-suina-rezende-700g/,Aves,50,128.0,0.6,6.5,11.0,3.3,0.0,0.0,0.0,485.0
+Linguiça Palitus Rezende - Seara,https://www.seara.com.br/produto/linguica-palitus-rezende/,Aves,50,190.0,0.9,7.3,18.0,6.1,0.0,0.0,0.0,1053.0
+Linguiça Defumada Rezende - Seara,https://www.seara.com.br/produto/linguica-defumada-rezende/,Aves,100,178.0,3.2,7.5,15.0,5.1,0.0,0.0,0.0,996.0
+Linguiça Churrasco Rezende - Seara,https://www.seara.com.br/produto/linguica-churrasco-rezende/,Aves,50,145.0,1.0,6.0,13.0,4.4,0.0,0.0,0.0,566.0
+Linguiça Defumada Reta Rezende - Seara,https://www.seara.com.br/produto/linguica-defumada-reta-rezende/,Aves,100,184.0,2.4,7.4,16.0,5.1,0.0,0.0,0.0,522.0
+Lasanha de Presunto e Queijo Rezende 600g - Seara,https://www.seara.com.br/produto/lasanha-de-presunto-e-queijo-rezende-600g/,Aves,300,446.0,57.0,14.0,18.0,5.7,1.6,3.5,0.0,663.0
+Peru Defumado Seara Gourmet - Seara,https://www.seara.com.br/produto/peru-defumado-seara-gourmet-aprox-2kg/,Aves,100,137.0,0.0,25.0,4.0,1.2,0.0,0.0,0.0,538.0
+Ancho Suíno ao Chimichurri Seara Gourmet - Seara,https://www.seara.com.br/produto/ancho-suino-ao-chimichurri-seara-gourmet/,Aves,100,154.0,0.0,16.0,10.0,3.0,0.0,0.0,0.0,664.0
+Costela Barbecue Seara Gourmet 1kg - Seara,https://www.seara.com.br/produto/costela-barbecue-seara-gourmet-1kg/,Aves,100,270.0,8.0,15.0,8.0,3.5,0.4,0.0,0.0,796.0
+Frango Defumado Seara Gourmet - Seara,https://www.seara.com.br/produto/frango-defumado-seara-gourmet-aprox-1kg/,Aves,100,0.0,0.0,20.0,11.0,3.1,0.0,0.0,0.0,767.0
+Margarina Doriana com Sal 250g - Seara,https://www.seara.com.br/produto/margarina-doriana-com-sal-250g/,Aves,100,720.0,0.0,0.0,80.0,23.0,0.6,0.0,0.0,550.0
+Margarina Doriana com Sal 500g - Seara,https://www.seara.com.br/produto/margarina-doriana-com-sal-500g/,Aves,100,720.0,0.0,0.0,80.0,23.0,0.6,0.0,0.0,550.0
+Pizza de Frango com Requeijão Lebon 400g - Seara,https://www.seara.com.br/produto/pizza-de-frango-com-requeijao-lebon-400g/,Aves,73,151.0,18.0,8.9,3.1,2.0,0.0,1.4,0.0,424.0
+Pizza de Lombo com Requeijão Lebon 400g - Seara,https://www.seara.com.br/produto/pizza-de-lombo-com-requeijao-lebon-400g/,Aves,73,470.0,12.0,5.5,4.9,1.4,0.4,1.6,0.0,297.0
+Pizza de Mussarela Lebon 400g - Seara,https://www.seara.com.br/produto/pizza-de-mussarela-lebon-400g/,Aves,73,166.0,21.0,8.2,5.4,2.2,0.0,1.2,0.0,416.0
+Pizza de Calabresa Lebon 400g - Seara,https://www.seara.com.br/produto/pizza-de-calabresa-lebon-400g/,Aves,73,0.0,20.0,8.6,9.1,3.6,0.0,0.0,0.0,516.0
+Lasanha de Frango Rezende 600g - Seara,https://www.seara.com.br/produto/lasanha-de-frango-rezende-600g/,Aves,300,416.0,53.0,15.0,16.0,5.5,2.2,2.1,0.0,922.0
+Lasanha à Bolonhesa Rezende 600g - Seara,https://www.seara.com.br/produto/lasanha-bolonhesa-rezende-600g/,Aves,300,411.0,53.0,16.0,15.0,5.2,1.6,3.3,0.0,903.0
+Comemorativos Seara: Celebre com Sabor e Qualidade - Seara,https://www.seara.com.br/produto/briscker-rezende/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bacon Tablete Rezende - Seara,https://www.seara.com.br/produto/bacon-tablete-rezende/,Aves,10,48.0,0.0,1.3,4.7,1.4,0.0,0.0,0.0,115.0
+Presunto Cozido Oval Rezende - Seara,https://www.seara.com.br/produto/presunto-cozido-oval-rezende/,Aves,100,86.0,1.4,15.0,2.3,0.8,0.0,0.0,1.1,1060.0
+Peito de Peru Defumado Rezende - Seara,https://www.seara.com.br/produto/peito-de-peru-defumado-rezende/,Aves,40,58.0,1.9,11.0,0.8,0.2,0.0,0.0,0.0,695.0
+Mortadela Rezende - Seara,https://www.seara.com.br/produto/mortadela-rezende/,Aves,40,122.0,1.8,5.0,11.0,3.6,0.0,0.0,0.0,598.0
+Delice de Peru Rezende - Seara,https://www.seara.com.br/produto/delice-de-peru-rezende/,Aves,40,58.0,2.0,5.5,3.1,0.9,0.0,0.0,0.0,444.0
+Bacon Manta Rezende - Seara,https://www.seara.com.br/produto/bacon-manta-rezende/,Aves,100,44.0,0.0,1.0,4.4,1.2,0.0,0.0,0.0,112.0
+Bacon Em Pedaços Rezende - Seara,https://www.seara.com.br/produto/bacon-em-pedacos-rezende/,Aves,10,37.0,0.0,1.5,3.4,1.0,0.0,0.0,0.0,130.0
+Apresuntado Rezende - Seara,https://www.seara.com.br/produto/apresuntado-rezende/,Aves,40,33.0,1.1,4.3,1.3,0.4,0.0,0.0,0.0,316.0
+Margarina Doriana com Sal 1Kg - Seara,https://www.seara.com.br/produto/margarina-doriana-1kg/,Aves,100,720.0,0.0,0.0,80.0,23.0,0.6,0.0,0.0,550.0
+Margarina Doriana sem Sal 250g - Seara,https://www.seara.com.br/produto/margarina-doriana-sem-sal-250g/,Aves,100,720.0,0.0,0.0,80.0,21.0,0.3,0.0,0.0,0.0
+Margarina Doriana sem Sal 500g - Seara,https://www.seara.com.br/produto/margarina-doriana-sem-sal-500g/,Aves,100,720.0,0.0,0.0,80.0,21.0,0.3,0.0,0.0,0.0
+Filezinho de Peito Sassami Bandeja Big Frango - Seara,https://www.seara.com.br/produto/filezinho-frango-rf-bandeja/,Aves,100,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Margarina Doriana sem Sal 1kg - Seara,https://www.seara.com.br/produto/margarina-cremosa-sem-sal-doriana-1kg/,Aves,100,720.0,0.0,0.0,80.0,21.0,0.3,0.0,0.0,0.0
+Margarina Doriana Light com Sal 500g - Seara,https://www.seara.com.br/produto/margarina-doriana-light-com-sal-500g/,Aves,100,720.0,0.0,0.0,80.0,12.0,0,0.0,0.0,550.0
+Tablete Culinário 80% Gordura Doriana 400g - Seara,https://www.seara.com.br/produto/tablete-culinario-80-gordura-doriana-400g/,Aves,100,720.0,0.0,0.0,80.0,34.0,0,0.0,0.0,440.0

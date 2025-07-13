@@ -1,0 +1,502 @@
+2025-07-13 17:10:35,365 - INFO - Iniciando extração de HTML da Seara
+2025-07-13 17:10:35,365 - INFO - URL alvo: https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/
+2025-07-13 17:10:35,366 - INFO - Iniciando extração da URL: https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/
+2025-07-13 17:10:35,619 - INFO - Requisição bem-sucedida. Status: 200
+2025-07-13 17:10:35,623 - INFO - HTML bruto salvo em: html/html_bruto_produto_frango_de_padaria_alho_na_manteiga.html
+2025-07-13 17:10:35,741 - INFO - === INICIANDO DEBUG DO HTML ===
+2025-07-13 17:10:35,742 - INFO - Título da página: 
+        Frango de Padaria Alho na Manteiga - Seara    
+2025-07-13 17:10:35,742 - INFO - URL: https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/
+2025-07-13 17:10:35,742 - INFO - Charset encontrado: UTF-8
+2025-07-13 17:10:35,747 - INFO - Total de tags <div>: 522
+2025-07-13 17:10:35,749 - INFO - Total de tags <span>: 176
+2025-07-13 17:10:35,751 - INFO - Total de tags <p>: 149
+2025-07-13 17:10:35,752 - INFO - Total de tags <img>: 196
+2025-07-13 17:10:35,754 - INFO - Total de tags <a>: 197
+2025-07-13 17:10:35,754 - INFO - --- EXTRATANDO INFORMAÇÕES DO PRODUTO ---
+2025-07-13 17:10:35,755 - INFO - Nome do produto: Frango de Padaria Alho na Manteiga
+2025-07-13 17:10:35,761 - INFO - Parágrafos encontrados: 149
+2025-07-13 17:10:35,762 - INFO -   Descrição 1: Atenção: Embalagem online pode diferir da disponível em lojas durante processo de atualização. A qua...
+2025-07-13 17:10:35,762 - INFO -   Descrição 2: O Frango de Padaria Seara leva o sabor de domingo para todos os dia da semana. Além de macio e sucul...
+2025-07-13 17:10:35,763 - INFO - Imagens encontradas: 196
+2025-07-13 17:10:35,763 - INFO -   Imagem 1: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20136%2057'%3E%3C/svg%3E, alt=Ícone de Lançamentos Seara
+2025-07-13 17:10:35,763 - INFO -   Imagem 2: src=https://www.seara.com.br/wp-content/uploads/2024/07/lancamentonew.png, alt=Ícone de Lançamentos Seara
+2025-07-13 17:10:35,764 - INFO -   Imagem 3: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20172%20172'%3E%3C/svg%3E, alt=Ícone de Salsichas Seara
+2025-07-13 17:10:35,764 - INFO -   Imagem 4: src=https://www.seara.com.br/wp-content/uploads/2024/01/f5f7d10a-7840-4150-8f7e-79be51248869-optimized.png, alt=Ícone de Salsichas Seara
+2025-07-13 17:10:35,764 - INFO -   Imagem 5: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20178'%3E%3C/svg%3E, alt=Ícone de Bacon Seara
+2025-07-13 17:10:35,764 - INFO - --- EXTRATANDO SCRIPTS E JSON ---
+2025-07-13 17:10:35,765 - INFO - Scripts encontrados: 45
+2025-07-13 17:10:35,765 - INFO -   JSON válido encontrado no script 1: <class 'dict'>
+2025-07-13 17:10:35,766 - INFO -     Chaves: ['@context', '@graph']
+2025-07-13 17:10:35,766 - INFO -   Script 1: type=application/ld+json, src=N/A
+2025-07-13 17:10:35,766 - INFO -   Script 2: type=text/javascript, src=N/A
+2025-07-13 17:10:35,766 - INFO -   Script 3: type=text/javascript, src=https://www.seara.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+2025-07-13 17:10:35,766 - INFO -   Script 4: type=text/javascript, src=N/A
+2025-07-13 17:10:35,766 - INFO -   Script 5: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ays-popup-box/public/js/ays-pb-public.js?ver=5.4.3
+2025-07-13 17:10:35,766 - INFO -   Script 6: type=text/javascript, src=N/A
+2025-07-13 17:10:35,766 - INFO -   Script 7: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/rezende-custom-posts/assets/js/rezende-form.js?ver=1.5-1752437305
+2025-07-13 17:10:35,766 - INFO -   Script 8: type=N/A, src=N/A
+2025-07-13 17:10:35,766 - INFO -   Script 9: type=text/javascript, src=N/A
+2025-07-13 17:10:35,767 - INFO -   Script 10: type=text/javascript, src=N/A
+2025-07-13 17:10:35,767 - INFO -   Script 11: type=N/A, src=N/A
+2025-07-13 17:10:35,767 - INFO -   Script 12: type=text/javascript, src=https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+2025-07-13 17:10:35,767 - INFO -   Script 13: type=text/javascript, src=N/A
+2025-07-13 17:10:35,767 - INFO -   Script 14: type=N/A, src=N/A
+2025-07-13 17:10:35,767 - INFO -   JSON válido encontrado no script 15: <class 'dict'>
+2025-07-13 17:10:35,767 - INFO -     Chaves: ['@context', '@type', 'name', 'image', 'description', 'brand', 'offers', 'nutrition']
+2025-07-13 17:10:35,767 - INFO -   Script 15: type=application/ld+json, src=N/A
+2025-07-13 17:10:35,767 - INFO -   Script 16: type=text/javascript, src=N/A
+2025-07-13 17:10:35,767 - INFO -   Script 17: type=N/A, src=N/A
+2025-07-13 17:10:35,768 - INFO -   Script 18: type=N/A, src=N/A
+2025-07-13 17:10:35,768 - INFO -   Script 19: type=text/javascript, src=N/A
+2025-07-13 17:10:35,768 - INFO -   Script 20: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/utils.min.js?ver=22.0.5
+2025-07-13 17:10:35,768 - INFO -   Script 21: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/intlTelInput.min.js?ver=22.0.5
+2025-07-13 17:10:35,768 - INFO -   Script 22: type=text/javascript, src=N/A
+2025-07-13 17:10:35,768 - INFO -   Script 23: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form.js?ver=1752236002
+2025-07-13 17:10:35,768 - INFO -   Script 24: type=text/javascript, src=https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js?ver=1.14.16
+2025-07-13 17:10:35,768 - INFO -   Script 25: type=text/javascript, src=N/A
+2025-07-13 17:10:35,768 - INFO -   Script 26: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-phone.js?ver=1.2.0
+2025-07-13 17:10:35,768 - INFO -   Script 27: type=text/javascript, src=N/A
+2025-07-13 17:10:35,768 - INFO -   Script 28: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form-send.js?ver=1752236002
+2025-07-13 17:10:35,769 - INFO -   Script 29: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/header.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 30: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.mask.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 31: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 32: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.plugins.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 33: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.validate.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 34: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/tracking.min.js?v=7699f8c668fb1c146750705b649fddf6
+2025-07-13 17:10:35,769 - INFO -   Script 35: type=text/javascript, src=N/A
+2025-07-13 17:10:35,769 - INFO -   Script 36: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/scripts.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 37: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/slick.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 38: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar.min.js
+2025-07-13 17:10:35,769 - INFO -   Script 39: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.modal.min.js
+2025-07-13 17:10:35,770 - INFO -   Script 40: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.sticky.min.js
+2025-07-13 17:10:35,770 - INFO -   Script 41: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/product.min.js?ver=20250713
+2025-07-13 17:10:35,770 - INFO -   Script 42: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/similar-products.min.js
+2025-07-13 17:10:35,770 - INFO -   Script 43: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar-cards.min.js
+2025-07-13 17:10:35,770 - INFO -   Script 44: type=N/A, src=N/A
+2025-07-13 17:10:35,770 - INFO -   Script 45: type=N/A, src=https://www.seara.com.br/wp-content/plugins/rocket-lazy-load/assets/js/16.1/lazyload.min.js
+2025-07-13 17:10:35,770 - INFO - === FIM DO DEBUG DO HTML ===
+2025-07-13 17:10:35,770 - INFO - Extração concluída com sucesso!
+2025-07-13 17:10:35,909 - INFO - Informações de debug salvas em: html/debug_info.json
+2025-07-13 17:36:06,560 - INFO - Iniciando extração de HTML da Seara
+2025-07-13 17:36:06,560 - INFO - Total de URLs para processar: 4
+2025-07-13 17:36:06,560 - INFO - 
+============================================================
+2025-07-13 17:36:06,560 - INFO - PROCESSANDO URL 1/4: https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/
+2025-07-13 17:36:06,560 - INFO - ============================================================
+2025-07-13 17:36:06,561 - INFO - Iniciando extração da URL: https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/
+2025-07-13 17:36:06,943 - INFO - Requisição bem-sucedida. Status: 200
+2025-07-13 17:36:06,951 - INFO - HTML bruto salvo em: html/html_bruto_produto_frango_de_padaria_alho_na_manteiga.html
+2025-07-13 17:36:07,116 - INFO - === INICIANDO DEBUG DO HTML ===
+2025-07-13 17:36:07,116 - INFO - Título da página: 
+        Frango de Padaria Alho na Manteiga - Seara    
+2025-07-13 17:36:07,116 - INFO - URL: https://www.seara.com.br/produto/frango-de-padaria-alho-na-manteiga/
+2025-07-13 17:36:07,117 - INFO - Charset encontrado: UTF-8
+2025-07-13 17:36:07,126 - INFO - Total de tags <div>: 522
+2025-07-13 17:36:07,130 - INFO - Total de tags <span>: 176
+2025-07-13 17:36:07,132 - INFO - Total de tags <p>: 149
+2025-07-13 17:36:07,134 - INFO - Total de tags <img>: 196
+2025-07-13 17:36:07,135 - INFO - Total de tags <a>: 197
+2025-07-13 17:36:07,135 - INFO - --- EXTRATANDO INFORMAÇÕES DO PRODUTO ---
+2025-07-13 17:36:07,136 - INFO - Nome do produto: Frango de Padaria Alho na Manteiga
+2025-07-13 17:36:07,149 - INFO - Parágrafos encontrados: 149
+2025-07-13 17:36:07,149 - INFO -   Descrição 1: Atenção: Embalagem online pode diferir da disponível em lojas durante processo de atualização. A qua...
+2025-07-13 17:36:07,149 - INFO -   Descrição 2: O Frango de Padaria Seara leva o sabor de domingo para todos os dia da semana. Além de macio e sucul...
+2025-07-13 17:36:07,151 - INFO - Imagens encontradas: 196
+2025-07-13 17:36:07,151 - INFO -   Imagem 1: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20136%2057'%3E%3C/svg%3E, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:07,151 - INFO -   Imagem 2: src=https://www.seara.com.br/wp-content/uploads/2024/07/lancamentonew.png, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:07,151 - INFO -   Imagem 3: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20172%20172'%3E%3C/svg%3E, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:07,151 - INFO -   Imagem 4: src=https://www.seara.com.br/wp-content/uploads/2024/01/f5f7d10a-7840-4150-8f7e-79be51248869-optimized.png, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:07,151 - INFO -   Imagem 5: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20178'%3E%3C/svg%3E, alt=Ícone de Bacon Seara
+2025-07-13 17:36:07,151 - INFO - --- EXTRATANDO SCRIPTS E JSON ---
+2025-07-13 17:36:07,153 - INFO - Scripts encontrados: 45
+2025-07-13 17:36:07,153 - INFO -   JSON válido encontrado no script 1: <class 'dict'>
+2025-07-13 17:36:07,153 - INFO -     Chaves: ['@context', '@graph']
+2025-07-13 17:36:07,153 - INFO -   Script 1: type=application/ld+json, src=N/A
+2025-07-13 17:36:07,153 - INFO -   Script 2: type=text/javascript, src=N/A
+2025-07-13 17:36:07,153 - INFO -   Script 3: type=text/javascript, src=https://www.seara.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+2025-07-13 17:36:07,153 - INFO -   Script 4: type=text/javascript, src=N/A
+2025-07-13 17:36:07,154 - INFO -   Script 5: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ays-popup-box/public/js/ays-pb-public.js?ver=5.4.3
+2025-07-13 17:36:07,154 - INFO -   Script 6: type=text/javascript, src=N/A
+2025-07-13 17:36:07,154 - INFO -   Script 7: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/rezende-custom-posts/assets/js/rezende-form.js?ver=1.5-1752437305
+2025-07-13 17:36:07,154 - INFO -   Script 8: type=N/A, src=N/A
+2025-07-13 17:36:07,154 - INFO -   Script 9: type=text/javascript, src=N/A
+2025-07-13 17:36:07,154 - INFO -   Script 10: type=text/javascript, src=N/A
+2025-07-13 17:36:07,154 - INFO -   Script 11: type=N/A, src=N/A
+2025-07-13 17:36:07,155 - INFO -   Script 12: type=text/javascript, src=https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+2025-07-13 17:36:07,155 - INFO -   Script 13: type=text/javascript, src=N/A
+2025-07-13 17:36:07,156 - INFO -   Script 14: type=N/A, src=N/A
+2025-07-13 17:36:07,157 - INFO -   JSON válido encontrado no script 15: <class 'dict'>
+2025-07-13 17:36:07,157 - INFO -     Chaves: ['@context', '@type', 'name', 'image', 'description', 'brand', 'offers', 'nutrition']
+2025-07-13 17:36:07,158 - INFO -   Script 15: type=application/ld+json, src=N/A
+2025-07-13 17:36:07,158 - INFO -   Script 16: type=text/javascript, src=N/A
+2025-07-13 17:36:07,158 - INFO -   Script 17: type=N/A, src=N/A
+2025-07-13 17:36:07,159 - INFO -   Script 18: type=N/A, src=N/A
+2025-07-13 17:36:07,159 - INFO -   Script 19: type=text/javascript, src=N/A
+2025-07-13 17:36:07,160 - INFO -   Script 20: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/utils.min.js?ver=22.0.5
+2025-07-13 17:36:07,160 - INFO -   Script 21: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/intlTelInput.min.js?ver=22.0.5
+2025-07-13 17:36:07,161 - INFO -   Script 22: type=text/javascript, src=N/A
+2025-07-13 17:36:07,162 - INFO -   Script 23: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form.js?ver=1752236002
+2025-07-13 17:36:07,162 - INFO -   Script 24: type=text/javascript, src=https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js?ver=1.14.16
+2025-07-13 17:36:07,162 - INFO -   Script 25: type=text/javascript, src=N/A
+2025-07-13 17:36:07,162 - INFO -   Script 26: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-phone.js?ver=1.2.0
+2025-07-13 17:36:07,162 - INFO -   Script 27: type=text/javascript, src=N/A
+2025-07-13 17:36:07,162 - INFO -   Script 28: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form-send.js?ver=1752236002
+2025-07-13 17:36:07,162 - INFO -   Script 29: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/header.min.js
+2025-07-13 17:36:07,163 - INFO -   Script 30: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.mask.min.js
+2025-07-13 17:36:07,163 - INFO -   Script 31: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.min.js
+2025-07-13 17:36:07,163 - INFO -   Script 32: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.plugins.min.js
+2025-07-13 17:36:07,163 - INFO -   Script 33: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.validate.min.js
+2025-07-13 17:36:07,163 - INFO -   Script 34: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/tracking.min.js?v=7699f8c668fb1c146750705b649fddf6
+2025-07-13 17:36:07,163 - INFO -   Script 35: type=text/javascript, src=N/A
+2025-07-13 17:36:07,163 - INFO -   Script 36: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/scripts.min.js
+2025-07-13 17:36:07,163 - INFO -   Script 37: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/slick.min.js
+2025-07-13 17:36:07,163 - INFO -   Script 38: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar.min.js
+2025-07-13 17:36:07,164 - INFO -   Script 39: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.modal.min.js
+2025-07-13 17:36:07,164 - INFO -   Script 40: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.sticky.min.js
+2025-07-13 17:36:07,164 - INFO -   Script 41: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/product.min.js?ver=20250713
+2025-07-13 17:36:07,164 - INFO -   Script 42: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/similar-products.min.js
+2025-07-13 17:36:07,164 - INFO -   Script 43: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar-cards.min.js
+2025-07-13 17:36:07,164 - INFO -   Script 44: type=N/A, src=N/A
+2025-07-13 17:36:07,164 - INFO -   Script 45: type=N/A, src=https://www.seara.com.br/wp-content/plugins/rocket-lazy-load/assets/js/16.1/lazyload.min.js
+2025-07-13 17:36:07,164 - INFO - === ANÁLISE ESPECÍFICA DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:07,177 - INFO - ✅ Encontrada estrutura: ID específico
+2025-07-13 17:36:07,178 - INFO -    Seletor: div#informacoes-nutricionais-1
+2025-07-13 17:36:07,178 - INFO -    Quantidade: 1
+2025-07-13 17:36:07,180 - INFO -    Linhas da tabela encontradas: 9
+2025-07-13 17:36:07,180 - INFO -      1. Valor Energético (kcal): 124
+2025-07-13 17:36:07,181 - INFO -      2. Carboidratos (g): 0
+2025-07-13 17:36:07,182 - INFO -      3. Açúcares totais (g): 0
+2025-07-13 17:36:07,182 - INFO -      4. Proteínas (g): 16
+2025-07-13 17:36:07,182 - INFO -      5. Gorduras Totais (g): 6.5
+2025-07-13 17:36:07,183 - INFO -    Outras estruturas de tabela: 10
+2025-07-13 17:36:07,198 - INFO - ✅ Textos nutricionais encontrados: 26
+2025-07-13 17:36:07,198 - INFO -    1. tabela nutricional...
+2025-07-13 17:36:07,199 - INFO -    2. TABELA NUTRICIONAL...
+2025-07-13 17:36:07,199 - INFO -    3. Valor Energético...
+2025-07-13 17:36:07,212 - INFO - ✅ Valores nutricionais encontrados: 37
+2025-07-13 17:36:07,213 - INFO -    1. VALOR 100G
+2025-07-13 17:36:07,214 - INFO -    2. vl 100g
+2025-07-13 17:36:07,215 - INFO -    3. 100g
+2025-07-13 17:36:07,215 - INFO -    4. 125/525kcal
+2025-07-13 17:36:07,215 - INFO -    5. vl 100g
+2025-07-13 17:36:07,215 - INFO - === FIM DA ANÁLISE DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:07,216 - INFO - === FIM DO DEBUG DO HTML ===
+2025-07-13 17:36:07,216 - INFO - Extração concluída com sucesso!
+2025-07-13 17:36:07,399 - INFO - Informações de debug salvas em: html/debug_info.json
+2025-07-13 17:36:09,400 - INFO - 
+============================================================
+2025-07-13 17:36:09,400 - INFO - PROCESSANDO URL 2/4: https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/
+2025-07-13 17:36:09,400 - INFO - ============================================================
+2025-07-13 17:36:09,400 - INFO - Iniciando extração da URL: https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/
+2025-07-13 17:36:09,445 - INFO - Requisição bem-sucedida. Status: 200
+2025-07-13 17:36:09,448 - INFO - HTML bruto salvo em: html/html_bruto_produto_texas_burger_misto_cheddar_112g.html
+2025-07-13 17:36:09,537 - INFO - === INICIANDO DEBUG DO HTML ===
+2025-07-13 17:36:09,538 - INFO - Título da página: 
+        Texas Burger Misto Cheddar 112g - Seara    
+2025-07-13 17:36:09,538 - INFO - URL: https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/
+2025-07-13 17:36:09,538 - INFO - Charset encontrado: UTF-8
+2025-07-13 17:36:09,542 - INFO - Total de tags <div>: 396
+2025-07-13 17:36:09,544 - INFO - Total de tags <span>: 137
+2025-07-13 17:36:09,545 - INFO - Total de tags <p>: 140
+2025-07-13 17:36:09,546 - INFO - Total de tags <img>: 156
+2025-07-13 17:36:09,547 - INFO - Total de tags <a>: 175
+2025-07-13 17:36:09,547 - INFO - --- EXTRATANDO INFORMAÇÕES DO PRODUTO ---
+2025-07-13 17:36:09,548 - INFO - Nome do produto: Texas Burger Misto Cheddar 112g
+2025-07-13 17:36:09,552 - INFO - Parágrafos encontrados: 140
+2025-07-13 17:36:09,552 - INFO -   Descrição 1: Atenção: Embalagem online pode diferir da disponível em lojas durante processo de atualização. A qua...
+2025-07-13 17:36:09,552 - INFO -   Descrição 3: Carne de frango, bovina e gordura suína moídas, adicionada de água e ingredientes, misturada, moída,...
+2025-07-13 17:36:09,553 - INFO - Imagens encontradas: 156
+2025-07-13 17:36:09,553 - INFO -   Imagem 1: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20136%2057'%3E%3C/svg%3E, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:09,553 - INFO -   Imagem 2: src=https://www.seara.com.br/wp-content/uploads/2024/07/lancamentonew.png, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:09,553 - INFO -   Imagem 3: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20172%20172'%3E%3C/svg%3E, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:09,553 - INFO -   Imagem 4: src=https://www.seara.com.br/wp-content/uploads/2024/01/f5f7d10a-7840-4150-8f7e-79be51248869-optimized.png, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:09,554 - INFO -   Imagem 5: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20178'%3E%3C/svg%3E, alt=Ícone de Bacon Seara
+2025-07-13 17:36:09,554 - INFO - --- EXTRATANDO SCRIPTS E JSON ---
+2025-07-13 17:36:09,556 - INFO - Scripts encontrados: 45
+2025-07-13 17:36:09,556 - INFO -   JSON válido encontrado no script 1: <class 'dict'>
+2025-07-13 17:36:09,556 - INFO -     Chaves: ['@context', '@graph']
+2025-07-13 17:36:09,556 - INFO -   Script 1: type=application/ld+json, src=N/A
+2025-07-13 17:36:09,556 - INFO -   Script 2: type=text/javascript, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 3: type=text/javascript, src=https://www.seara.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+2025-07-13 17:36:09,557 - INFO -   Script 4: type=text/javascript, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 5: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ays-popup-box/public/js/ays-pb-public.js?ver=5.4.3
+2025-07-13 17:36:09,557 - INFO -   Script 6: type=text/javascript, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 7: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/rezende-custom-posts/assets/js/rezende-form.js?ver=1.5-1752438476
+2025-07-13 17:36:09,557 - INFO -   Script 8: type=N/A, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 9: type=text/javascript, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 10: type=text/javascript, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 11: type=N/A, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 12: type=text/javascript, src=https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+2025-07-13 17:36:09,557 - INFO -   Script 13: type=text/javascript, src=N/A
+2025-07-13 17:36:09,557 - INFO -   Script 14: type=N/A, src=N/A
+2025-07-13 17:36:09,557 - INFO -   JSON válido encontrado no script 15: <class 'dict'>
+2025-07-13 17:36:09,558 - INFO -     Chaves: ['@context', '@type', 'name', 'image', 'description', 'brand', 'offers', 'nutrition']
+2025-07-13 17:36:09,558 - INFO -   Script 15: type=application/ld+json, src=N/A
+2025-07-13 17:36:09,558 - INFO -   Script 16: type=text/javascript, src=N/A
+2025-07-13 17:36:09,558 - INFO -   Script 17: type=N/A, src=N/A
+2025-07-13 17:36:09,558 - INFO -   Script 18: type=N/A, src=N/A
+2025-07-13 17:36:09,558 - INFO -   Script 19: type=text/javascript, src=N/A
+2025-07-13 17:36:09,558 - INFO -   Script 20: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/utils.min.js?ver=22.0.5
+2025-07-13 17:36:09,558 - INFO -   Script 21: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/intlTelInput.min.js?ver=22.0.5
+2025-07-13 17:36:09,558 - INFO -   Script 22: type=text/javascript, src=N/A
+2025-07-13 17:36:09,558 - INFO -   Script 23: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form.js?ver=1752236002
+2025-07-13 17:36:09,558 - INFO -   Script 24: type=text/javascript, src=https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js?ver=1.14.16
+2025-07-13 17:36:09,558 - INFO -   Script 25: type=text/javascript, src=N/A
+2025-07-13 17:36:09,558 - INFO -   Script 26: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-phone.js?ver=1.2.0
+2025-07-13 17:36:09,559 - INFO -   Script 27: type=text/javascript, src=N/A
+2025-07-13 17:36:09,559 - INFO -   Script 28: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form-send.js?ver=1752236002
+2025-07-13 17:36:09,559 - INFO -   Script 29: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/header.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 30: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.mask.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 31: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 32: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.plugins.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 33: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.validate.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 34: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/tracking.min.js?v=7699f8c668fb1c146750705b649fddf6
+2025-07-13 17:36:09,559 - INFO -   Script 35: type=text/javascript, src=N/A
+2025-07-13 17:36:09,559 - INFO -   Script 36: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/scripts.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 37: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/slick.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 38: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 39: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.modal.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 40: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.sticky.min.js
+2025-07-13 17:36:09,559 - INFO -   Script 41: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/product.min.js?ver=20250713
+2025-07-13 17:36:09,560 - INFO -   Script 42: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/similar-products.min.js
+2025-07-13 17:36:09,560 - INFO -   Script 43: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar-cards.min.js
+2025-07-13 17:36:09,560 - INFO -   Script 44: type=N/A, src=N/A
+2025-07-13 17:36:09,560 - INFO -   Script 45: type=N/A, src=https://www.seara.com.br/wp-content/plugins/rocket-lazy-load/assets/js/16.1/lazyload.min.js
+2025-07-13 17:36:09,560 - INFO - === ANÁLISE ESPECÍFICA DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:09,565 - INFO - ✅ Encontrada estrutura: ID específico
+2025-07-13 17:36:09,565 - INFO -    Seletor: div#informacoes-nutricionais-1
+2025-07-13 17:36:09,565 - INFO -    Quantidade: 1
+2025-07-13 17:36:09,566 - INFO -    Linhas da tabela encontradas: 10
+2025-07-13 17:36:09,566 - INFO -      1. Valor energético (kcal): 202
+2025-07-13 17:36:09,566 - INFO -      2. Carboidratos (g): 1.7
+2025-07-13 17:36:09,566 - INFO -      3. Açúcares totais (g): 1.2
+2025-07-13 17:36:09,566 - INFO -      4. Açúcares adicionados (g): 0
+2025-07-13 17:36:09,566 - INFO -      5. Proteínas (g): 15
+2025-07-13 17:36:09,567 - INFO -    Outras estruturas de tabela: 11
+2025-07-13 17:36:09,576 - INFO - ✅ Textos nutricionais encontrados: 28
+2025-07-13 17:36:09,576 - INFO -    1. tabela nutricional...
+2025-07-13 17:36:09,576 - INFO -    2. TABELA NUTRICIONAL...
+2025-07-13 17:36:09,576 - INFO -    3. Valor Energético...
+2025-07-13 17:36:09,581 - INFO - ✅ Valores nutricionais encontrados: 52
+2025-07-13 17:36:09,581 - INFO -    1. {"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/","url":"https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/","name":"Texas Burger Misto Cheddar 112g - Seara","isPartOf":{"@id":"https://www.seara.com.br/#website"},"datePublished":"2025-03-05T22:19:38+00:00","dateModified":"2025-03-05T22:21:54+00:00","breadcrumb":{"@id":"https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/#breadcrumb"},"inLanguage":"pt-BR","potentialAction":[{"@type":"ReadAction","target":["https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/"]}]},{"@type":"BreadcrumbList","@id":"https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seara.com.br/"},{"@type":"ListItem","position":2,"name":"Texas Burger Misto Cheddar 112g"}]},{"@type":"WebSite","@id":"https://www.seara.com.br/#website","url":"https://www.seara.com.br/","name":"Seara","description":"","publisher":{"@id":"https://www.seara.com.br/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.seara.com.br/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"pt-BR"},{"@type":"Organization","@id":"https://www.seara.com.br/#organization","name":"Seara","url":"https://www.seara.com.br/","logo":{"@type":"ImageObject","inLanguage":"pt-BR","@id":"https://www.seara.com.br/#/schema/logo/image/","url":"https://www.seara.com.br/wp-content/uploads/2022/02/seara-new-logo.png","contentUrl":"https://www.seara.com.br/wp-content/uploads/2022/02/seara-new-logo.png","width":312,"height":210,"caption":"Seara"},"image":{"@id":"https://www.seara.com.br/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/SearaBrasil/","https://www.instagram.com/searabrasil/","https://www.youtube.com/@SearaBrasil","https://www.linkedin.com/company/-seara/"]}]}
+2025-07-13 17:36:09,581 - INFO -    2. /* <![CDATA[ */
+console.log("🚀 Rezende JS carregado pelo plugin em: https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/");
+/* ]]> */
+2025-07-13 17:36:09,581 - INFO -    3. Página atual: https://www.seara.com.br/produto/texas-burger-misto-cheddar-112g/
+2025-07-13 17:36:09,581 - INFO -    4. Texas Burger Misto Cheddar 112g - Seara
+2025-07-13 17:36:09,581 - INFO -    5. Texas Burger Misto Cheddar 112g
+2025-07-13 17:36:09,581 - INFO - === FIM DA ANÁLISE DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:09,582 - INFO - === FIM DO DEBUG DO HTML ===
+2025-07-13 17:36:09,582 - INFO - Extração concluída com sucesso!
+2025-07-13 17:36:09,673 - INFO - Informações de debug salvas em: html/debug_info.json
+2025-07-13 17:36:11,673 - INFO - 
+============================================================
+2025-07-13 17:36:11,673 - INFO - PROCESSANDO URL 3/4: https://www.seara.com.br/produto/bacon-suino-seara/
+2025-07-13 17:36:11,673 - INFO - ============================================================
+2025-07-13 17:36:11,673 - INFO - Iniciando extração da URL: https://www.seara.com.br/produto/bacon-suino-seara/
+2025-07-13 17:36:11,714 - INFO - Requisição bem-sucedida. Status: 200
+2025-07-13 17:36:11,718 - INFO - HTML bruto salvo em: html/html_bruto_produto_bacon_suino_seara.html
+2025-07-13 17:36:11,834 - INFO - === INICIANDO DEBUG DO HTML ===
+2025-07-13 17:36:11,834 - INFO - Título da página: 
+        Bacon Suíno Defumado Seara - Seara    
+2025-07-13 17:36:11,834 - INFO - URL: https://www.seara.com.br/produto/bacon-suino-seara/
+2025-07-13 17:36:11,835 - INFO - Charset encontrado: UTF-8
+2025-07-13 17:36:11,841 - INFO - Total de tags <div>: 512
+2025-07-13 17:36:11,843 - INFO - Total de tags <span>: 173
+2025-07-13 17:36:11,844 - INFO - Total de tags <p>: 151
+2025-07-13 17:36:11,846 - INFO - Total de tags <img>: 188
+2025-07-13 17:36:11,847 - INFO - Total de tags <a>: 192
+2025-07-13 17:36:11,847 - INFO - --- EXTRATANDO INFORMAÇÕES DO PRODUTO ---
+2025-07-13 17:36:11,848 - INFO - Nome do produto: Bacon Suíno Defumado Seara
+2025-07-13 17:36:11,855 - INFO - Parágrafos encontrados: 151
+2025-07-13 17:36:11,855 - INFO -   Descrição 1: Atenção: Embalagem online pode diferir da disponível em lojas durante processo de atualização. A qua...
+2025-07-13 17:36:11,855 - INFO -   Descrição 2: Bacon Seara é saboroso, tem um aroma marcante, além de suculento. Ideal para as mais diversas receit...
+2025-07-13 17:36:11,856 - INFO - Imagens encontradas: 188
+2025-07-13 17:36:11,857 - INFO -   Imagem 1: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20136%2057'%3E%3C/svg%3E, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:11,857 - INFO -   Imagem 2: src=https://www.seara.com.br/wp-content/uploads/2024/07/lancamentonew.png, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:11,857 - INFO -   Imagem 3: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20172%20172'%3E%3C/svg%3E, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:11,857 - INFO -   Imagem 4: src=https://www.seara.com.br/wp-content/uploads/2024/01/f5f7d10a-7840-4150-8f7e-79be51248869-optimized.png, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:11,857 - INFO -   Imagem 5: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20178'%3E%3C/svg%3E, alt=Ícone de Bacon Seara
+2025-07-13 17:36:11,857 - INFO - --- EXTRATANDO SCRIPTS E JSON ---
+2025-07-13 17:36:11,858 - INFO - Scripts encontrados: 45
+2025-07-13 17:36:11,858 - INFO -   JSON válido encontrado no script 1: <class 'dict'>
+2025-07-13 17:36:11,858 - INFO -     Chaves: ['@context', '@graph']
+2025-07-13 17:36:11,858 - INFO -   Script 1: type=application/ld+json, src=N/A
+2025-07-13 17:36:11,858 - INFO -   Script 2: type=text/javascript, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 3: type=text/javascript, src=https://www.seara.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+2025-07-13 17:36:11,859 - INFO -   Script 4: type=text/javascript, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 5: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ays-popup-box/public/js/ays-pb-public.js?ver=5.4.3
+2025-07-13 17:36:11,859 - INFO -   Script 6: type=text/javascript, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 7: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/rezende-custom-posts/assets/js/rezende-form.js?ver=1.5-1752438480
+2025-07-13 17:36:11,859 - INFO -   Script 8: type=N/A, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 9: type=text/javascript, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 10: type=text/javascript, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 11: type=N/A, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 12: type=text/javascript, src=https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+2025-07-13 17:36:11,859 - INFO -   Script 13: type=text/javascript, src=N/A
+2025-07-13 17:36:11,859 - INFO -   Script 14: type=N/A, src=N/A
+2025-07-13 17:36:11,859 - INFO -   JSON válido encontrado no script 15: <class 'dict'>
+2025-07-13 17:36:11,859 - INFO -     Chaves: ['@context', '@type', 'name', 'image', 'description', 'brand', 'offers', 'nutrition']
+2025-07-13 17:36:11,859 - INFO -   Script 15: type=application/ld+json, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 16: type=text/javascript, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 17: type=N/A, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 18: type=N/A, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 19: type=text/javascript, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 20: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/utils.min.js?ver=22.0.5
+2025-07-13 17:36:11,860 - INFO -   Script 21: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/intlTelInput.min.js?ver=22.0.5
+2025-07-13 17:36:11,860 - INFO -   Script 22: type=text/javascript, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 23: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form.js?ver=1752236002
+2025-07-13 17:36:11,860 - INFO -   Script 24: type=text/javascript, src=https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js?ver=1.14.16
+2025-07-13 17:36:11,860 - INFO -   Script 25: type=text/javascript, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 26: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-phone.js?ver=1.2.0
+2025-07-13 17:36:11,860 - INFO -   Script 27: type=text/javascript, src=N/A
+2025-07-13 17:36:11,860 - INFO -   Script 28: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form-send.js?ver=1752236002
+2025-07-13 17:36:11,860 - INFO -   Script 29: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/header.min.js
+2025-07-13 17:36:11,860 - INFO -   Script 30: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.mask.min.js
+2025-07-13 17:36:11,860 - INFO -   Script 31: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 32: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.plugins.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 33: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.validate.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 34: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/tracking.min.js?v=7699f8c668fb1c146750705b649fddf6
+2025-07-13 17:36:11,861 - INFO -   Script 35: type=text/javascript, src=N/A
+2025-07-13 17:36:11,861 - INFO -   Script 36: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/scripts.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 37: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/slick.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 38: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 39: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.modal.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 40: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.sticky.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 41: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/product.min.js?ver=20250713
+2025-07-13 17:36:11,861 - INFO -   Script 42: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/similar-products.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 43: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar-cards.min.js
+2025-07-13 17:36:11,861 - INFO -   Script 44: type=N/A, src=N/A
+2025-07-13 17:36:11,861 - INFO -   Script 45: type=N/A, src=https://www.seara.com.br/wp-content/plugins/rocket-lazy-load/assets/js/16.1/lazyload.min.js
+2025-07-13 17:36:11,861 - INFO - === ANÁLISE ESPECÍFICA DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:11,868 - INFO - ✅ Encontrada estrutura: ID específico
+2025-07-13 17:36:11,868 - INFO -    Seletor: div#informacoes-nutricionais-1
+2025-07-13 17:36:11,868 - INFO -    Quantidade: 1
+2025-07-13 17:36:11,869 - INFO -    Linhas da tabela encontradas: 10
+2025-07-13 17:36:11,869 - INFO -      1. Valor energético (kcal): 366
+2025-07-13 17:36:11,870 - INFO -      2. Carboidratos (g): 0
+2025-07-13 17:36:11,870 - INFO -      3. Açúcares totais (g): 0
+2025-07-13 17:36:11,870 - INFO -      4. Açúcares adicionados (g): 0
+2025-07-13 17:36:11,870 - INFO -      5. Proteínas (g): 15
+2025-07-13 17:36:11,871 - INFO -    Outras estruturas de tabela: 11
+2025-07-13 17:36:11,879 - INFO - ✅ Textos nutricionais encontrados: 28
+2025-07-13 17:36:11,879 - INFO -    1. tabela nutricional...
+2025-07-13 17:36:11,879 - INFO -    2. TABELA NUTRICIONAL...
+2025-07-13 17:36:11,879 - INFO -    3. Valor Energético...
+2025-07-13 17:36:11,886 - INFO - ✅ Valores nutricionais encontrados: 41
+2025-07-13 17:36:11,886 - INFO -    1. VALOR 100G
+2025-07-13 17:36:11,886 - INFO -    2. vl 100g
+2025-07-13 17:36:11,886 - INFO -    3. 100g
+2025-07-13 17:36:11,886 - INFO -    4. 125/525kcal
+2025-07-13 17:36:11,887 - INFO -    5. vl 100g
+2025-07-13 17:36:11,887 - INFO - === FIM DA ANÁLISE DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:11,887 - INFO - === FIM DO DEBUG DO HTML ===
+2025-07-13 17:36:11,887 - INFO - Extração concluída com sucesso!
+2025-07-13 17:36:12,006 - INFO - Informações de debug salvas em: html/debug_info.json
+2025-07-13 17:36:14,006 - INFO - 
+============================================================
+2025-07-13 17:36:14,006 - INFO - PROCESSANDO URL 4/4: https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/
+2025-07-13 17:36:14,006 - INFO - ============================================================
+2025-07-13 17:36:14,007 - INFO - Iniciando extração da URL: https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/
+2025-07-13 17:36:14,080 - INFO - Requisição bem-sucedida. Status: 200
+2025-07-13 17:36:14,087 - INFO - HTML bruto salvo em: html/html_bruto_produto_file_de_tilapia_empanada_iqf_seara_400g.html
+2025-07-13 17:36:14,209 - INFO - === INICIANDO DEBUG DO HTML ===
+2025-07-13 17:36:14,210 - INFO - Título da página: 
+        Filé de Tilápia Empanado Seara Pescados - Seara    
+2025-07-13 17:36:14,210 - INFO - URL: https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/
+2025-07-13 17:36:14,210 - INFO - Charset encontrado: UTF-8
+2025-07-13 17:36:14,217 - INFO - Total de tags <div>: 528
+2025-07-13 17:36:14,219 - INFO - Total de tags <span>: 173
+2025-07-13 17:36:14,220 - INFO - Total de tags <p>: 153
+2025-07-13 17:36:14,221 - INFO - Total de tags <img>: 192
+2025-07-13 17:36:14,222 - INFO - Total de tags <a>: 196
+2025-07-13 17:36:14,223 - INFO - --- EXTRATANDO INFORMAÇÕES DO PRODUTO ---
+2025-07-13 17:36:14,224 - INFO - Nome do produto: Filé de Tilápia Empanada Seara 400g
+2025-07-13 17:36:14,228 - INFO - Parágrafos encontrados: 153
+2025-07-13 17:36:14,229 - INFO -   Descrição 1: Atenção: Embalagem online pode diferir da disponível em lojas durante processo de atualização. A qua...
+2025-07-13 17:36:14,229 - INFO -   Descrição 2: Parte da nova linha de Pescados Empanados Seara, o filé de tilápia empanado é uma opção prática e de...
+2025-07-13 17:36:14,230 - INFO - Imagens encontradas: 192
+2025-07-13 17:36:14,230 - INFO -   Imagem 1: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20136%2057'%3E%3C/svg%3E, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:14,230 - INFO -   Imagem 2: src=https://www.seara.com.br/wp-content/uploads/2024/07/lancamentonew.png, alt=Ícone de Lançamentos Seara
+2025-07-13 17:36:14,230 - INFO -   Imagem 3: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20172%20172'%3E%3C/svg%3E, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:14,230 - INFO -   Imagem 4: src=https://www.seara.com.br/wp-content/uploads/2024/01/f5f7d10a-7840-4150-8f7e-79be51248869-optimized.png, alt=Ícone de Salsichas Seara
+2025-07-13 17:36:14,230 - INFO -   Imagem 5: src=data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20178'%3E%3C/svg%3E, alt=Ícone de Bacon Seara
+2025-07-13 17:36:14,230 - INFO - --- EXTRATANDO SCRIPTS E JSON ---
+2025-07-13 17:36:14,232 - INFO - Scripts encontrados: 45
+2025-07-13 17:36:14,232 - INFO -   JSON válido encontrado no script 1: <class 'dict'>
+2025-07-13 17:36:14,232 - INFO -     Chaves: ['@context', '@graph']
+2025-07-13 17:36:14,232 - INFO -   Script 1: type=application/ld+json, src=N/A
+2025-07-13 17:36:14,232 - INFO -   Script 2: type=text/javascript, src=N/A
+2025-07-13 17:36:14,232 - INFO -   Script 3: type=text/javascript, src=https://www.seara.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+2025-07-13 17:36:14,232 - INFO -   Script 4: type=text/javascript, src=N/A
+2025-07-13 17:36:14,232 - INFO -   Script 5: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ays-popup-box/public/js/ays-pb-public.js?ver=5.4.3
+2025-07-13 17:36:14,232 - INFO -   Script 6: type=text/javascript, src=N/A
+2025-07-13 17:36:14,232 - INFO -   Script 7: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/rezende-custom-posts/assets/js/rezende-form.js?ver=1.5-1752369770
+2025-07-13 17:36:14,232 - INFO -   Script 8: type=N/A, src=N/A
+2025-07-13 17:36:14,232 - INFO -   Script 9: type=text/javascript, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 10: type=text/javascript, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 11: type=N/A, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 12: type=text/javascript, src=https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+2025-07-13 17:36:14,233 - INFO -   Script 13: type=text/javascript, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 14: type=N/A, src=N/A
+2025-07-13 17:36:14,233 - INFO -   JSON válido encontrado no script 15: <class 'dict'>
+2025-07-13 17:36:14,233 - INFO -     Chaves: ['@context', '@type', 'name', 'image', 'description', 'brand', 'offers', 'nutrition']
+2025-07-13 17:36:14,233 - INFO -   Script 15: type=application/ld+json, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 16: type=text/javascript, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 17: type=N/A, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 18: type=N/A, src=N/A
+2025-07-13 17:36:14,233 - INFO -   Script 19: type=text/javascript, src=N/A
+2025-07-13 17:36:14,234 - INFO -   Script 20: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/utils.min.js?ver=22.0.5
+2025-07-13 17:36:14,234 - INFO -   Script 21: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/vendor/intl-tel-input/intlTelInput.min.js?ver=22.0.5
+2025-07-13 17:36:14,234 - INFO -   Script 22: type=text/javascript, src=N/A
+2025-07-13 17:36:14,234 - INFO -   Script 23: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form.js?ver=1752236002
+2025-07-13 17:36:14,234 - INFO -   Script 24: type=text/javascript, src=https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js?ver=1.14.16
+2025-07-13 17:36:14,234 - INFO -   Script 25: type=text/javascript, src=N/A
+2025-07-13 17:36:14,234 - INFO -   Script 26: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-phone.js?ver=1.2.0
+2025-07-13 17:36:14,234 - INFO -   Script 27: type=text/javascript, src=N/A
+2025-07-13 17:36:14,234 - INFO -   Script 28: type=text/javascript, src=https://www.seara.com.br/wp-content/plugins/ffo-form/assets/js/ffo-form-send.js?ver=1752236002
+2025-07-13 17:36:14,234 - INFO -   Script 29: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/header.min.js
+2025-07-13 17:36:14,234 - INFO -   Script 30: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.mask.min.js
+2025-07-13 17:36:14,234 - INFO -   Script 31: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.min.js
+2025-07-13 17:36:14,234 - INFO -   Script 32: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.lazy.plugins.min.js
+2025-07-13 17:36:14,234 - INFO -   Script 33: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.validate.min.js
+2025-07-13 17:36:14,234 - INFO -   Script 34: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/tracking.min.js?v=7699f8c668fb1c146750705b649fddf6
+2025-07-13 17:36:14,235 - INFO -   Script 35: type=text/javascript, src=N/A
+2025-07-13 17:36:14,235 - INFO -   Script 36: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/scripts.min.js
+2025-07-13 17:36:14,235 - INFO -   Script 37: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/slick.min.js
+2025-07-13 17:36:14,235 - INFO -   Script 38: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar.min.js
+2025-07-13 17:36:14,235 - INFO -   Script 39: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.modal.min.js
+2025-07-13 17:36:14,235 - INFO -   Script 40: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/jquery.sticky.min.js
+2025-07-13 17:36:14,235 - INFO -   Script 41: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/product.min.js?ver=20250713
+2025-07-13 17:36:14,235 - INFO -   Script 42: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/similar-products.min.js
+2025-07-13 17:36:14,235 - INFO -   Script 43: type=text/javascript, src=https://www.seara.com.br/wp-content/themes/seara/library/js/libs/blocks/popup-botao-comprar-cards.min.js
+2025-07-13 17:36:14,235 - INFO -   Script 44: type=N/A, src=N/A
+2025-07-13 17:36:14,235 - INFO -   Script 45: type=N/A, src=https://www.seara.com.br/wp-content/plugins/rocket-lazy-load/assets/js/16.1/lazyload.min.js
+2025-07-13 17:36:14,235 - INFO - === ANÁLISE ESPECÍFICA DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:14,244 - INFO - ✅ Encontrada estrutura: ID específico
+2025-07-13 17:36:14,244 - INFO -    Seletor: div#informacoes-nutricionais-1
+2025-07-13 17:36:14,244 - INFO -    Quantidade: 1
+2025-07-13 17:36:14,245 - INFO -    Linhas da tabela encontradas: 10
+2025-07-13 17:36:14,245 - INFO -      1. Valor Energético (kcal): 192
+2025-07-13 17:36:14,245 - INFO -      2. Carboidratos (g): 8.3
+2025-07-13 17:36:14,245 - INFO -      3. Açúcares Totais (g): 3
+2025-07-13 17:36:14,245 - INFO -      4. Açúcares Adicionados (g): 0
+2025-07-13 17:36:14,245 - INFO -      5. Proteínas (g): 15
+2025-07-13 17:36:14,246 - INFO -    Outras estruturas de tabela: 11
+2025-07-13 17:36:14,254 - INFO - ✅ Textos nutricionais encontrados: 28
+2025-07-13 17:36:14,254 - INFO -    1. tabela nutricional...
+2025-07-13 17:36:14,254 - INFO -    2. TABELA NUTRICIONAL...
+2025-07-13 17:36:14,254 - INFO -    3. Valor Energético...
+2025-07-13 17:36:14,260 - INFO - ✅ Valores nutricionais encontrados: 52
+2025-07-13 17:36:14,261 - INFO -    1. {"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/","url":"https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/","name":"Filé de Tilápia Empanado Seara Pescados - Seara","isPartOf":{"@id":"https://www.seara.com.br/#website"},"datePublished":"2024-07-03T19:25:17+00:00","dateModified":"2024-08-27T19:15:49+00:00","description":"O Filé de Tilápia Empanado Seara já vem temperado e pronto para ser cozido. Versátil e saboroso, o pescado combina com receitas variadas. Experimente!","breadcrumb":{"@id":"https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/#breadcrumb"},"inLanguage":"pt-BR","potentialAction":[{"@type":"ReadAction","target":["https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/"]}]},{"@type":"BreadcrumbList","@id":"https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seara.com.br/"},{"@type":"ListItem","position":2,"name":"Filé de Tilápia Empanada Seara 400g"}]},{"@type":"WebSite","@id":"https://www.seara.com.br/#website","url":"https://www.seara.com.br/","name":"Seara","description":"","publisher":{"@id":"https://www.seara.com.br/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.seara.com.br/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"pt-BR"},{"@type":"Organization","@id":"https://www.seara.com.br/#organization","name":"Seara","url":"https://www.seara.com.br/","logo":{"@type":"ImageObject","inLanguage":"pt-BR","@id":"https://www.seara.com.br/#/schema/logo/image/","url":"https://www.seara.com.br/wp-content/uploads/2022/02/seara-new-logo.png","contentUrl":"https://www.seara.com.br/wp-content/uploads/2022/02/seara-new-logo.png","width":312,"height":210,"caption":"Seara"},"image":{"@id":"https://www.seara.com.br/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/SearaBrasil/","https://www.instagram.com/searabrasil/","https://www.youtube.com/@SearaBrasil","https://www.linkedin.com/company/-seara/"]}]}
+2025-07-13 17:36:14,261 - INFO -    2. /* <![CDATA[ */
+console.log("🚀 Rezende JS carregado pelo plugin em: https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/");
+/* ]]> */
+2025-07-13 17:36:14,261 - INFO -    3. Página atual: https://www.seara.com.br/produto/file-de-tilapia-empanada-iqf-seara-400g/
+2025-07-13 17:36:14,261 - INFO -    4. Filé de Tilápia Empanada Seara 400g
+2025-07-13 17:36:14,261 - INFO -    5. Filé de Tilápia Empanada Seara 400g
+2025-07-13 17:36:14,261 - INFO - === FIM DA ANÁLISE DA TABELA NUTRICIONAL ===
+2025-07-13 17:36:14,261 - INFO - === FIM DO DEBUG DO HTML ===
+2025-07-13 17:36:14,261 - INFO - Extração concluída com sucesso!
+2025-07-13 17:36:14,381 - INFO - Informações de debug salvas em: html/debug_info.json
