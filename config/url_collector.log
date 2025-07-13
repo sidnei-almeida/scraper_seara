@@ -541,3 +541,28 @@
 2025-07-13 17:57:54,799 - INFO - 🏁 Fim das páginas encontrado!
 2025-07-13 17:57:54,799 - INFO - 📊 Total de URLs coletadas: 464
 2025-07-13 17:57:54,807 - INFO - 💾 URLs salvas em: dados/urls_produtos_seara.json
+2025-07-13 19:07:24,828 - INFO - 🚀 INICIANDO COLETA DE URLs
+2025-07-13 19:07:24,830 - INFO - ============================================================
+2025-07-13 19:07:24,830 - INFO - 📄 Processando página 1: https://www.seara.com.br/produtos/
+2025-07-13 19:07:24,830 - INFO - Coletando URLs da página: https://www.seara.com.br/produtos/
+2025-07-13 19:07:25,280 - INFO - Encontrados 20 produtos na página 1
+2025-07-13 19:07:25,280 - INFO - ✅ Empanado Round Chicken Netflix Seara 280g
+2025-07-13 19:07:25,280 - INFO - ✅ Frango de Padaria Alho na Manteiga
+2025-07-13 19:07:25,280 - INFO - ✅ Lasanha Bolonhesa Air Fryer Seara 300g
+2025-07-13 19:07:25,280 - INFO - ✅ Lasanha de Frango Air Fryer Seara 300g
+2025-07-13 19:07:25,281 - INFO - ✅ Lasanha 4 Queijos Air Fryer Seara 300g
+2025-07-13 19:07:25,281 - INFO - ✅ Pizza de Calabresa Air Fryer Seara 250g
+2025-07-13 19:07:25,281 - INFO - ✅ Pizza de Bacon e Milho Air Fryer Seara 250g
+2025-07-13 19:07:25,281 - INFO - ✅ Pizza de Mussarela Air Fryer Seara 220g
+2025-07-13 19:07:25,281 - INFO - ✅ Levíssimo Fatiado Seara 150g
+2025-07-13 19:07:25,281 - INFO - ✅ Presunto Fatiado Seara 150g
+2025-07-13 19:07:25,282 - INFO - ✅ Filezinho Empanado Air Fryer 400g
+2025-07-13 19:07:25,282 - INFO - ✅ Milanesa de Frango Air Fryer 100g
+2025-07-13 19:07:25,282 - INFO - ✅ Coxinha da Asa Crocante Air Fryer 400g
+2025-07-13 19:07:25,282 - INFO - ✅ Iscas de Frango Levemente Apimentada Air Fryer 300g
+2025-07-13 19:07:25,283 - INFO - ✅ Filé a Milanesa Air Fryer 400g
+2025-07-13 19:07:25,283 - INFO - ✅ Iscas de Frango Air Fryer 300g
+2025-07-13 19:07:25,284 - INFO - ✅ Texas Burger Misto Tradicional 112g
+2025-07-13 19:07:25,284 - INFO - ✅ Texas Burger Misto Cheddar 112g
+2025-07-13 19:07:25,284 - INFO - ✅ Chicken Supreme Seara Netflix
+2025-07-13 19:07:25,284 - INFO - ✅ Pipoquinha de Frango Seara Netflix
